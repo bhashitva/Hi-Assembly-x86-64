@@ -6,13 +6,13 @@
 
 [मूल प्रोग्राम](../examples/factorial.bhash) पाँच का क्रमगुणित निकालता है। [संकलन के दौरान बनी असेंबली](../examples/factorial.hasm) में `bfn0:` खोजें। इसी फलन में `सच्चिह्न-गुणा` से गुणा होता है। [मशीन कोड से मिली असेंबली](../examples/factorial.recovered.hasm) में वही निर्देश `रूप २०७२` के साथ दिखता है। प्रोग्राम चलाने पर `१२०` मिलता है।
 
-JDK 17 या नया संस्करण और [Bhash 0.34.0 का कंपाइलर](https://github.com/bhashitva/bhash/releases/tag/bhash-0.34.0) स्थापित करें। Windows पर Visual Studio के C++ उपकरण, Windows SDK और LLVM का `lld-link` भी चाहिए। [पूरे निर्देश](PROGRAMS.md#run-the-bhash-showcase) देखें।
+JDK 17 या नया संस्करण और [Bhash 0.35.0 का कंपाइलर](https://github.com/bhashitva/bhash/releases/tag/bhash-0.35.0) स्थापित करें। Bhash के मूल संकलन के लिए LLVM 18 के उपकरण भी चाहिए। [पूरे निर्देश](PROGRAMS.md#run-the-bhash-showcase) देखें।
 
 ~~~sh
-python -X utf8 examples/showcase.py --bhash-jar bhash-compiler-0.34.0.jar
+python -X utf8 examples/showcase.py --bhash-jar bhash-compiler-0.35.0.jar
 ~~~
 
-इस आदेश से `build/factorial-demo` फ़ोल्डर में दोनों असेंबली फ़ाइलें और चलने योग्य प्रोग्राम बनते हैं। यदि आपके पास पहले से कोई x86-64 प्रोग्राम है तो `python -X utf8 hindi.py dis application.exe build/sections` चलाएँ। प्रोग्राम के हर निष्पादन योग्य खंड की अलग `.hasm` फ़ाइल बनेगी। इसके लिए Bhash कंपाइलर की ज़रूरत नहीं है।
+Bhash का `--emit-hasm` विकल्प संकलन के समय हिंदी असेंबली लिखता है। इस आदेश से `build/factorial-demo` फ़ोल्डर में दोनों असेंबली फ़ाइलें और चलने योग्य प्रोग्राम बनते हैं। यदि आपके पास पहले से कोई x86-64 प्रोग्राम है तो `python -X utf8 hindi.py dis application.exe build/sections` चलाएँ। प्रोग्राम के हर निष्पादन योग्य खंड की अलग `.hasm` फ़ाइल बनेगी। इसके लिए Bhash कंपाइलर की ज़रूरत नहीं है।
 
 इस परियोजना में आप देवनागरी में निर्देश लिखकर x86-64 के मशीन कोड की फ़ाइल बना सकते हैं। डिसअसेंबलर उसी मशीन कोड को पढ़कर हिंदी में निर्देश दिखाता है। रजिस्टर के हर अक्षर का नाम अलग लिखा जाता है। जैसे RAX के लिए `आर-ए-एक्स` और RCX के लिए `आर-सी-एक्स`।
 

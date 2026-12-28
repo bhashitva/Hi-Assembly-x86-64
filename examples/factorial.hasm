@@ -1,19 +1,20 @@
-; Hi-Assembly x86-64 bhash x86_64-pc-windows-msvc
+; Hi-Assembly x86-64 bhash x86_64-w64-windows-gnu
+;@ .text
 ;@ .def	@feat.00;
 ;@ .scl	3;
 ;@ .type	0;
 ;@ .endef
 ;@ .globl	@feat.00
-;@ @feat.00 = 0
+;@ .set @feat.00, 0
 ;@ .intel_syntax noprefix
 ;@ .file	"program.ll"
 ;@ .def	bhash_is_type;
 ;@ .scl	3;
 ;@ .type	32;
 ;@ .endef
-;@ .text
-;@ .p2align	4
+;@ .p2align	4, 0x90
 bhash_is_type:
+.Lfunc_begin0:
 ;@ .seh_proc bhash_is_type
 घटाना आर-एस-पी, ४८
 ;@ .seh_stackalloc 48
@@ -47,23 +48,21 @@ bhash_is_type:
 कूदो .LBB0_2
 .LBB0_5:
 रखो ए-एल, १
-;@ .seh_startepilogue
 जोड़ो आर-एस-पी, ४८
-;@ .seh_endepilogue
 लौटो
 .LBB0_6:
 विशेष-या ई-ए-एक्स, ई-ए-एक्स
-;@ .seh_startepilogue
 जोड़ो आर-एस-पी, ४८
-;@ .seh_endepilogue
 लौटो
+.Lfunc_end0:
 ;@ .seh_endproc
 ;@ .def	bhash_any_equal;
 ;@ .scl	3;
 ;@ .type	32;
 ;@ .endef
-;@ .p2align	4
+;@ .p2align	4, 0x90
 bhash_any_equal:
+.Lfunc_begin1:
 ;@ .seh_proc bhash_any_equal
 घटाना आर-एस-पी, ४०
 ;@ .seh_stackalloc 40
@@ -74,22 +73,26 @@ bhash_any_equal:
 बुलाओ bh_value_same
 जाँचो ई-ए-एक्स, ई-ए-एक्स
 असमान-पर-लगाओ ए-एल
-;@ .seh_startepilogue
 जोड़ो आर-एस-पी, ४०
-;@ .seh_endepilogue
 लौटो
+.Lfunc_end1:
 ;@ .seh_endproc
 ;@ .def	bfn0;
 ;@ .scl	3;
 ;@ .type	32;
 ;@ .endef
-;@ .p2align	4
+;@ .p2align	4, 0x90
 bfn0:
+.Lfunc_begin2:
+;@ .file	1 "C:\\bhash\\source\\examples" "factorial.bhash"
+;@ .loc	1 1 0
 ;@ .seh_proc bfn0
 घटाना आर-एस-पी, १८४
 ;@ .seh_stackalloc 184
 ;@ .seh_endprologue
 रखो ६४ [आर-एस-पी + ४८], आर-सी-एक्स
+.Ltmp0:
+;@ .loc	1 0 0 is_stmt 0
 पता-लो आर-डी-एक्स, [आर-आई-पी + .Ltext0]
 पता-लो आर-८, [आर-आई-पी + .Ltext1]
 पता-लो आर-सी-एक्स, [आर-एस-पी + १६०]
@@ -111,41 +114,54 @@ bfn0:
 विशेष-या ई-ए-एक्स, ई-ए-एक्स
 रखो आर-८-डी, ई-ए-एक्स
 बुलाओ bh_roots_push
+;@ .loc	1 2 24 prologue_end is_stmt 1
 रखो ६४ [आर-एस-पी + ११२], १
+;@ .loc	1 3 23
 रखो ६४ [आर-एस-पी + १०४], २
 .LBB2_1:
+;@ .loc	1 4 11
 रखो आर-ए-एक्स, ६४ [आर-एस-पी + १०४]
 तुलना आर-ए-एक्स, ६४ [आर-एस-पी + १२०]
 बड़ा-पर-कूदो .LBB2_3
+;@ .loc	1 5 14
 रखो आर-ए-एक्स, ६४ [आर-एस-पी + ११२]
 सच्चिह्न-गुणा आर-ए-एक्स, ६४ [आर-एस-पी + १०४]
 रखो ६४ [आर-एस-पी + ११२], आर-ए-एक्स
+;@ .loc	1 6 13
 रखो आर-ए-एक्स, ६४ [आर-एस-पी + १०४]
 जोड़ो आर-ए-एक्स, १
 रखो ६४ [आर-एस-पी + १०४], आर-ए-एक्स
+;@ .loc	1 4 11
 कूदो .LBB2_1
 .LBB2_3:
+;@ .loc	1 8 11
 रखो आर-ए-एक्स, ६४ [आर-एस-पी + ११२]
 रखो ६४ [आर-एस-पी + ४०], आर-ए-एक्स
+;@ .loc	1 8 5 is_stmt 0
 बुलाओ bh_trace_leave
 पता-लो आर-सी-एक्स, [आर-एस-पी + १३६]
 बुलाओ bh_roots_pop
 रखो आर-ए-एक्स, ६४ [आर-एस-पी + ४०]
-;@ .seh_startepilogue
+;@ .loc	1 8 5 epilogue_begin
 जोड़ो आर-एस-पी, १८४
-;@ .seh_endepilogue
 लौटो
+.Ltmp1:
+.Lfunc_end2:
 ;@ .seh_endproc
 ;@ .def	bfn1;
 ;@ .scl	3;
 ;@ .type	32;
 ;@ .endef
-;@ .p2align	4
+;@ .p2align	4, 0x90
 bfn1:
+.Lfunc_begin3:
+;@ .loc	1 11 0 is_stmt 1
 ;@ .seh_proc bfn1
 घटाना आर-एस-पी, १०४
 ;@ .seh_stackalloc 104
 ;@ .seh_endprologue
+.Ltmp2:
+;@ .loc	1 0 0 is_stmt 0
 पता-लो आर-डी-एक्स, [आर-आई-पी + .Ltext2]
 पता-लो आर-८, [आर-आई-पी + .Ltext3]
 पता-लो आर-सी-एक्स, [आर-एस-पी + ८०]
@@ -157,6 +173,7 @@ bfn1:
 विशेष-या ई-ए-एक्स, ई-ए-एक्स
 रखो आर-८-डी, ई-ए-एक्स
 बुलाओ bh_roots_push
+;@ .loc	1 12 10 prologue_end is_stmt 1
 पता-लो आर-सी-एक्स, [आर-आई-पी + .Ltext4]
 बुलाओ bh_trace_at
 पता-लो आर-सी-एक्स, [आर-आई-पी + .Ltext4]
@@ -164,51 +181,60 @@ bfn1:
 रखो ई-सी-एक्स, ५
 बुलाओ bfn0
 रखो आर-सी-एक्स, आर-ए-एक्स
+;@ .loc	1 12 5 is_stmt 0
 बुलाओ bh_print_int
 बुलाओ bh_print_end
+;@ .loc	1 11 1 is_stmt 1
 बुलाओ bh_trace_leave
 पता-लो आर-सी-एक्स, [आर-एस-पी + ५६]
 बुलाओ bh_roots_pop
 निष्क्रिय
-;@ .seh_startepilogue
+;@ .loc	1 11 1 epilogue_begin is_stmt 0
 जोड़ो आर-एस-पी, १०४
-;@ .seh_endepilogue
 लौटो
+.Ltmp3:
+.Lfunc_end3:
 ;@ .seh_endproc
 ;@ .def	bhash_entry;
 ;@ .scl	3;
 ;@ .type	32;
 ;@ .endef
-;@ .p2align	4
+;@ .p2align	4, 0x90
 bhash_entry:
+.Lfunc_begin4:
 ;@ .seh_proc bhash_entry
 घटाना आर-एस-पी, ४०
 ;@ .seh_stackalloc 40
 ;@ .seh_endprologue
 बुलाओ bfn1
 विशेष-या ई-ए-एक्स, ई-ए-एक्स
-;@ .seh_startepilogue
 जोड़ो आर-एस-पी, ४०
-;@ .seh_endepilogue
 लौटो
+.Lfunc_end4:
 ;@ .seh_endproc
 ;@ .def	main;
 ;@ .scl	2;
 ;@ .type	32;
 ;@ .endef
 ;@ .globl	main
-;@ .p2align	4
+;@ .p2align	4, 0x90
 main:
+.Lfunc_begin5:
 ;@ .seh_proc main
-घटाना आर-एस-पी, ५६
-;@ .seh_stackalloc 56
+चढ़ाओ आर-बी-पी
+;@ .seh_pushreg rbp
+घटाना आर-एस-पी, ६४
+;@ .seh_stackalloc 64
+पता-लो आर-बी-पी, [आर-एस-पी + ६४]
+;@ .seh_setframe rbp, 64
 ;@ .seh_endprologue
-रखो ६४ [आर-एस-पी + ४०], आर-डी-एक्स
-रखो ३२ [आर-एस-पी + ३६], ई-सी-एक्स
+रखो ६४ [आर-बी-पी - १६], आर-डी-एक्स
+रखो ३२ [आर-बी-पी - २०], ई-सी-एक्स
+बुलाओ __main
 बुलाओ bh_runtime_abi_v18
 बुलाओ bh_runtime_init
-रखो ई-सी-एक्स, ३२ [आर-एस-पी + ३६]
-रखो आर-डी-एक्स, ६४ [आर-एस-पी + ४०]
+रखो ई-सी-एक्स, ३२ [आर-बी-पी - २०]
+रखो आर-डी-एक्स, ६४ [आर-बी-पी - १६]
 बुलाओ bh_application_arguments
 पता-लो आर-सी-एक्स, [आर-आई-पी + ".Lclass-5"]
 पता-लो आर-डी-एक्स, [आर-आई-पी + ".Ltypeinfo-5"]
@@ -217,35 +243,41 @@ main:
 विशेष-या ई-ए-एक्स, ई-ए-एक्स
 रखो ई-डी-एक्स, ई-ए-एक्स
 बुलाओ bh_static_roots_configure
-रखो ई-सी-एक्स, ३२ [आर-एस-पी + ३६]
-रखो आर-डी-एक्स, ६४ [आर-एस-पी + ४०]
+रखो ई-सी-एक्स, ३२ [आर-बी-पी - २०]
+रखो आर-डी-एक्स, ६४ [आर-बी-पी - १६]
 पता-लो आर-८, [आर-आई-पी + .Ltext5]
 बुलाओ bh_print_licenses_if_requested
-रखो ई-सी-एक्स, ३२ [आर-एस-पी + ३६]
-रखो आर-डी-एक्स, ६४ [आर-एस-पी + ४०]
-रखो ३२ [आर-एस-पी + ४८], ई-ए-एक्स
+रखो ई-सी-एक्स, ३२ [आर-बी-पी - २०]
+रखो आर-डी-एक्स, ६४ [आर-बी-पी - १६]
+रखो ३२ [आर-बी-पी - ८], ई-ए-एक्स
 पता-लो आर-८, [आर-आई-पी + .Lbhash_build_info]
 बुलाओ bh_print_build_info_if_requested
-रखो ई-सी-एक्स, ३२ [आर-एस-पी + ४८]
+रखो ई-सी-एक्स, ३२ [आर-बी-पी - ८]
 या ई-सी-एक्स, ई-ए-एक्स
 विशेष-या ई-ए-एक्स, ई-ए-एक्स
 तुलना ई-सी-एक्स, ०
-रखो ३२ [आर-एस-पी + ५२], ई-ए-एक्स
+रखो ३२ [आर-बी-पी - ४], ई-ए-एक्स
 अशून्य-पर-कूदो .LBB5_2
 पता-लो आर-सी-एक्स, [आर-आई-पी + bhash_entry]
 बुलाओ bh_run
-रखो ३२ [आर-एस-पी + ३२], ई-ए-एक्स
+रखो ३२ [आर-बी-पी - २४], ई-ए-एक्स
 बुलाओ bh_shutdown
-रखो ई-ए-एक्स, ३२ [आर-एस-पी + ३२]
-रखो ३२ [आर-एस-पी + ५२], ई-ए-एक्स
+रखो ई-ए-एक्स, ३२ [आर-बी-पी - २४]
+रखो ३२ [आर-बी-पी - ४], ई-ए-एक्स
 .LBB5_2:
-रखो ई-ए-एक्स, ३२ [आर-एस-पी + ५२]
-;@ .seh_startepilogue
-जोड़ो आर-एस-पी, ५६
-;@ .seh_endepilogue
+रखो ई-ए-एक्स, ३२ [आर-बी-पी - ४]
+जोड़ो आर-एस-पी, ६४
+उतारो आर-बी-पी
 लौटो
+.Lfunc_end5:
 ;@ .seh_endproc
 ;@ .section	.rdata,"dr"
+;@ .globl	bhash_debug_schema
+;@ .p2align	3, 0x0
+bhash_debug_schema:
+;@ .quad	199
+;@ .ascii	"{\"version\":1,\"abi\":18,\"classes\":{\"-5\":{\"name\":\"\340\244\205\340\244\252\340\244\265\340\244\276\340\244\246\",\"fields\":[{\"name\":\"\340\244\270\340\244\202\340\244\246\340\245\207\340\244\266\",\"offset\":8,\"type\":\"TEXT\"},{\"name\":\"\340\244\270\340\245\215\340\244\245\340\244\276\340\244\250\",\"offset\":16,\"type\":\"TEXT\"}]}},\"collections\":{}}"
+;@ .zero	1
 ;@ .p2align	3, 0x0
 .Lbox_types1:
 ;@ .quad	-1
@@ -413,9 +445,9 @@ main:
 ;@ .zero	5
 ;@ .p2align	3, 0x0
 .Ltext1:
-;@ .quad	19
-;@ .ascii	"factorial.bhash:1:1"
-;@ .zero	5
+;@ .quad	42
+;@ .ascii	"/bhash/source/examples/factorial.bhash:1:1"
+;@ .zero	6
 ;@ .p2align	3, 0x0
 .Ltext2:
 ;@ .quad	15
@@ -423,17 +455,268 @@ main:
 ;@ .zero	1
 ;@ .p2align	3, 0x0
 .Ltext3:
-;@ .quad	20
-;@ .ascii	"factorial.bhash:11:1"
-;@ .zero	4
+;@ .quad	43
+;@ .ascii	"/bhash/source/examples/factorial.bhash:11:1"
+;@ .zero	5
 ;@ .p2align	3, 0x0
 .Ltext4:
-;@ .quad	21
-;@ .ascii	"factorial.bhash:12:10"
-;@ .zero	3
+;@ .quad	44
+;@ .ascii	"/bhash/source/examples/factorial.bhash:12:10"
+;@ .zero	4
 ;@ .p2align	3, 0x0
 .Ltext5:
-;@ .zero	8
+;@ .quad	27672
+;@ .ascii	"\n--- LICENSE ---\n\r\n                                 Apache License\r\n                           Version 2.0, January 2004\r\n                        http://www.apache.org/licenses/\r\n\r\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\r\n\r\n   1. Definitions.\r\n\r\n      \"License\" shall mean the terms and conditions for use, reproduction,\r\n      and distribution as defined by Sections 1 through 9 of this document.\r\n\r\n      \"Licensor\" shall mean the copyright owner or entity authorized by\r\n      the copyright owner that is granting the License.\r\n\r\n      \"Legal Entity\" shall mean the union of the acting entity and all\r\n      other entities that control, are controlled by, or are under common\r\n      control with that entity. For the purposes of this definition,\r\n      \"control\" means (i) the power, direct or indirect, to cause the\r\n      direction or management of such entity, whether by contract or\r\n      otherwise, or (ii) ownership of fifty percent (50%) or more of the\r\n      outstanding shares, or (iii) beneficial ownership of such entity.\r\n\r\n      \"You\" (or \"Your\") shall mean an individual or Legal Entity\r\n      exercising permissions granted by this License.\r\n\r\n      \"Source\" form shall mean the preferred form for making modifications,\r\n      including but not limited to software source code, documentation\r\n      source, and configuration files.\r\n\r\n      \"Object\" form shall mean any form resulting from mechanical\r\n      transformation or translation of a Source form, including but\r\n      not limited to compiled object code, generated documentation,\r\n      and conversions to other media types.\r\n\r\n      \"Work\" shall mean the work of authorship, whether in Source or\r\n      Object form, made available under the License, as indicated by a\r\n      copyright notice that is included in or attached to the work\r\n      (an example is provided in the Appendix below).\r\n\r\n      \"Derivative Works\" shall mean any work, whether in Source or Object\r\n      form, that is based on (or derived from) the Work and for which the\r\n      editorial revisions, annotations, elaborations, or other modifications\r\n      represent, as a whole, an original work of authorship. For the purposes\r\n      of this License, Derivative Works shall not include works that remain\r\n      separable from, or merely link (or bind by name) to the interfaces of,\r\n      the Work and Derivative Works thereof.\r\n\r\n      \"Contribution\" shall mean any work of authorship, including\r\n      the original version of the Work and any modifications or additions\r\n      to that Work or Derivative Works thereof, that is intentionally\r\n      submitted to Licensor for inclusion in the Work by the copyright owner\r\n      or by an individual or Legal Entity authorized to submit on behalf of\r\n      the copyright owner. For the purposes of this definition, \"submitted\"\r\n      means any form of electronic, verbal, or written communication sent\r\n      to the Licensor or its representatives, including but not limited to\r\n      communication on electronic mailing lists, source code control systems,\r\n      and issue tracking systems that are managed by, or on behalf of, the\r\n      Licensor for the purpose of discussing and improving the Work, but\r\n      excluding communication that is conspicuously marked or otherwise\r\n      designated in writing by the copyright owner as \"Not a Contribution.\"\r\n\r\n      \"Contributor\" shall mean Licensor and any individual or Legal Entity\r\n      on behalf of whom a Contribution has been received by Licensor and\r\n      subsequently incorporated within the Work.\r\n\r\n   2. Grant of Copyright License. Subject to the terms and conditions of\r\n      this License, each Contributor hereby grants to You a perpetual,\r\n      worldwide, non-exclusive, no-charge, royalty-free, irrevocable\r\n      copyright license to reproduce, prepare Derivative Works of,\r\n      publicly display, publicly perform, sublicense, and distribute the\r\n      Work and such Derivative Works in Source or Object form.\r\n\r\n   3. Grant of Patent License. Subject to the terms and conditions of\r\n      this License, each Contributor hereby grants to You a perpetual,\r\n      worldwide, non-exclusive, no-charge, royalty-free, irrevocable\r\n      (except as stated in this section) patent license to make, have made,\r\n      use, offer to sell, sell, import, and otherwise transfer the Work,\r\n      where such license applies only to those patent claims licensable\r\n      by such Contributor that are necessarily infringed by their\r\n      Contribution(s) alone or by combination of their Contribution(s)\r\n      with the Work to which such Contribution(s) was submitted. If You\r\n      institute patent litigation against any entity (including a\r\n      cross-claim or counterclaim in a lawsuit) alleging that the Work\r\n      or a Contribution incorporated within the Work constitutes direct\r\n      or contributory patent infringement, then any patent licenses\r\n      granted to You under this License for that Work shall terminate\r\n      as of the date such litigation is filed.\r\n\r\n   4. Redistribution. You may reproduce and distribute copies of the\r\n      Work or Derivative Works thereof in any medium, with or without\r\n      modifications, and in Source or Object form, provided that You\r\n      meet the following conditions:\r\n\r\n      (a) You must give any other recipients of the Work or\r\n          Derivative Works a copy of this License; and\r\n\r\n      (b) You must cause any modified files to carry prominent notices\r\n          stating that You changed the files; and\r\n\r\n      (c) You must retain, in the Source form of any Derivative Works\r\n          that You distribute, all copyright, patent, trademark, and\r\n          attribution notices from the Source form of the Work,\r\n          excluding those notices that do not pertain to any part of\r\n          the Derivative Works; and\r\n\r\n      (d) If the Work includes a \"NOTICE\" text file as part of its\r\n          distribution, then any Derivative Works that You distribute must\r\n          include a readable copy of the attribution notices contained\r\n          within such NOTICE file, excluding those notices that do not\r\n          pertain to any part of the Derivative Works, in at least one\r\n          of the following places: within a NOTICE text file distributed\r\n          as part of the Derivative Works; within the Source form or\r\n          documentation, if provided along with the Derivative Works; or,\r\n          within a display generated by the Derivative Works, if and\r\n          wherever such third-party notices normally appear. The contents\r\n          of the NOTICE file are for informational purposes only and\r\n          do not modify the License. You may add Your own attribution\r\n          notices within Derivative Works that You distribute, alongside\r\n          or as an addendum to the NOTICE text from the Work, provided\r\n          that such additional attribution notices cannot be construed\r\n          as modifying the License.\r\n\r\n      You may add Your own copyright statement to Your modifications and\r\n      may provide additional or different license terms and conditions\r\n      for use, reproduction, or distribution of Your modifications, or\r\n      for any such Derivative Works as a whole, provided Your use,\r\n      reproduction, and distribution of the Work otherwise complies with\r\n      the conditions stated in this License.\r\n\r\n   5. Submission of Contributions. Unless You explicitly state otherwise,\r\n      any Contribution intentionally submitted for inclusion in the Work\r\n      by You to the Licensor shall be under the terms and conditions of\r\n      this License, without any additional terms or conditions.\r\n      Notwithstanding the above, nothing herein shall supersede or modify\r\n      the terms of any separate license agreement you may have executed\r\n      with Licensor regarding such Contributions.\r\n\r\n   6. Trademarks. This License does not grant permission to use the trade\r\n      names, trademarks, service marks, or product names of the Licensor,\r\n      except as required for reasonable and customary use in describing the\r\n      origin of the Work and reproducing the content of the NOTICE file.\r\n\r\n   7. Disclaimer of Warranty. Unless required by applicable law or\r\n      agreed to in writing, Licensor provides the Work (and each\r\n      Contributor provides its Contributions) on an \"AS IS\" BASIS,\r\n      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or\r\n      implied, including, without limitation, any warranties or conditions\r\n      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A\r\n      PARTICULAR PURPOSE. You are solely responsible for determining the\r\n      appropriateness of using or redistributing the Work and assume any\r\n      risks associated with Your exercise of permissions under this License.\r\n\r\n   8. Limitation of Liability. In no event and under no legal theory,\r\n      whether in tort (including negligence), contract, or otherwise,\r\n      unless required by applicable law (such as deliberate and grossly\r\n      negligent acts) or agreed to in writing, shall any Contributor be\r\n      liable to You for damages, including any direct, indirect, special,\r\n      incidental, or consequential damages of any character arising as a\r\n      result of this License or out of the use or inability to use the\r\n      Work (including but not limited to damages for loss of goodwill,\r\n      work stoppage, computer failure or malfunction, or any and all\r\n      other commercial damages or losses), even if such Contributor\r\n      has been advised of the possibility of such damages.\r\n\r\n   9. Accepting Warranty or Additional Liability. While redistributing\r\n      the Work or Derivative Works thereof, You may choose to offer,\r\n      and charge a fee for, acceptance of support, warranty, indemnity,\r\n      or other liability obligations and/or rights consistent with this\r\n      License. However, in accepting such obligations, You may act only\r\n      on Your own behalf and on Your sole responsibility, not on behalf\r\n      of any other Contributor, and only if You agree to indemnify,\r\n      defend, and hold each Contributor harmless for any liability\r\n      incurred by, or claims asserted against, such Contributor by reason\r\n      of your accepting any such warranty or additional liability.\r\n\r\n   END OF TERMS AND CONDITIONS\r\n\r\n   APPENDIX: How to apply the Apache License to your work.\r\n\r\n      To apply the Apache License to your work, attach the following\r\n      boilerplate notice, with the fields enclosed by brackets \"[]\"\r\n      replaced with your own identifying information. (Don't include\r\n      the brackets!)  The text should be enclosed in the appropriate\r\n      comment syntax for the file format. We also recommend that a\r\n      file or class name and description of purpose be included on the\r\n      same \"printed page\" as the copyright notice for easier\r\n      identification within third-party archives.\r\n\r\n   Copyright [yyyy] [name of copyright owner]\r\n\r\n   Licensed under the Apache License, Version 2.0 (the \"License\");\r\n   you may not use this file except in compliance with the License.\r\n   You may obtain a copy of the License at\r\n\r\n       http://www.apache.org/licenses/LICENSE-2.0\r\n\r\n   Unless required by applicable law or agreed to in writing, software\r\n   distributed under the License is distributed on an \"AS IS\" BASIS,\r\n   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\r\n   See the License for the specific language governing permissions and\r\n   limitations under the License.\r\n\n--- NOTICE ---\nBhash (\340\244\255\340\244\276\340\244\267)\r\nCopyright 2026 Bhash contributors\r\n\r\nBhash is a project of Nij Bhasha Sanstha, Inc.\r\nhttps://github.com/bhashitva/bhash\r\nhttps://bhashitva.org/\r\n\r\nBhash project code is licensed under the Apache License, Version 2.0.\r\nThird-party components retain their own copyright notices and licenses;\r\nsee THIRD_PARTY_NOTICES.md in the source repository and compiler distribution.\r\n\r\nThis notice provides attribution only and does not modify the Apache License.\r\n\n--- LICENSING.md ---\n# Bhash licensing\r\n\r\n[\340\244\271\340\244\277\340\244\250\340\245\215\340\244\246\340\245\200 \340\244\270\340\244\202\340\244\270\340\245\215\340\244\225\340\244\260\340\244\243](LICENSING-hi.md)\r\n\r\nUnless a file states otherwise, Bhash project materials in this repository, including\r\nthe compiler, ANTLR grammar, runtime helpers, examples, scripts and documentation,\r\nare licensed under the **Apache License, Version 2.0** (`Apache-2.0`). The authoritative\r\nterms are in [LICENSE](LICENSE); project attribution is in [NOTICE](NOTICE).\r\nExisting contributors retain their respective copyrights. This licensing statement\r\ndoes not assign ownership of their contributions to another person or organization.\r\n\r\n## Programs written in Bhash\r\n\r\nYou choose the license for your own application code. Using the Bhash compiler does\r\nnot, by itself, require you to license your application under Apache 2.0 or disclose\r\nits source code. Commercial and proprietary applications are permitted.\r\n\r\nBhash runtime helpers and other Bhash support code included in generated applications\r\nremain Apache-2.0 licensed. Generated JVM JARs include the license, notice and this\r\nguide under `META-INF/bhash/`; generated CLR and browser output folders include them\r\nat the output root. Keep the applicable license and attribution material when\r\nredistributing those components, and follow the modification/notice requirements\r\nin Section 4 of the license. These obligations do not change the license you select\r\nfor your own application code.\r\n\r\n## Third-party components\r\n\r\nThird-party code is not relicensed by this project. The compiler includes the ANTLR\r\n4.13.2 runtime under BSD-3-Clause; its copyright and full terms are preserved in\r\n[THIRD_PARTY_NOTICES.md](https://github.com/bhashitva/bhash/blob/main/THIRD_PARTY_NOTICES.md) and `META-INF/LICENSE-antlr.txt`.\r\nThe compiler/language server also includes Eclipse LSP4J and JSON-RPC 0.24.0\r\nunder the Eclipse Distribution License 1.0 (BSD-3-Clause) option and Gson 2.13.2\r\nunder Apache-2.0. Their notices are in THIRD_PARTY_NOTICES.md. Generated Bhash\r\napplications do not include ANTLR, LSP4J or Gson. The VS Code extension bundles\r\nMIT-licensed Microsoft language client libraries with their own notices.\r\n\r\nJava/.NET SDKs, runtime distributions and other platform components retain their\r\nown licenses. Browser WebAssembly bundles include the .NET runtime; preserve the\r\napplicable platform and third-party notices when distributing them. Apache 2.0 for\r\nBhash does not replace those licenses.\r\n\r\n## Contributions and branding\r\n\r\nContributions intentionally submitted for inclusion are provided under Apache 2.0,\r\nunless explicitly stated otherwise, as described in Section 5. See\r\n[CONTRIBUTING.md](https://github.com/bhashitva/bhash/blob/main/CONTRIBUTING.md). Apache 2.0 does not provide a general trademark\r\nlicense for the Bhash or Nij Bhasha Sanstha names or logos; see Section 6.\r\n\r\nFundraising is voluntary and does not add conditions to the software license.\r\n\r\n## Optional managed native toolchain\r\n\r\nManaged toolchain archives separately redistribute LLVM/Clang/LLD and selected Linux system development/runtime components under their respective licenses. Their per-package notices are retained in `licenses/`, versions in `packages.json`, and matching corresponding sources in the companion `-sources.zip` identified by `sources.json`. Redistributors must make that companion archive and notices available alongside the binary toolchain. See [managed toolchains](docs/managed-native-toolchain.en.md); the Bhash Apache license does not replace those component licenses.\r\n\r\n## SQLite applications\r\n\r\nSQLite 3.54.1 is public domain (https://www.sqlite.org/copyright.html). Native database\r\napplications statically include its amalgamation. CLR database output includes the\r\nverified Linux x64, Windows x64 and macOS ARM64 SQLite libraries; preserve the complete\r\noutput folder, including SQLITE_RUNTIME.json and this guide. These libraries do not\r\nrequire installing SQLite separately. Windows libraries use the static Microsoft CRT.\r\nJVM database applications include Xerial sqlite-jdbc 3.54.1.0 under Apache-2.0 and\r\nits original Zentus BSD license; full terms remain under\r\nMETA-INF/maven/org.xerial/sqlite-jdbc/LICENSE and LICENSE.zentus in generated JARs.\r\nSQLite source, build inputs and checksums are in src/main/resources/dev/bhash/sqlite/.\r\nThe compiler itself bundles the driver and the native assets; see THIRD_PARTY_NOTICES.md.\r\n\n--- MinGW-w64 runtime notices ---\nMinGW-w64 runtime licensing\r\n***************************\r\n\r\nThis program or library was built using MinGW-w64 and statically\r\nlinked against the MinGW-w64 runtime. Some parts of the runtime\r\nare under licenses which require that the copyright and license\r\nnotices are included when distributing the code in binary form.\r\nThese notices are listed below.\r\n\r\n\r\n========================\r\nOverall copyright notice\r\n========================\r\n\r\nCopyright (c) 2009, 2010, 2011, 2012, 2013 by the mingw-w64 project\r\n\r\nThis license has been certified as open source. It has also been designated\r\nas GPL compatible by the Free Software Foundation (FSF).\r\n\r\nRedistribution and use in source and binary forms, with or without\r\nmodification, are permitted provided that the following conditions are met:\r\n\r\n   1. Redistributions in source code must retain the accompanying copyright\r\n      notice, this list of conditions, and the following disclaimer.\r\n   2. Redistributions in binary form must reproduce the accompanying\r\n      copyright notice, this list of conditions, and the following disclaimer\r\n      in the documentation and/or other materials provided with the\r\n      distribution.\r\n   3. Names of the copyright holders must not be used to endorse or promote\r\n      products derived from this software without prior written permission\r\n      from the copyright holders.\r\n   4. The right to distribute this software or to use it for any purpose does\r\n      not give you the right to use Servicemarks (sm) or Trademarks (tm) of\r\n      the copyright holders.  Use of them is covered by separate agreement\r\n      with the copyright holders.\r\n   5. If any files are modified, you must cause the modified files to carry\r\n      prominent notices stating that you changed the files and the date of\r\n      any change.\r\n\r\nDisclaimer\r\n\r\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS ``AS IS'' AND ANY EXPRESSED\r\nOR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES\r\nOF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO\r\nEVENT SHALL THE COPYRIGHT HOLDERS BE LIABLE FOR ANY DIRECT, INDIRECT,\r\nINCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT\r\nLIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA,\r\nOR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF\r\nLIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING\r\nNEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE,\r\nEVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.\r\n\r\n======================================== \r\ngetopt, getopt_long, and getop_long_only\r\n======================================== \r\n\r\nCopyright (c) 2002 Todd C. Miller <Todd.Miller@courtesan.com> \r\n \r\nPermission to use, copy, modify, and distribute this software for any \r\npurpose with or without fee is hereby granted, provided that the above \r\ncopyright notice and this permission notice appear in all copies. \r\n \t \r\nTHE SOFTWARE IS PROVIDED \"AS IS\" AND THE AUTHOR DISCLAIMS ALL WARRANTIES\r\nWITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF\r\nMERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR\r\nANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES\r\nWHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN\r\nACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF\r\nOR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.\r\n\r\nSponsored in part by the Defense Advanced Research Projects\r\nAgency (DARPA) and Air Force Research Laboratory, Air Force\r\nMateriel Command, USAF, under agreement number F39502-99-1-0512.\r\n\r\n        *       *       *       *       *       *       * \r\n\r\nCopyright (c) 2000 The NetBSD Foundation, Inc.\r\nAll rights reserved.\r\n\r\nThis code is derived from software contributed to The NetBSD Foundation\r\nby Dieter Baron and Thomas Klausner.\r\n\r\nRedistribution and use in source and binary forms, with or without\r\nmodification, are permitted provided that the following conditions\r\nare met:\r\n 1. Redistributions of source code must retain the above copyright\r\n    notice, this list of conditions and the following disclaimer.\r\n 2. Redistributions in binary form must reproduce the above copyright\r\n    notice, this list of conditions and the following disclaimer in the\r\n    documentation and/or other materials provided with the distribution.\r\n\r\nTHIS SOFTWARE IS PROVIDED BY THE NETBSD FOUNDATION, INC. AND CONTRIBUTORS\r\n``AS IS'' AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED\r\nTO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR\r\nPURPOSE ARE DISCLAIMED.  IN NO EVENT SHALL THE FOUNDATION OR CONTRIBUTORS\r\nBE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR\r\nCONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF\r\nSUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS\r\nINTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN\r\nCONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)\r\nARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE\r\nPOSSIBILITY OF SUCH DAMAGE.\r\n\r\n\r\n===============================================================\r\ngdtoa: Converting between IEEE floating point numbers and ASCII\r\n===============================================================\r\n\r\nThe author of this software is David M. Gay.\r\n\r\nCopyright (C) 1997, 1998, 1999, 2000, 2001 by Lucent Technologies\r\nAll Rights Reserved\r\n\r\nPermission to use, copy, modify, and distribute this software and\r\nits documentation for any purpose and without fee is hereby\r\ngranted, provided that the above copyright notice appear in all\r\ncopies and that both that the copyright notice and this\r\npermission notice and warranty disclaimer appear in supporting\r\ndocumentation, and that the name of Lucent or any of its entities\r\nnot be used in advertising or publicity pertaining to\r\ndistribution of the software without specific, written prior\r\npermission.\r\n\r\nLUCENT DISCLAIMS ALL WARRANTIES WITH REGARD TO THIS SOFTWARE,\r\nINCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS.\r\nIN NO EVENT SHALL LUCENT OR ANY OF ITS ENTITIES BE LIABLE FOR ANY\r\nSPECIAL, INDIRECT OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES\r\nWHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER\r\nIN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION,\r\nARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF\r\nTHIS SOFTWARE.\r\n\r\n        *       *       *       *       *       *       *\r\n\r\nThe author of this software is David M. Gay.\r\n\r\nCopyright (C) 2005 by David M. Gay\r\nAll Rights Reserved\r\n\r\nPermission to use, copy, modify, and distribute this software and its\r\ndocumentation for any purpose and without fee is hereby granted,\r\nprovided that the above copyright notice appear in all copies and that\r\nboth that the copyright notice and this permission notice and warranty\r\ndisclaimer appear in supporting documentation, and that the name of\r\nthe author or any of his current or former employers not be used in\r\nadvertising or publicity pertaining to distribution of the software\r\nwithout specific, written prior permission.\r\n\r\nTHE AUTHOR DISCLAIMS ALL WARRANTIES WITH REGARD TO THIS SOFTWARE,\r\nINCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS.  IN\r\nNO EVENT SHALL THE AUTHOR OR ANY OF HIS CURRENT OR FORMER EMPLOYERS BE\r\nLIABLE FOR ANY SPECIAL, INDIRECT OR CONSEQUENTIAL DAMAGES OR ANY\r\nDAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS,\r\nWHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION,\r\nARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS\r\nSOFTWARE.\r\n\r\n        *       *       *       *       *       *       *\r\n\r\nThe author of this software is David M. Gay.\r\n\r\nCopyright (C) 2004 by David M. Gay.\r\nAll Rights Reserved\r\nBased on material in the rest of /netlib/fp/gdota.tar.gz,\r\nwhich is copyright (C) 1998, 2000 by Lucent Technologies.\r\n\r\nPermission to use, copy, modify, and distribute this software and\r\nits documentation for any purpose and without fee is hereby\r\ngranted, provided that the above copyright notice appear in all\r\ncopies and that both that the copyright notice and this\r\npermission notice and warranty disclaimer appear in supporting\r\ndocumentation, and that the name of Lucent or any of its entities\r\nnot be used in advertising or publicity pertaining to\r\ndistribution of the software without specific, written prior\r\npermission.\r\n\r\nLUCENT DISCLAIMS ALL WARRANTIES WITH REGARD TO THIS SOFTWARE,\r\nINCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS.\r\nIN NO EVENT SHALL LUCENT OR ANY OF ITS ENTITIES BE LIABLE FOR ANY\r\nSPECIAL, INDIRECT OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES\r\nWHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER\r\nIN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION,\r\nARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF\r\nTHIS SOFTWARE.\r\n\r\n\r\n=========================\r\nParts of the math library\r\n=========================\r\n\r\nCopyright (C) 1993 by Sun Microsystems, Inc. All rights reserved.\r\n\r\nDeveloped at SunSoft, a Sun Microsystems, Inc. business.\r\nPermission to use, copy, modify, and distribute this\r\nsoftware is freely granted, provided that this notice\r\nis preserved.\r\n\r\n        *       *       *       *       *       *       *\r\n\r\nCopyright (C) 1993 by Sun Microsystems, Inc. All rights reserved.\r\n\r\nDeveloped at SunPro, a Sun Microsystems, Inc. business.\r\nPermission to use, copy, modify, and distribute this\r\nsoftware is freely granted, provided that this notice\r\nis preserved.\r\n\r\n        *       *       *       *       *       *       *\r\n\r\nFIXME: Cephes math lib\r\nCopyright (C) 1984-1998 Stephen L. Moshier\r\n\r\nIt sounds vague, but as to be found at\r\n<http://lists.debian.org/debian-legal/2004/12/msg00295.html>, it gives an\r\nimpression that the author could be willing to give an explicit\r\npermission to distribute those files e.g. under a BSD style license. So\r\nprobably there is no problem here, although it could be good to get a\r\npermission from the author and then add a license into the Cephes files\r\nin MinGW runtime. At least on follow-up it is marked that debian sees the\r\nversion a-like BSD one. As MinGW.org (where those cephes parts are coming\r\nfrom) distributes them now over 6 years, it should be fine.\r\n\r\n===================================\r\nHeaders and IDLs imported from Wine\r\n===================================\r\n\r\nSome header and IDL files were imported from the Wine project. These files\r\nare prominent maked in source. Their copyright belongs to contributors and\r\nthey are distributed under LGPL license.\r\n\r\nDisclaimer\r\n\r\nThis library is free software; you can redistribute it and/or\r\nmodify it under the terms of the GNU Lesser General Public\r\nLicense as published by the Free Software Foundation; either\r\nversion 2.1 of the License, or (at your option) any later version.\r\n\r\nThis library is distributed in the hope that it will be useful,\r\nbut WITHOUT ANY WARRANTY; without even the implied warranty of\r\nMERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU\r\nLesser General Public License for more details.\r\n"
 ;@ .section	.bhash,"dr"
 .Lbhash_build_info:
-;@ .asciz	"{\"format\":1,\"target\":\"x86_64-w64-windows-gnu\",\"runtime_abi\":18,\"runtime_sha256\":\"6aef685d7482a49b25f40d5f67a6379e31449517af0d5e4dc98dacdf75564317\",\"runtime_header_sha256\":\"f6623eaba678a1801e91f04d252d83e522b33a3dd7b5f833e8ff593c18d4a876\",\"compiler_version\":\"0.1.0-SNAPSHOT\",\"compiler_sha256\":\"8f8ac2799220962dd55eabb91758217dbcefbf3777faa687d13be6e53190799b\",\"linker_version\":\"development\",\"libc_build_version\":\"development\",\"mode\":\"release\",\"sanitized\":false,\"llvm_version\":\"development\"}"
+;@ .asciz	"{\"format\":1,\"target\":\"x86_64-w64-windows-gnu\",\"runtime_abi\":18,\"runtime_sha256\":\"c9fa569506682fe83cf659d3eaeff5e4ba8e0d0838066d728e9b8245e8efaf33\",\"runtime_header_sha256\":\"f6623eaba678a1801e91f04d252d83e522b33a3dd7b5f833e8ff593c18d4a876\",\"compiler_version\":\"0.1.0-SNAPSHOT\",\"compiler_sha256\":\"067416d31db0f66dc609178e3cf888f69d3429ba4c0b4edc19003774d83495b1\",\"linker_version\":\"LLD 18.1.8 (compatible with GNU linkers)\",\"libc_build_version\":\"Windows UCRT (Windows 10+)\",\"mode\":\"debug\",\"sanitized\":false,\"llvm_version\":\"18.1.8\",\"networking\":false,\"sqlite\":false,\"postgresql\":false,\"http_server\":false,\"authentication\":false,\"toolchain_id\":\"bhash-windows-x86_64-llvm18-v1\",\"toolchain_sha256\":\"dc3e8db77a73dcc9577c26517a12fce1efd65843c85b660bd6b3e812142411aa\"}"
+;@ .section	.debug_abbrev,"dr"
+.Lsection_abbrev:
+;@ .byte	1
+;@ .byte	17
+;@ .byte	1
+;@ .byte	37
+;@ .byte	14
+;@ .byte	19
+;@ .byte	5
+;@ .byte	3
+;@ .byte	14
+;@ .byte	16
+;@ .byte	23
+;@ .byte	27
+;@ .byte	14
+;@ .ascii	"\264B"
+;@ .byte	25
+;@ .byte	17
+;@ .byte	1
+;@ .byte	18
+;@ .byte	6
+;@ .byte	0
+;@ .byte	0
+;@ .byte	2
+;@ .byte	22
+;@ .byte	0
+;@ .byte	73
+;@ .byte	19
+;@ .byte	3
+;@ .byte	14
+;@ .byte	0
+;@ .byte	0
+;@ .byte	3
+;@ .byte	15
+;@ .byte	0
+;@ .byte	0
+;@ .byte	0
+;@ .byte	4
+;@ .byte	46
+;@ .byte	1
+;@ .byte	17
+;@ .byte	1
+;@ .byte	18
+;@ .byte	6
+;@ .byte	64
+;@ .byte	24
+;@ .byte	3
+;@ .byte	14
+;@ .byte	58
+;@ .byte	11
+;@ .byte	59
+;@ .byte	11
+;@ .byte	39
+;@ .byte	25
+;@ .byte	73
+;@ .byte	19
+;@ .byte	0
+;@ .byte	0
+;@ .byte	5
+;@ .byte	5
+;@ .byte	0
+;@ .byte	2
+;@ .byte	24
+;@ .byte	3
+;@ .byte	14
+;@ .byte	58
+;@ .byte	11
+;@ .byte	59
+;@ .byte	11
+;@ .byte	73
+;@ .byte	19
+;@ .byte	0
+;@ .byte	0
+;@ .byte	6
+;@ .byte	52
+;@ .byte	0
+;@ .byte	2
+;@ .byte	24
+;@ .byte	3
+;@ .byte	14
+;@ .byte	58
+;@ .byte	11
+;@ .byte	59
+;@ .byte	11
+;@ .byte	73
+;@ .byte	19
+;@ .byte	0
+;@ .byte	0
+;@ .byte	7
+;@ .byte	46
+;@ .byte	0
+;@ .byte	17
+;@ .byte	1
+;@ .byte	18
+;@ .byte	6
+;@ .byte	64
+;@ .byte	24
+;@ .byte	3
+;@ .byte	14
+;@ .byte	58
+;@ .byte	11
+;@ .byte	59
+;@ .byte	11
+;@ .byte	39
+;@ .byte	25
+;@ .byte	0
+;@ .byte	0
+;@ .byte	8
+;@ .byte	36
+;@ .byte	0
+;@ .byte	3
+;@ .byte	14
+;@ .byte	62
+;@ .byte	11
+;@ .byte	11
+;@ .byte	11
+;@ .byte	0
+;@ .byte	0
+;@ .byte	0
+;@ .section	.debug_info,"dr"
+.Lsection_info:
+.Lcu_begin0:
+;@ .long	.Ldebug_info_end0-.Ldebug_info_start0
+.Ldebug_info_start0:
+;@ .short	4
+;@ .secrel32	.Lsection_abbrev
+;@ .byte	8
+;@ .byte	1
+;@ .secrel32	.Linfo_string0
+;@ .short	2
+;@ .secrel32	.Linfo_string1
+;@ .secrel32	.Lline_table_start0
+;@ .secrel32	.Linfo_string2
+;@ .quad	.Lfunc_begin2
+;@ .long	.Lfunc_end3-.Lfunc_begin2
+;@ .byte	2
+;@ .long	51
+;@ .secrel32	.Linfo_string3
+;@ .byte	3
+;@ .byte	2
+;@ .long	51
+;@ .secrel32	.Linfo_string4
+;@ .byte	2
+;@ .long	51
+;@ .secrel32	.Linfo_string5
+;@ .byte	4
+;@ .quad	.Lfunc_begin2
+;@ .long	.Lfunc_end2-.Lfunc_begin2
+;@ .byte	1
+;@ .byte	87
+;@ .secrel32	.Linfo_string6
+;@ .byte	1
+;@ .byte	1
+;@ .long	162
+;@ .byte	5
+;@ .byte	3
+;@ .byte	145
+;@ .asciz	"\370"
+;@ .secrel32	.Linfo_string9
+;@ .byte	1
+;@ .byte	1
+;@ .long	162
+;@ .byte	6
+;@ .byte	3
+;@ .byte	145
+;@ .asciz	"\360"
+;@ .secrel32	.Linfo_string10
+;@ .byte	1
+;@ .byte	2
+;@ .long	162
+;@ .byte	6
+;@ .byte	3
+;@ .byte	145
+;@ .asciz	"\350"
+;@ .secrel32	.Linfo_string11
+;@ .byte	1
+;@ .byte	3
+;@ .long	162
+;@ .byte	0
+;@ .byte	7
+;@ .quad	.Lfunc_begin3
+;@ .long	.Lfunc_end3-.Lfunc_begin3
+;@ .byte	1
+;@ .byte	87
+;@ .secrel32	.Linfo_string8
+;@ .byte	1
+;@ .byte	11
+;@ .byte	8
+;@ .secrel32	.Linfo_string7
+;@ .byte	5
+;@ .byte	8
+;@ .byte	0
+.Ldebug_info_end0:
+;@ .section	.debug_str,"dr"
+.Linfo_string:
+.Linfo_string0:
+;@ .asciz	"clang (Bhash native LLVM IR)"
+.Linfo_string1:
+;@ .asciz	"factorial.bhash"
+.Linfo_string2:
+;@ .asciz	"C:\\bhash\\source\\examples"
+.Linfo_string3:
+;@ .asciz	"\340\244\252\340\244\276\340\244\240"
+.Linfo_string4:
+;@ .asciz	"\340\244\265\340\244\270\340\245\215\340\244\244\340\245\201"
+.Linfo_string5:
+;@ .asciz	"\340\244\270\340\244\260\340\245\215\340\244\265\340\244\265\340\244\270\340\245\215\340\244\244\340\245\201"
+.Linfo_string6:
+;@ .asciz	"\340\244\225\340\245\215\340\244\260\340\244\256\340\244\227\340\245\201\340\244\243\340\244\277\340\244\244"
+.Linfo_string7:
+;@ .asciz	"\340\244\252\340\245\202\340\244\260\340\245\215\340\244\243\340\244\276\340\244\202\340\244\225"
+.Linfo_string8:
+;@ .asciz	"\340\244\256\340\245\201\340\244\226\340\245\215\340\244\257"
+.Linfo_string9:
+;@ .asciz	"\340\244\250"
+.Linfo_string10:
+;@ .asciz	"\340\244\253\340\244\262"
+.Linfo_string11:
+;@ .asciz	"\340\244\225"
+;@ .section	.debug_pubnames,"dr"
+;@ .long	.LpubNames_end0-.LpubNames_start0
+.LpubNames_start0:
+;@ .short	2
+;@ .secrel32	.Lcu_begin0
+;@ .long	170
+;@ .long	70
+;@ .asciz	"\340\244\225\340\245\215\340\244\260\340\244\256\340\244\227\340\245\201\340\244\243\340\244\277\340\244\244"
+;@ .long	141
+;@ .asciz	"\340\244\256\340\245\201\340\244\226\340\245\215\340\244\257"
+;@ .long	0
+.LpubNames_end0:
+;@ .section	.debug_pubtypes,"dr"
+;@ .long	.LpubTypes_end0-.LpubTypes_start0
+.LpubTypes_start0:
+;@ .short	2
+;@ .secrel32	.Lcu_begin0
+;@ .long	170
+;@ .long	42
+;@ .asciz	"\340\244\252\340\244\276\340\244\240"
+;@ .long	52
+;@ .asciz	"\340\244\265\340\244\270\340\245\215\340\244\244\340\245\201"
+;@ .long	61
+;@ .asciz	"\340\244\270\340\244\260\340\245\215\340\244\265\340\244\265\340\244\270\340\245\215\340\244\244\340\245\201"
+;@ .long	162
+;@ .asciz	"\340\244\252\340\245\202\340\244\260\340\245\215\340\244\243\340\244\276\340\244\202\340\244\225"
+;@ .long	0
+.LpubTypes_end0:
+;@ .section	.debug_line,"dr"
+.Lsection_line:
+.Lline_table_start0:

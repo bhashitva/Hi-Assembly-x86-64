@@ -72,8 +72,9 @@ def elf_sections(data):
 
 
 def select_function(path, sections, ranges, symbol, map_path):
-    if map_path or ranges is not None:
-        map_path = map_path or path.with_suffix(".map")
+    if map_path is None and ranges is not None and path.with_suffix(".map").is_file():
+        map_path = path.with_suffix(".map")
+    if map_path is not None:
         if not map_path.is_file():
             raise ValueError("A PE function needs a matching linker map. Use --map PATH")
         entries = re.findall(r"(?m)^\s*[0-9a-fA-F]+:[0-9a-fA-F]+\s+(\S+)\s+([0-9a-fA-F]{8,16})\s",
@@ -89,11 +90,16 @@ def select_function(path, sections, ranges, symbol, map_path):
             end = min(following, default=None)
     else:
         output = h.llvm("llvm-nm", "--print-size", "--defined-only", path)
-        matches = re.findall(r"(?m)^([0-9a-fA-F]+)\s+([0-9a-fA-F]+)\s+[Tt]\s+" + re.escape(symbol) + r"$", output)
+        symbols = re.findall(r"(?m)^([0-9a-fA-F]+)\s+([0-9a-fA-F]+)\s+[Tt]\s+(\S+)$", output)
+        matches = [(address, size) for address, size, name in symbols if name == symbol]
         if len(matches) != 1:
-            raise ValueError(f"Missing or ambiguous ELF symbol {symbol}")
+            raise ValueError(f"Missing or ambiguous function symbol {symbol}. A stripped PE may need --map PATH")
         start, size = (int(part, 16) for part in matches[0])
-        end = start + size
+        # PE symbols have no size. Use the x64 unwind entry, or the next text
+        # symbol for a leaf routine without unwind information.
+        end = start + size if size else (ranges or {}).get(start)
+        if end is None:
+            end = min((int(addr, 16) for addr, _, _ in symbols if int(addr, 16) > start), default=None)
     for section in sections:
         limit = section.address + len(section.data)
         if section.address <= start < limit:

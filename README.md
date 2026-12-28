@@ -11,7 +11,7 @@ The [Bhash source](examples/factorial.bhash) computes 5! and prints **१२०*
 | Stage | File | What to look for |
 | --- | --- | --- |
 | 1. Source | [factorial.bhash](examples/factorial.bhash) | `फल = फल * क` multiplies the running result by the counter. |
-| 2. Before assembly | [factorial.hasm](examples/factorial.hasm) | Find `bfn0:` and the loop under `.LBB2_1:`. This file is the input to the build. |
+| 2. Before assembly | [factorial.hasm](examples/factorial.hasm) | Find `bfn0:` and the loop under `.LBB2_1:`. Bhash writes this file before assembling the program. |
 | 3. Machine code | `factorial.exe` | The linker resolves function calls and includes the Bhash runtime. Running the program prints `१२०`. |
 | 4. After disassembly | [factorial.recovered.hasm](examples/factorial.recovered.hasm) | The disassembler recovered the 231-byte function from the executable and verified that reassembling it reproduced every byte. |
 
@@ -22,20 +22,20 @@ The multiplication appears in both files.
 रूप २०७२ सच्चिह्न-गुणा आर-ए-एक्स, ६४ [आर-एस-पी + १०४]
 ```
 
-The first line is the compiler's instruction. The second includes the exact encoding form from the executable. The compiler listing carries labels, linker symbols and data. The recovered listing describes the bytes that actually exist in the executable, including numeric branch displacements.
+The first line comes from Bhash’s `--emit-hasm` option. The second includes the exact encoding form from the executable. The compiler listing carries labels, linker symbols and data. The recovered listing describes the bytes that actually exist in the executable, including numeric branch displacements.
 
 ## Run the showcase
 
-Install [Python, LLVM and iced-x86](docs/SETUP.md), a JDK 17 or newer and the [Bhash 0.34.0 compiler JAR](https://github.com/bhashitva/bhash/releases/tag/bhash-0.34.0). On Windows, install the C++ build tools, Windows SDK and LLVM's `lld-link`. Run these commands from a shell with the tools available.
+Install [Python, LLVM and iced-x86](docs/SETUP.md), a JDK 17 or newer and the [Bhash 0.35.0 compiler JAR](https://github.com/bhashitva/bhash/releases/tag/bhash-0.35.0). Install the Bhash LLVM 18 native toolchain and LLVM's inspection tools. Run these commands from a shell with the tools available.
 
 ```sh
 git clone https://github.com/bhashitva/Hi-Assembly-x86-64.git
 cd Hi-Assembly-x86-64
 python -m pip install -r requirements.txt
-python -X utf8 examples/showcase.py --bhash-jar path/to/bhash-compiler-0.34.0.jar
+python -X utf8 examples/showcase.py --bhash-jar path/to/bhash-compiler-0.35.0.jar
 ```
 
-The script writes its files under `build/factorial-demo/`. The [step-by-step guide](docs/PROGRAMS.md) explains the individual commands, the compiler prerequisites and how to inspect every executable section.
+The script runs `java -jar bhash-compiler-0.35.0.jar compile` with `--target native --debug --emit-hasm` and writes its files under `build/factorial-demo/`. The [step-by-step guide](docs/PROGRAMS.md) explains the individual commands, the compiler prerequisites and how to inspect every executable section.
 
 ## Use your own program
 

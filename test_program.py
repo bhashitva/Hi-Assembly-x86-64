@@ -3,6 +3,7 @@ from pathlib import Path
 import struct
 import tempfile
 import unittest
+from unittest.mock import patch
 
 import executable
 import hindi
@@ -70,6 +71,11 @@ multiply:
         sections, ranges = executable.pe_sections(data)
         self.assertEqual([s.name for s in sections], [".text", ".more"])
         self.assertEqual(executable.select_function(path, sections, ranges, "f", None).data, b"\x90\xc3")
+        path.with_suffix(".map").unlink()
+        # Bhash executables carry COFF symbols. The PE unwind table supplies
+        # the function length when the symbol has size zero.
+        with patch.object(hindi, "llvm", return_value="140001000 00000000 t f\n"):
+            self.assertEqual(executable.select_function(path, sections, ranges, "f", None).data, b"\x90\xc3")
         for section in sections:
             listing = executable.listing(section)
             self.assertEqual(hindi.assemble(listing, self.folder), section.data)
