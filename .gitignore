@@ -1,0 +1,14 @@
+.deps/
+__pycache__/
+.venv/
+build/
+outputs/
+*.py[cod]
+*.bin
+*.obj
+*.o
+*.exe
+*.dll
+*.lib
+*.exp
+decoded.hasm
