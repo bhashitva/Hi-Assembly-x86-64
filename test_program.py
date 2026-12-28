@@ -1,0 +1,96 @@
+"""Regression checks for compiler listings and executable extraction."""
+from pathlib import Path
+import struct
+import tempfile
+import unittest
+
+import executable
+import hindi
+import native
+
+
+class ProgramTests(unittest.TestCase):
+    def setUp(self):
+        temp = tempfile.TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        self.folder = Path(temp.name)
+
+    def test_compiler_text_preserves_symbols_and_data(self):
+        source = """.intel_syntax noprefix
+.text
+.globl multiply
+multiply:
+    mov rax, qword ptr [rsp + 16]
+    imul rax, r8
+    call external_name
+    ret
+.section .rodata
+.string "x#y"
+"""
+        listing = native.translate_assembly(source, "c", native.TARGET)
+        self.assertIn("रखो आर-ए-एक्स, ६४ [आर-एस-पी + १६]", listing)
+        self.assertIn("सच्चिह्न-गुणा आर-ए-एक्स, आर-८", listing)
+        self.assertIn("बुलाओ external_name", listing)
+        self.assertEqual(native.intel_assembly(listing).splitlines(), [x.strip() for x in source.splitlines()])
+        edited = listing.replace("सच्चिह्न-गुणा", "जोड़ो")
+        self.assertIn("add rax, r8", native.intel_assembly(edited))
+
+    def test_compiler_emits_before_assembly(self):
+        source = self.folder / "square.c"
+        listing = self.folder / "square.hasm"
+        obj = self.folder / "square.o"
+        source.write_text("int square(int x) { return x * x; }\n", encoding="utf-8")
+        native.compile_source(source, listing)
+        self.assertIn("सच्चिह्न-गुणा", listing.read_text(encoding="utf-8"))
+        self.assertFalse(obj.exists())
+        native.build(listing, obj, link=False)
+        self.assertTrue(obj.stat().st_size > 0)
+
+    def test_pe_extraction_ignores_data_and_file_padding(self):
+        # A PE32+ image with three sections and one named function.
+        data = bytearray(0x500)
+        data[:2] = b"MZ"
+        struct.pack_into("<I", data, 60, 0x80)
+        struct.pack_into("<4sHH", data, 0x80, b"PE\0\0", 0x8664, 3)
+        struct.pack_into("<H", data, 0x94, 0xf0)
+        struct.pack_into("<H", data, 0x98, 0x20b)
+        struct.pack_into("<Q", data, 0xb0, 0x140000000)
+        for i, (name, size, flags) in enumerate(((b".text", 4, 0x60000020),
+                                                 (b".more", 2, 0x60000020),
+                                                 (b".pdata", 12, 0x40000040))):
+            pos = 0x188 + 40 * i
+            struct.pack_into("<8sIIII", data, pos, name, size, 0x1000 * (i + 1), 0x100, 0x200 + i * 0x100)
+            struct.pack_into("<I", data, pos + 36, flags)
+        data[0x200:0x204] = b"\x90\xc3\x0f\xff"
+        data[0x300:0x302] = b"\x90\xc3"
+        struct.pack_into("<III", data, 0x400, 0x1000, 0x1002, 0)
+        path = self.folder / "test.exe"
+        path.write_bytes(data)
+        path.with_suffix(".map").write_text(" 0001:00000000 f 0000000140001000 test.obj\n")
+        sections, ranges = executable.pe_sections(data)
+        self.assertEqual([s.name for s in sections], [".text", ".more"])
+        self.assertEqual(executable.select_function(path, sections, ranges, "f", None).data, b"\x90\xc3")
+        for section in sections:
+            listing = executable.listing(section)
+            self.assertEqual(hindi.assemble(listing, self.folder), section.data)
+        with self.assertRaises(ValueError):
+            executable.extract(path, self.folder / "single.hasm")
+        with self.assertRaises(ValueError):
+            executable.pe_sections(data[:0x210])
+
+    def test_elf_code_section(self):
+        data = bytearray(320)
+        data[:6] = b"\x7fELF\x02\x01"
+        struct.pack_into("<H", data, 18, 62)
+        struct.pack_into("<Q", data, 40, 64)
+        struct.pack_into("<HHH", data, 58, 64, 3, 1)
+        struct.pack_into("<IIQQQQ", data, 128, 0, 3, 0, 0, 256, 7)
+        struct.pack_into("<IIQQQQ", data, 192, 1, 1, 6, 0x401000, 272, 2)
+        data[256:263] = b"\0.text\0"
+        data[272:274] = b"\x90\xc3"
+        sections, _ = executable.elf_sections(data)
+        self.assertEqual(sections, [executable.Section(".text", 0x401000, b"\x90\xc3")])
+
+
+if __name__ == "__main__":
+    unittest.main()

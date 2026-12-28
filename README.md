@@ -1,75 +1,71 @@
 # Hi-Assembly x86-64
 
-Write x86-64 assembly in Hindi and turn raw machine code back into a Devanagari listing. The assembler reads UTF-8 source, uses destination-first operands and spells each register letter separately. For example, RAX is `आर-ए-एक्स`.
+**See a program in Hindi assembly before it becomes machine code, or recover Hindi assembly from an existing x86-64 executable.**
 
-**[हिंदी में शुरू करें](docs/HI.md)** · [Installation](docs/SETUP.md) · [Usage and C integration](docs/USAGE.md) · [Instruction reference](docs/REFERENCE.md) · [Download the workbook](docs/Hindi-x86-64.xlsx)
+[Run the factorial showcase](docs/PROGRAMS.md#run-the-bhash-showcase) · [Installation](docs/SETUP.md) · [हिंदी में शुरू करें](docs/HI.md) · [Instruction workbook](docs/Hindi-x86-64.xlsx)
 
-```asm
-रखो आर-ए-एक्स, ०
-रखो आर-सी-एक्स, ५
-चक्र:
-जोड़ो आर-ए-एक्स, आर-सी-एक्स
-घटाओ आर-सी-एक्स
-अशून्य-पर-कूदो चक्र
-लौटो
+## Follow one program from source to executable and back
+
+The [Bhash source](examples/factorial.bhash) computes 5! and prints **१२०**. These are the actual Windows listings from the showcase. You can read them here without installing a compiler.
+
+| Stage | File | What to look for |
+| --- | --- | --- |
+| 1. Source | [factorial.bhash](examples/factorial.bhash) | `फल = फल * क` multiplies the running result by the counter. |
+| 2. Before assembly | [factorial.hasm](examples/factorial.hasm) | Find `bfn0:` and the loop under `.LBB2_1:`. This file is the input to the build. |
+| 3. Machine code | `factorial.exe` | The linker resolves function calls and includes the Bhash runtime. Running the program prints `१२०`. |
+| 4. After disassembly | [factorial.recovered.hasm](examples/factorial.recovered.hasm) | The disassembler recovered the 231-byte function from the executable and verified that reassembling it reproduced every byte. |
+
+The multiplication appears in both files.
+
+```text
+सच्चिह्न-गुणा आर-ए-एक्स, ६४ [आर-एस-पी + १०४]
+रूप २०७२ सच्चिह्न-गुणा आर-ए-एक्स, ६४ [आर-एस-पी + १०४]
 ```
 
-This [example](sum.hasm) sums 1 through 5 and returns 15 in RAX. The CLI produces a flat sequence of code bytes. For a callable function, the [C example](docs/USAGE.md#call-hindi-assembly-from-c) puts those bytes in an object file with a named symbol and links it into a program.
+The first line is the compiler's instruction. The second includes the exact encoding form from the executable. The compiler listing carries labels, linker symbols and data. The recovered listing describes the bytes that actually exist in the executable, including numeric branch displacements.
 
-## Quick start
+## Run the showcase
 
-Install Git, Python 3.11 and LLVM with `clang`, `llvm-objcopy` and `llvm-objdump`. The Windows checks used Python 3.11.9, LLVM 23.1.4 and iced-x86 1.21.0. The [setup guide](docs/SETUP.md) covers Windows, Linux, offline installation and optional Intel XED support.
+Install [Python, LLVM and iced-x86](docs/SETUP.md), a JDK 17 or newer and the [Bhash 0.34.0 compiler JAR](https://github.com/bhashitva/bhash/releases/tag/bhash-0.34.0). On Windows, install the C++ build tools, Windows SDK and LLVM's `lld-link`. Run these commands from a shell with the tools available.
 
 ```sh
 git clone https://github.com/bhashitva/Hi-Assembly-x86-64.git
 cd Hi-Assembly-x86-64
-python -m venv .venv
+python -m pip install -r requirements.txt
+python -X utf8 examples/showcase.py --bhash-jar path/to/bhash-compiler-0.34.0.jar
 ```
 
-Activate the environment with `. .venv/bin/activate` on Linux or use `.venv\Scripts\python.exe` in place of `python` in PowerShell. On systems that use `python3.11`, use that name to create the environment.
+The script writes its files under `build/factorial-demo/`. The [step-by-step guide](docs/PROGRAMS.md) explains the individual commands, the compiler prerequisites and how to inspect every executable section.
+
+## Use your own program
 
 ```sh
-python -m pip install -r requirements.txt
+python -X utf8 hindi.py compile program.c build/program.hasm
+python -X utf8 hindi.py build build/program.hasm build/program.exe
+python -X utf8 hindi.py dis build/program.exe build/listings
+```
+
+On Linux, use `build/program` as the executable name. The three commands can run independently. For an existing executable, start with `dis`. The output directory receives one `.hasm` file per executable section. Supply `--function NAME` to isolate one routine when a linker map or symbol table is available.
+
+The compiler bridge supports C, C++, standalone Bhash programs, Rust library code and LLVM IR. For other languages, use a compiler that can emit x86-64 Intel assembly, then pass the `.s` file to `compile`. The [guide](docs/PROGRAMS.md#other-languages) explains the required syntax and how to provide runtime libraries. The executable reader supports Windows PE32+ and Linux ELF64 on x86-64.
+
+## Write Hindi assembly directly
+
+For handwritten routines and raw byte streams, use `asm` and `dis`. See the [Hindi syntax and C calling example](docs/USAGE.md) and the [encoding reference](docs/REFERENCE.md).
+
+```sh
 python -X utf8 hindi.py asm sum.hasm sum.bin
 python -X utf8 hindi.py dis sum.bin decoded.hasm
 python -X utf8 hindi.py asm decoded.hasm rebuilt.bin
-python -c "from pathlib import Path; a=Path('sum.bin').read_bytes(); assert a==Path('rebuilt.bin').read_bytes(); print(a.hex(' '))"
+python -c "from pathlib import Path; assert Path('sum.bin').read_bytes() == Path('rebuilt.bin').read_bytes()"
 ```
 
-Expected output
+The [sum routine](sum.hasm) returns 15 in RAX, spelled `आर-ए-एक्स`. This workflow produces 23 raw instruction bytes. Use `build` for the compiler listing that carries the information needed to link a program.
 
-```text
-48 c7 c0 00 00 00 00 48 c7 c1 05 00 00 00 48 01 c8 48 ff c9 75 f8 c3
-```
-
-The disassembler checks the reassembled bytes before writing the listing. It reconstructs local labels from byte offsets. In this example, `चक्र` becomes `स्थान१४`. The original comments and label names are lost when assembling.
-
-## What you can do
-
-- **Write and inspect routines.** Use `asm` to assemble a source file and `dis` to inspect a raw code fragment. Use `--forms` on disassembly to see the selected opcode and operand forms.
-- **Call a function from C.** The [worked example](docs/USAGE.md#call-hindi-assembly-from-c) accepts a 64-bit argument and handles Windows x64 and Linux System V register conventions.
-- **Translate instruction names.** The [workbook](docs/Hindi-x86-64.xlsx) contains 2,118 entries including aliases, plus a register sheet. The [reference](docs/REFERENCE.md) explains memory, branches, vector operations, APX and encoding choices.
-- **Check newer encodings.** Intel XED adds newer forms outside iced-x86. The [setup guide](docs/SETUP.md#optional-intel-xed-support) explains how to build the pinned version.
-
-The tool operates in 64-bit mode. Supply an instruction stream that starts at an instruction boundary. For an executable or object file, extract a known code range first. The CLI has no linker, relocation handling or executable loader. Execution requires a compatible processor, operating system and calling convention.
-
-## Verification
+## Verify the installation
 
 ```sh
-python -X utf8 -m unittest -v test_forms
+python -X utf8 -m unittest -v test_forms test_program
 ```
 
-The base installation runs six tests and skips 13 that require XED or its optional native libraries. The full Windows setup passed all 19 tests. The [reference](docs/REFERENCE.md) documents the larger register, address and immediate sweeps and their coverage limits.
-
-## Project layout
-
-| File | Purpose |
-| --- | --- |
-| [hindi.py](hindi.py) | CLI, Hindi vocabulary, labels, LLVM assembly and disassembly |
-| [forms.py](forms.py) | iced-x86 encoding selection and byte-preserving output |
-| [xed_codec.py](xed_codec.py) | Optional Intel XED adapter |
-| [arithmetic.tsv](arithmetic.tsv), [logical.tsv](logical.tsv), [transfer.tsv](transfer.tsv), [remaining.tsv](remaining.tsv) | Instruction names, operand counts and encoding data |
-| [examples/](examples/) | Hindi function, native wrapper and C caller |
-| [test_forms.py](test_forms.py) | Regression tests, including explicit forms and round trips |
-
-Keep the Python files and TSV tables together. The project reads the tables relative to its source files.
+The base installation runs 10 tests. The full Windows configuration with the optional [Intel XED libraries](docs/SETUP.md#optional-intel-xed-support) runs 23. The [reference](docs/REFERENCE.md) records the larger register, address and immediate sweeps, including the limits of their coverage.

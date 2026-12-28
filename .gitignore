@@ -11,4 +11,7 @@ outputs/
 *.dll
 *.lib
 *.exp
+*.jar
+*.map
+*.class
 decoded.hasm

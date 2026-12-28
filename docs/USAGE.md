@@ -2,6 +2,8 @@
 
 [Setup](SETUP.md) · [Instruction names](Hindi-x86-64.xlsx) · [Encoding reference](REFERENCE.md)
 
+For compiling a high-level source file or disassembling an existing executable, start with the [program guide](PROGRAMS.md). This page covers handwritten Hindi assembly and raw code.
+
 Run the commands from the repository root after installing the prerequisites. The examples use `python` for the virtual environment's interpreter. In PowerShell, use `& .\.venv\Scripts\python.exe` in its place if the environment is inactive.
 
 ## Write a source file
@@ -126,7 +128,7 @@ With [Intel XED installed](SETUP.md#optional-intel-xed-support), try the followi
 वेक्टर-जोड़ो-बी-एफ़-१६ ज़ेड-एम-एम-१ {के-२} {शून्य}, ज़ेड-एम-एम-३, १६ [आर-२० + आर-२१*४ + ३२] {प्रसारण-३२}
 ~~~
 
-Use `dis --forms` with the input and output paths to inspect the resulting `एक्स-ई-डी` forms. Encoding and disassembly can be done on a machine that lacks these CPU features. To run a routine, confirm that its instructions and register state are supported by the processor and operating system. The CLI only reads and writes files.
+Use `dis --forms` with the input and output paths to inspect the resulting `एक्स-ई-डी` forms. Encoding and disassembly can be done on a machine that lacks these CPU features. To run a routine, confirm that its instructions and register state are supported by the processor and operating system. The `asm` and `dis` commands only read and write files.
 
 For an error, check the reported line, spelling, operand width and available backend. Inspect the form number if an instruction was copied from a disassembly. Unsupported instructions, truncated bytes or an encoding that cannot be reproduced exactly can stop disassembly. The [setup guide](SETUP.md#troubleshooting) covers missing dependencies.
 

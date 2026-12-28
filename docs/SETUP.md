@@ -2,6 +2,8 @@
 
 [Overview](../README.md) · [Usage](USAGE.md) · [Instruction reference](REFERENCE.md)
 
+For compiling high-level programs, see the [program guide](PROGRAMS.md). The Bhash showcase additionally needs a JDK, the Bhash 0.34.0 compiler JAR and a native C toolchain.
+
 ## Prerequisites
 
 | Component | Purpose |
@@ -34,7 +36,7 @@ $py = ".\.venv\Scripts\python.exe"
 & $py -X utf8 hindi.py dis sum.bin decoded.hasm
 & $py -X utf8 hindi.py asm decoded.hasm rebuilt.bin
 & $py -c "from pathlib import Path; assert Path('sum.bin').read_bytes() == Path('rebuilt.bin').read_bytes()"
-& $py -X utf8 -m unittest -v test_forms
+& $py -X utf8 -m unittest -v test_forms test_program
 ~~~
 
 If a different Python version is first on PATH, use `py -3.11 -m venv .venv` for the environment creation step. The remaining commands use the environment's interpreter directly.
@@ -55,7 +57,7 @@ python -X utf8 hindi.py asm sum.hasm sum.bin
 python -X utf8 hindi.py dis sum.bin decoded.hasm
 python -X utf8 hindi.py asm decoded.hasm rebuilt.bin
 cmp sum.bin rebuilt.bin
-python -X utf8 -m unittest -v test_forms
+python -X utf8 -m unittest -v test_forms test_program
 ~~~
 
 A successful byte comparison is silent. The basic installation skips XED-specific tests. The example program produces 23 instruction bytes.
@@ -115,10 +117,10 @@ These two DLLs speed up large listings with repeated register, address or immedi
 ~~~powershell
 cl /nologo /utf-8 /O2 /LD /DXED_DLL /I build\xed\include\public\xed /I build\xed\obj xed_batch.c build\xed\obj\xed.lib /link /OUT:.deps\xed_batch.dll
 cl /nologo /utf-8 /O2 /LD /DXED_DLL /I build\xed\include\public\xed /I build\xed\obj xed_address.c build\xed\obj\xed.lib /link /OUT:.deps\xed_address.dll
-& $py -X utf8 -m unittest -v test_forms
+& $py -X utf8 -m unittest -v test_forms test_program
 ~~~
 
-The full Windows configuration runs 19 tests. The base installation runs six and skips 13. The native library loaders look for DLLs, so the Linux setup uses the scalar XED adapter.
+The full Windows configuration runs 23 tests. The base installation runs 10 and skips 13. The native library loaders look for DLLs, so the Linux setup uses the scalar XED adapter.
 
 ## Troubleshooting
 

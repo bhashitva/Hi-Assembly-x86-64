@@ -1,0 +1,439 @@
+; Hi-Assembly x86-64 bhash x86_64-pc-windows-msvc
+;@ .def	@feat.00;
+;@ .scl	3;
+;@ .type	0;
+;@ .endef
+;@ .globl	@feat.00
+;@ @feat.00 = 0
+;@ .intel_syntax noprefix
+;@ .file	"program.ll"
+;@ .def	bhash_is_type;
+;@ .scl	3;
+;@ .type	32;
+;@ .endef
+;@ .text
+;@ .p2align	4
+bhash_is_type:
+;@ .seh_proc bhash_is_type
+घटाना आर-एस-पी, ४८
+;@ .seh_stackalloc 48
+;@ .seh_endprologue
+रखो ६४ [आर-एस-पी + ३२], आर-डी-एक्स
+रखो ६४ [आर-एस-पी + ४०], आर-सी-एक्स
+तुलना आर-सी-एक्स, ०
+बराबर-पर-कूदो .LBB0_6
+रखो आर-ए-एक्स, ६४ [आर-एस-पी + ४०]
+रखो आर-ए-एक्स, ६४ [आर-ए-एक्स]
+रखो आर-सी-एक्स, ६४ [आर-ए-एक्स + १६]
+रखो ६४ [आर-एस-पी + ८], आर-सी-एक्स
+रखो आर-ए-एक्स, ६४ [आर-ए-एक्स + २४]
+रखो ६४ [आर-एस-पी + १६], आर-ए-एक्स
+विशेष-या ई-ए-एक्स, ई-ए-एक्स
+रखो ६४ [आर-एस-पी + २४], आर-ए-एक्स
+.LBB0_2:
+रखो आर-सी-एक्स, ६४ [आर-एस-पी + ८]
+रखो आर-ए-एक्स, ६४ [आर-एस-पी + २४]
+रखो ६४ [आर-एस-पी], आर-ए-एक्स
+तुलना आर-ए-एक्स, आर-सी-एक्स
+ऊपर-या-बराबर-पर-कूदो .LBB0_6
+रखो आर-ए-एक्स, ६४ [आर-एस-पी + १६]
+रखो आर-सी-एक्स, ६४ [आर-एस-पी]
+रखो आर-डी-एक्स, ६४ [आर-एस-पी + ३२]
+तुलना ६४ [आर-ए-एक्स + ८*आर-सी-एक्स], आर-डी-एक्स
+बराबर-पर-कूदो .LBB0_5
+रखो आर-ए-एक्स, ६४ [आर-एस-पी]
+जोड़ो आर-ए-एक्स, १
+रखो ६४ [आर-एस-पी + २४], आर-ए-एक्स
+कूदो .LBB0_2
+.LBB0_5:
+रखो ए-एल, १
+;@ .seh_startepilogue
+जोड़ो आर-एस-पी, ४८
+;@ .seh_endepilogue
+लौटो
+.LBB0_6:
+विशेष-या ई-ए-एक्स, ई-ए-एक्स
+;@ .seh_startepilogue
+जोड़ो आर-एस-पी, ४८
+;@ .seh_endepilogue
+लौटो
+;@ .seh_endproc
+;@ .def	bhash_any_equal;
+;@ .scl	3;
+;@ .type	32;
+;@ .endef
+;@ .p2align	4
+bhash_any_equal:
+;@ .seh_proc bhash_any_equal
+घटाना आर-एस-पी, ४०
+;@ .seh_stackalloc 40
+;@ .seh_endprologue
+रखो आर-८, आर-डी-एक्स
+रखो आर-डी-एक्स, आर-सी-एक्स
+रखो ई-सी-एक्स, ५
+बुलाओ bh_value_same
+जाँचो ई-ए-एक्स, ई-ए-एक्स
+असमान-पर-लगाओ ए-एल
+;@ .seh_startepilogue
+जोड़ो आर-एस-पी, ४०
+;@ .seh_endepilogue
+लौटो
+;@ .seh_endproc
+;@ .def	bfn0;
+;@ .scl	3;
+;@ .type	32;
+;@ .endef
+;@ .p2align	4
+bfn0:
+;@ .seh_proc bfn0
+घटाना आर-एस-पी, १८४
+;@ .seh_stackalloc 184
+;@ .seh_endprologue
+रखो ६४ [आर-एस-पी + ४८], आर-सी-एक्स
+पता-लो आर-डी-एक्स, [आर-आई-पी + .Ltext0]
+पता-लो आर-८, [आर-आई-पी + .Ltext1]
+पता-लो आर-सी-एक्स, [आर-एस-पी + १६०]
+बुलाओ bh_trace_enter
+रखो आर-सी-एक्स, ६४ [आर-एस-पी + ४८]
+पता-लो आर-ए-एक्स, [आर-एस-पी + १२८]
+रखो ६४ [आर-एस-पी + ५६], आर-ए-एक्स
+पता-लो आर-ए-एक्स, [आर-एस-पी + ९६]
+रखो ६४ [आर-एस-पी + ६४], आर-ए-एक्स
+पता-लो आर-ए-एक्स, [आर-एस-पी + १२०]
+रखो ६४ [आर-एस-पी + ७२], आर-ए-एक्स
+पता-लो आर-ए-एक्स, [आर-एस-पी + ११२]
+रखो ६४ [आर-एस-पी + ८०], आर-ए-एक्स
+पता-लो आर-ए-एक्स, [आर-एस-पी + १०४]
+रखो ६४ [आर-एस-पी + ८८], आर-ए-एक्स
+रखो ६४ [आर-एस-पी + १२०], आर-सी-एक्स
+पता-लो आर-सी-एक्स, [आर-एस-पी + १३६]
+पता-लो आर-डी-एक्स, [आर-एस-पी + १२८]
+विशेष-या ई-ए-एक्स, ई-ए-एक्स
+रखो आर-८-डी, ई-ए-एक्स
+बुलाओ bh_roots_push
+रखो ६४ [आर-एस-पी + ११२], १
+रखो ६४ [आर-एस-पी + १०४], २
+.LBB2_1:
+रखो आर-ए-एक्स, ६४ [आर-एस-पी + १०४]
+तुलना आर-ए-एक्स, ६४ [आर-एस-पी + १२०]
+बड़ा-पर-कूदो .LBB2_3
+रखो आर-ए-एक्स, ६४ [आर-एस-पी + ११२]
+सच्चिह्न-गुणा आर-ए-एक्स, ६४ [आर-एस-पी + १०४]
+रखो ६४ [आर-एस-पी + ११२], आर-ए-एक्स
+रखो आर-ए-एक्स, ६४ [आर-एस-पी + १०४]
+जोड़ो आर-ए-एक्स, १
+रखो ६४ [आर-एस-पी + १०४], आर-ए-एक्स
+कूदो .LBB2_1
+.LBB2_3:
+रखो आर-ए-एक्स, ६४ [आर-एस-पी + ११२]
+रखो ६४ [आर-एस-पी + ४०], आर-ए-एक्स
+बुलाओ bh_trace_leave
+पता-लो आर-सी-एक्स, [आर-एस-पी + १३६]
+बुलाओ bh_roots_pop
+रखो आर-ए-एक्स, ६४ [आर-एस-पी + ४०]
+;@ .seh_startepilogue
+जोड़ो आर-एस-पी, १८४
+;@ .seh_endepilogue
+लौटो
+;@ .seh_endproc
+;@ .def	bfn1;
+;@ .scl	3;
+;@ .type	32;
+;@ .endef
+;@ .p2align	4
+bfn1:
+;@ .seh_proc bfn1
+घटाना आर-एस-पी, १०४
+;@ .seh_stackalloc 104
+;@ .seh_endprologue
+पता-लो आर-डी-एक्स, [आर-आई-पी + .Ltext2]
+पता-लो आर-८, [आर-आई-पी + .Ltext3]
+पता-लो आर-सी-एक्स, [आर-एस-पी + ८०]
+बुलाओ bh_trace_enter
+पता-लो आर-ए-एक्स, [आर-एस-पी + ४८]
+रखो ६४ [आर-एस-पी + ४०], आर-ए-एक्स
+पता-लो आर-सी-एक्स, [आर-एस-पी + ५६]
+पता-लो आर-डी-एक्स, [आर-एस-पी + ४८]
+विशेष-या ई-ए-एक्स, ई-ए-एक्स
+रखो आर-८-डी, ई-ए-एक्स
+बुलाओ bh_roots_push
+पता-लो आर-सी-एक्स, [आर-आई-पी + .Ltext4]
+बुलाओ bh_trace_at
+पता-लो आर-सी-एक्स, [आर-आई-पी + .Ltext4]
+बुलाओ bh_trace_at
+रखो ई-सी-एक्स, ५
+बुलाओ bfn0
+रखो आर-सी-एक्स, आर-ए-एक्स
+बुलाओ bh_print_int
+बुलाओ bh_print_end
+बुलाओ bh_trace_leave
+पता-लो आर-सी-एक्स, [आर-एस-पी + ५६]
+बुलाओ bh_roots_pop
+निष्क्रिय
+;@ .seh_startepilogue
+जोड़ो आर-एस-पी, १०४
+;@ .seh_endepilogue
+लौटो
+;@ .seh_endproc
+;@ .def	bhash_entry;
+;@ .scl	3;
+;@ .type	32;
+;@ .endef
+;@ .p2align	4
+bhash_entry:
+;@ .seh_proc bhash_entry
+घटाना आर-एस-पी, ४०
+;@ .seh_stackalloc 40
+;@ .seh_endprologue
+बुलाओ bfn1
+विशेष-या ई-ए-एक्स, ई-ए-एक्स
+;@ .seh_startepilogue
+जोड़ो आर-एस-पी, ४०
+;@ .seh_endepilogue
+लौटो
+;@ .seh_endproc
+;@ .def	main;
+;@ .scl	2;
+;@ .type	32;
+;@ .endef
+;@ .globl	main
+;@ .p2align	4
+main:
+;@ .seh_proc main
+घटाना आर-एस-पी, ५६
+;@ .seh_stackalloc 56
+;@ .seh_endprologue
+रखो ६४ [आर-एस-पी + ४०], आर-डी-एक्स
+रखो ३२ [आर-एस-पी + ३६], ई-सी-एक्स
+बुलाओ bh_runtime_abi_v18
+बुलाओ bh_runtime_init
+रखो ई-सी-एक्स, ३२ [आर-एस-पी + ३६]
+रखो आर-डी-एक्स, ६४ [आर-एस-पी + ४०]
+बुलाओ bh_application_arguments
+पता-लो आर-सी-एक्स, [आर-आई-पी + ".Lclass-5"]
+पता-लो आर-डी-एक्स, [आर-आई-पी + ".Ltypeinfo-5"]
+बुलाओ bh_exception_configure
+पता-लो आर-सी-एक्स, [आर-आई-पी + .Lstatic_roots]
+विशेष-या ई-ए-एक्स, ई-ए-एक्स
+रखो ई-डी-एक्स, ई-ए-एक्स
+बुलाओ bh_static_roots_configure
+रखो ई-सी-एक्स, ३२ [आर-एस-पी + ३६]
+रखो आर-डी-एक्स, ६४ [आर-एस-पी + ४०]
+पता-लो आर-८, [आर-आई-पी + .Ltext5]
+बुलाओ bh_print_licenses_if_requested
+रखो ई-सी-एक्स, ३२ [आर-एस-पी + ३६]
+रखो आर-डी-एक्स, ६४ [आर-एस-पी + ४०]
+रखो ३२ [आर-एस-पी + ४८], ई-ए-एक्स
+पता-लो आर-८, [आर-आई-पी + .Lbhash_build_info]
+बुलाओ bh_print_build_info_if_requested
+रखो ई-सी-एक्स, ३२ [आर-एस-पी + ४८]
+या ई-सी-एक्स, ई-ए-एक्स
+विशेष-या ई-ए-एक्स, ई-ए-एक्स
+तुलना ई-सी-एक्स, ०
+रखो ३२ [आर-एस-पी + ५२], ई-ए-एक्स
+अशून्य-पर-कूदो .LBB5_2
+पता-लो आर-सी-एक्स, [आर-आई-पी + bhash_entry]
+बुलाओ bh_run
+रखो ३२ [आर-एस-पी + ३२], ई-ए-एक्स
+बुलाओ bh_shutdown
+रखो ई-ए-एक्स, ३२ [आर-एस-पी + ३२]
+रखो ३२ [आर-एस-पी + ५२], ई-ए-एक्स
+.LBB5_2:
+रखो ई-ए-एक्स, ३२ [आर-एस-पी + ५२]
+;@ .seh_startepilogue
+जोड़ो आर-एस-पी, ५६
+;@ .seh_endepilogue
+लौटो
+;@ .seh_endproc
+;@ .section	.rdata,"dr"
+;@ .p2align	3, 0x0
+.Lbox_types1:
+;@ .quad	-1
+;@ .quad	-4
+;@ .p2align	3, 0x0
+.Lbox_info1:
+;@ .quad	0
+;@ .quad	0
+;@ .quad	2
+;@ .quad	.Lbox_types1
+;@ .p2align	3, 0x0
+.Lbox_refs1:
+;@ .p2align	3, 0x0
+.Lbox_gc1:
+;@ .quad	.Lbox_name
+;@ .quad	16
+;@ .quad	0
+;@ .quad	.Lbox_refs1
+;@ .quad	0
+;@ .quad	0
+;@ .quad	0
+;@ .p2align	3, 0x0
+.Lbox_types2:
+;@ .quad	-2
+;@ .quad	-4
+;@ .p2align	3, 0x0
+.Lbox_info2:
+;@ .quad	0
+;@ .quad	0
+;@ .quad	2
+;@ .quad	.Lbox_types2
+;@ .p2align	3, 0x0
+.Lbox_refs2:
+;@ .p2align	3, 0x0
+.Lbox_gc2:
+;@ .quad	.Lbox_name
+;@ .quad	16
+;@ .quad	0
+;@ .quad	.Lbox_refs2
+;@ .quad	0
+;@ .quad	0
+;@ .quad	0
+;@ .p2align	3, 0x0
+.Lbox_types3:
+;@ .quad	-3
+;@ .quad	-4
+;@ .p2align	3, 0x0
+.Lbox_info3:
+;@ .quad	0
+;@ .quad	0
+;@ .quad	2
+;@ .quad	.Lbox_types3
+;@ .p2align	3, 0x0
+.Lbox_refs3:
+;@ .quad	8
+;@ .p2align	3, 0x0
+.Lbox_gc3:
+;@ .quad	.Lbox_name
+;@ .quad	16
+;@ .quad	1
+;@ .quad	.Lbox_refs3
+;@ .quad	0
+;@ .quad	0
+;@ .quad	0
+;@ .p2align	3, 0x0
+.Lbox_types6:
+;@ .quad	-6
+;@ .quad	-4
+;@ .p2align	3, 0x0
+.Lbox_info6:
+;@ .quad	0
+;@ .quad	0
+;@ .quad	2
+;@ .quad	.Lbox_types6
+;@ .p2align	3, 0x0
+.Lbox_refs6:
+;@ .p2align	3, 0x0
+.Lbox_gc6:
+;@ .quad	.Lbox_name
+;@ .quad	16
+;@ .quad	0
+;@ .quad	.Lbox_refs6
+;@ .quad	0
+;@ .quad	0
+;@ .quad	0
+;@ .p2align	3, 0x0
+.Lbox_types7:
+;@ .quad	-7
+;@ .quad	-4
+;@ .p2align	3, 0x0
+.Lbox_info7:
+;@ .quad	0
+;@ .quad	0
+;@ .quad	2
+;@ .quad	.Lbox_types7
+;@ .p2align	3, 0x0
+.Lbox_refs7:
+;@ .p2align	3, 0x0
+.Lbox_gc7:
+;@ .quad	.Lbox_name
+;@ .quad	16
+;@ .quad	0
+;@ .quad	.Lbox_refs7
+;@ .quad	0
+;@ .quad	0
+;@ .quad	0
+;@ .p2align	3, 0x0
+.Lbox_types8:
+;@ .quad	-8
+;@ .quad	-4
+;@ .p2align	3, 0x0
+.Lbox_info8:
+;@ .quad	0
+;@ .quad	0
+;@ .quad	2
+;@ .quad	.Lbox_types8
+;@ .p2align	3, 0x0
+.Lbox_refs8:
+;@ .p2align	3, 0x0
+.Lbox_gc8:
+;@ .quad	.Lbox_name
+;@ .quad	16
+;@ .quad	0
+;@ .quad	.Lbox_refs8
+;@ .quad	0
+;@ .quad	0
+;@ .quad	0
+.Lbox_name:
+;@ .asciz	"box"
+;@ .p2align	3, 0x0
+".Lvtable-5":
+;@ .p2align	3, 0x0
+".Litable-5":
+;@ .p2align	3, 0x0
+".Ltypes-5":
+;@ .quad	-5
+;@ .quad	-4
+;@ .p2align	3, 0x0
+".Ltypeinfo-5":
+;@ .quad	".Lvtable-5"
+;@ .quad	".Litable-5"
+;@ .quad	2
+;@ .quad	".Ltypes-5"
+;@ .p2align	3, 0x0
+".Lrefs-5":
+;@ .quad	8
+;@ .quad	16
+".Lclassname-5":
+;@ .asciz	"\340\244\205\340\244\252\340\244\265\340\244\276\340\244\246"
+;@ .p2align	3, 0x0
+".Lclass-5":
+;@ .quad	".Lclassname-5"
+;@ .quad	24
+;@ .quad	2
+;@ .quad	".Lrefs-5"
+;@ .quad	0
+;@ .quad	0
+;@ .quad	0
+;@ .p2align	3, 0x0
+.Lstatic_roots:
+;@ .p2align	3, 0x0
+.Ltext0:
+;@ .quad	27
+;@ .ascii	"\340\244\225\340\245\215\340\244\260\340\244\256\340\244\227\340\245\201\340\244\243\340\244\277\340\244\244"
+;@ .zero	5
+;@ .p2align	3, 0x0
+.Ltext1:
+;@ .quad	19
+;@ .ascii	"factorial.bhash:1:1"
+;@ .zero	5
+;@ .p2align	3, 0x0
+.Ltext2:
+;@ .quad	15
+;@ .ascii	"\340\244\256\340\245\201\340\244\226\340\245\215\340\244\257"
+;@ .zero	1
+;@ .p2align	3, 0x0
+.Ltext3:
+;@ .quad	20
+;@ .ascii	"factorial.bhash:11:1"
+;@ .zero	4
+;@ .p2align	3, 0x0
+.Ltext4:
+;@ .quad	21
+;@ .ascii	"factorial.bhash:12:10"
+;@ .zero	3
+;@ .p2align	3, 0x0
+.Ltext5:
+;@ .zero	8
+;@ .section	.bhash,"dr"
+.Lbhash_build_info:
+;@ .asciz	"{\"format\":1,\"target\":\"x86_64-w64-windows-gnu\",\"runtime_abi\":18,\"runtime_sha256\":\"6aef685d7482a49b25f40d5f67a6379e31449517af0d5e4dc98dacdf75564317\",\"runtime_header_sha256\":\"f6623eaba678a1801e91f04d252d83e522b33a3dd7b5f833e8ff593c18d4a876\",\"compiler_version\":\"0.1.0-SNAPSHOT\",\"compiler_sha256\":\"8f8ac2799220962dd55eabb91758217dbcefbf3777faa687d13be6e53190799b\",\"linker_version\":\"development\",\"libc_build_version\":\"development\",\"mode\":\"release\",\"sanitized\":false,\"llvm_version\":\"development\"}"

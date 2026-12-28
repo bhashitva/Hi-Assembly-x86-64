@@ -1,4 +1,4 @@
-"""Small x86-64 Hindi assembly experiment. Input and output are UTF-8."""
+"""Hindi x86-64 assembler, compiler bridge and executable disassembler."""
 import argparse
 import re
 import shutil
@@ -782,13 +782,16 @@ def assemble(source, directory):
         if encoded is not None:
             return encoded
     lines = [unicodedata.normalize("NFC", raw.partition(";")[0].strip()) for raw in source.splitlines()]
-    if all(not line or line.startswith("रूप ") for line in lines):
+    if all(not line or line.startswith(("रूप ", "बाइट ")) for line in lines):
         import forms
         data = bytearray()
         for number, line in enumerate(lines, 1):
             if line:
                 try:
-                    data.extend(forms.annotated(line, len(data)))
+                    if line.startswith("बाइट "):
+                        data.append(forms.number(line.removeprefix("बाइट ")))
+                    else:
+                        data.extend(forms.annotated(line, len(data)))
                 except (ValueError, KeyError, OverflowError) as error:
                     raise ValueError(f"पंक्ति {number} पर {error}") from error
         return bytes(data)
@@ -836,24 +839,65 @@ def disassemble(data, directory, *, udbg=False, show_forms=False):
     return forms.disassemble(data, directory, udbg)
 
 
-if __name__ == "__main__":
-    sys.modules["hindi"] = sys.modules[__name__]
-    parser = argparse.ArgumentParser()
-    parser.add_argument("mode", choices=["asm", "dis"])
-    parser.add_argument("source", type=Path)
-    parser.add_argument("output", type=Path)
-    parser.add_argument("--udbg", action="store_true", help="prefer RDUDBG and WRUDBG over FEMMS and 3DNow! in disassembly")
-    parser.add_argument("--forms", action="store_true", help="show explicit encoding forms in disassembly")
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    commands = parser.add_subparsers(dest="mode", required=True)
+    for name, help_text in (
+        ("compile", "emit Hindi assembly from source, LLVM IR or Intel assembly"),
+        ("build", "assemble and link compiler-generated HASM"),
+        ("asm", "assemble a flat Hindi listing to raw code bytes"),
+        ("dis", "disassemble raw bytes or extract executable sections from PE/ELF"),
+    ):
+        command = commands.add_parser(name, help=help_text)
+        command.add_argument("source", type=Path)
+        command.add_argument("output", type=Path)
+        if name in ("compile", "build"):
+            command.add_argument("--bhash-jar", type=Path, help="Bhash compiler 0.34.0 JAR")
+        if name == "compile":
+            command.add_argument("--compiler", help="alternative frontend accepting -S -masm=intel")
+            command.add_argument("-O", choices=["0", "1", "2", "3", "s"], default="0")
+        if name == "build":
+            command.add_argument("-c", "--object", action="store_true", help="write just the object file")
+            command.add_argument("--link-input", type=Path, action="append", default=[], help="additional object or library")
+        if name == "dis":
+            command.add_argument("--udbg", action="store_true", help="prefer RDUDBG and WRUDBG for raw bytes")
+            command.add_argument("--forms", action="store_true", help="show encoding forms for raw bytes")
+            command.add_argument("--function", help="extract a named function from a PE or ELF file")
+            command.add_argument("--map", type=Path, help="Windows linker map for --function")
     args = parser.parse_args()
-    if (args.udbg or args.forms) and args.mode != "dis":
-        parser.error("--udbg and --forms require dis")
     try:
+        if args.source.resolve() == args.output.resolve():
+            raise ValueError("Choose a different output path")
+        if args.mode == "compile":
+            import native
+            native.compile_source(args.source, args.output, args.bhash_jar, args.compiler, args.O)
+            return
+        if args.mode == "build":
+            import native
+            native.build(args.source, args.output, args.bhash_jar, not args.object, args.link_input)
+            return
+        if args.mode == "dis":
+            raw = args.source.read_bytes()
+            if args.map and not args.function:
+                raise ValueError("--map requires --function")
+            if raw.startswith((b"MZ", b"\x7fELF")) or args.function or args.map:
+                import executable
+                executable.extract(args.source, args.output, args.function, args.map)
+                return
+        args.output.parent.mkdir(parents=True, exist_ok=True)
         with tempfile.TemporaryDirectory(dir=args.output.parent) as temp:
             if args.mode == "asm":
-                data = assemble(args.source.read_text(encoding="utf-8-sig"), Path(temp))
+                source = args.source.read_text(encoding="utf-8-sig")
+                if source.startswith("; Hi-Assembly x86-64 "):
+                    raise ValueError("Use build for a compiler listing, or build -c for an object file")
+                data = assemble(source, Path(temp))
             else:
-                data = disassemble(args.source.read_bytes(), Path(temp), udbg=args.udbg,
-                                   show_forms=args.forms).encode("utf-8")
+                data = disassemble(raw, Path(temp), udbg=args.udbg, show_forms=args.forms).encode("utf-8")
             args.output.write_bytes(data)
-    except (OSError, ValueError) as error:
+    except (OSError, ValueError, KeyError) as error:
         parser.exit(1, f"{error}\n")
+
+
+if __name__ == "__main__":
+    sys.modules["hindi"] = sys.modules[__name__]
+    main()
