@@ -11,9 +11,9 @@ The [Bhash source](examples/factorial.bhash) computes 5! and prints **१२०*
 | Stage | File | What to look for |
 | --- | --- | --- |
 | 1. Source | [factorial.bhash](examples/factorial.bhash) | `फल = फल * क` multiplies the running result by the counter. |
-| 2. Before assembly | [factorial.hasm](examples/factorial.hasm) | Find `bfn0:` and the loop under `.LBB2_1:`. Bhash writes this file before assembling the program. |
+| 2. Before assembly | [factorial.hasm](examples/factorial.hasm) | Find `फलन०:` and the loop under `.खंड२_१:`. The showcase converts Bhash’s listing to Hindi. |
 | 3. Machine code | `factorial.exe` | The linker resolves function calls and includes the Bhash runtime. Running the program prints `१२०`. |
-| 4. After disassembly | [factorial.recovered.hasm](examples/factorial.recovered.hasm) | The disassembler recovered the 231-byte function from the executable and verified that reassembling it reproduced every byte. |
+| 4. After disassembly | [factorial.recovered.hasm](examples/factorial.recovered.hasm) | Find `फलन०:` and the loop at `स्थान१४६:`. Reassembly reproduced all 231 bytes of the function. |
 
 The multiplication appears in both files.
 
@@ -22,7 +22,7 @@ The multiplication appears in both files.
 रूप २०७२ सच्चिह्न-गुणा आर-ए-एक्स, ६४ [आर-एस-पी + १०४]
 ```
 
-The first line comes from Bhash’s `--emit-hasm` option. The second includes the exact encoding form from the executable. The compiler listing carries labels, linker symbols and data. The recovered listing describes the bytes that actually exist in the executable, including numeric branch displacements.
+The first line comes from the Hindi version of Bhash’s `--emit-hasm` listing. The second includes the exact encoding form from the executable. The compiler listing carries labels, linker symbols and data. The recovered listing describes the bytes that actually exist in the executable, including numeric branch displacements.
 
 ## Run the showcase
 

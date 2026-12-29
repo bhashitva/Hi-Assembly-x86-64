@@ -31,10 +31,41 @@ multiply:
         listing = native.translate_assembly(source, "c", native.TARGET)
         self.assertIn("रखो आर-ए-एक्स, ६४ [आर-एस-पी + १६]", listing)
         self.assertIn("सच्चिह्न-गुणा आर-ए-एक्स, आर-८", listing)
-        self.assertIn("बुलाओ external_name", listing)
+        self.assertIn("बुलाओ चिह्न{", listing)
+        self.assertIn(";@ .सार्वजनिक", listing)
+        self.assertNotRegex(listing, "[a-zA-Z]")
         self.assertEqual(native.intel_assembly(listing).splitlines(), [x.strip() for x in source.splitlines()])
         edited = listing.replace("सच्चिह्न-गुणा", "जोड़ो")
         self.assertIn("add rax, r8", native.intel_assembly(edited))
+
+    def test_hindi_compiler_listing(self):
+        original = """; Hi-Assembly x86-64 bhash x86_64-w64-windows-gnu
+;@ .intel_syntax noprefix
+;@ .text
+bfn0:
+.LBB2_1:
+रखो आर-८, १६
+कूदो .LBB2_1
+;@ .byte 16
+;@ .ascii "x#y"
+"""
+        listing = native.localize_listing(original)
+        self.assertNotRegex(listing, "[a-zA-Z]")
+        self.assertIn("फलन०:", listing)
+        self.assertIn("कूदो .खंड२_१", listing)
+        edited = listing.replace("आर-८, १६", "आर-8, 0r१०").replace(".बाइट १६", ".बाइट 0X10")
+        self.assertEqual(native.intel_assembly(edited), native.intel_assembly(original))
+
+    def test_recovered_function_labels(self):
+        section = executable.Section("bfn0", 0x401000, b"\x90\x90\xeb\xfd")
+        listing = executable.listing(section, function=True)
+        self.assertNotRegex(listing, "[a-zA-Z0-9]")
+        self.assertIn("फलन०:", listing)
+        self.assertIn("स्थान१:", listing)
+        self.assertIn("सापेक्ष -३ ; स्थान१", listing)
+        self.assertEqual(hindi.assemble(listing, self.folder), section.data)
+        other = executable.listing(executable.Section("other_name", 0, section.data), function=True)
+        self.assertEqual(hindi.assemble(other, self.folder), section.data)
 
     def test_compiler_emits_before_assembly(self):
         source = self.folder / "square.c"

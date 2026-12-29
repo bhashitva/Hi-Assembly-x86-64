@@ -1,28 +1,28 @@
-; Hi-Assembly x86-64 bhash x86_64-w64-windows-gnu
-;@ .text
-;@ .def	@feat.00;
-;@ .scl	3;
-;@ .type	0;
-;@ .endef
-;@ .globl	@feat.00
-;@ .set @feat.00, 0
-;@ .intel_syntax noprefix
-;@ .file	"program.ll"
-;@ .def	bhash_is_type;
-;@ .scl	3;
-;@ .type	32;
-;@ .endef
-;@ .p2align	4, 0x90
-bhash_is_type:
-.Lfunc_begin0:
-;@ .seh_proc bhash_is_type
+; हिंदी-असेंबली एक्स८६-६४ भाष एक्स८६_६४-डब्ल्यू६४-विंडोज़-ग्नू
+;@ .कोड
+;@ .परिभाषा	@विशेषता.००;
+;@ .संग्रहवर्ग	३;
+;@ .प्रकार	०;
+;@ .परिभाषांत
+;@ .सार्वजनिक	@विशेषता.००
+;@ .निर्धारित @विशेषता.००, ०
+;@ .इंटेल_वाक्यविन्यास बिना_उपसर्ग
+;@ .फ़ाइल	"\{११२.११४.१११.१०३.११४.९७.१०९}.\{१०८.१०८}"
+;@ .परिभाषा	प्रकार_जाँच;
+;@ .संग्रहवर्ग	३;
+;@ .प्रकार	३२;
+;@ .परिभाषांत
+;@ .घात_संरेखण	४, १४४
+प्रकार_जाँच:
+.फलन_आरंभ०:
+;@ .अपवाद_प्रक्रिया प्रकार_जाँच
 घटाना आर-एस-पी, ४८
-;@ .seh_stackalloc 48
-;@ .seh_endprologue
+;@ .ढेर_आवंटन ४८
+;@ .प्रस्तावनांत
 रखो ६४ [आर-एस-पी + ३२], आर-डी-एक्स
 रखो ६४ [आर-एस-पी + ४०], आर-सी-एक्स
 तुलना आर-सी-एक्स, ०
-बराबर-पर-कूदो .LBB0_6
+बराबर-पर-कूदो .खंड०_६
 रखो आर-ए-एक्स, ६४ [आर-एस-पी + ४०]
 रखो आर-ए-एक्स, ६४ [आर-ए-एक्स]
 रखो आर-सी-एक्स, ६४ [आर-ए-एक्स + १६]
@@ -31,72 +31,72 @@ bhash_is_type:
 रखो ६४ [आर-एस-पी + १६], आर-ए-एक्स
 विशेष-या ई-ए-एक्स, ई-ए-एक्स
 रखो ६४ [आर-एस-पी + २४], आर-ए-एक्स
-.LBB0_2:
+.खंड०_२:
 रखो आर-सी-एक्स, ६४ [आर-एस-पी + ८]
 रखो आर-ए-एक्स, ६४ [आर-एस-पी + २४]
 रखो ६४ [आर-एस-पी], आर-ए-एक्स
 तुलना आर-ए-एक्स, आर-सी-एक्स
-ऊपर-या-बराबर-पर-कूदो .LBB0_6
+ऊपर-या-बराबर-पर-कूदो .खंड०_६
 रखो आर-ए-एक्स, ६४ [आर-एस-पी + १६]
 रखो आर-सी-एक्स, ६४ [आर-एस-पी]
 रखो आर-डी-एक्स, ६४ [आर-एस-पी + ३२]
 तुलना ६४ [आर-ए-एक्स + ८*आर-सी-एक्स], आर-डी-एक्स
-बराबर-पर-कूदो .LBB0_5
+बराबर-पर-कूदो .खंड०_५
 रखो आर-ए-एक्स, ६४ [आर-एस-पी]
 जोड़ो आर-ए-एक्स, १
 रखो ६४ [आर-एस-पी + २४], आर-ए-एक्स
-कूदो .LBB0_2
-.LBB0_5:
+कूदो .खंड०_२
+.खंड०_५:
 रखो ए-एल, १
 जोड़ो आर-एस-पी, ४८
 लौटो
-.LBB0_6:
+.खंड०_६:
 विशेष-या ई-ए-एक्स, ई-ए-एक्स
 जोड़ो आर-एस-पी, ४८
 लौटो
-.Lfunc_end0:
-;@ .seh_endproc
-;@ .def	bhash_any_equal;
-;@ .scl	3;
-;@ .type	32;
-;@ .endef
-;@ .p2align	4, 0x90
-bhash_any_equal:
-.Lfunc_begin1:
-;@ .seh_proc bhash_any_equal
+.फलन_अंत०:
+;@ .अपवाद_प्रक्रियांत
+;@ .परिभाषा	समानता_जाँच;
+;@ .संग्रहवर्ग	३;
+;@ .प्रकार	३२;
+;@ .परिभाषांत
+;@ .घात_संरेखण	४, १४४
+समानता_जाँच:
+.फलन_आरंभ१:
+;@ .अपवाद_प्रक्रिया समानता_जाँच
 घटाना आर-एस-पी, ४०
-;@ .seh_stackalloc 40
-;@ .seh_endprologue
+;@ .ढेर_आवंटन ४०
+;@ .प्रस्तावनांत
 रखो आर-८, आर-डी-एक्स
 रखो आर-डी-एक्स, आर-सी-एक्स
 रखो ई-सी-एक्स, ५
-बुलाओ bh_value_same
+बुलाओ मान_समान
 जाँचो ई-ए-एक्स, ई-ए-एक्स
 असमान-पर-लगाओ ए-एल
 जोड़ो आर-एस-पी, ४०
 लौटो
-.Lfunc_end1:
-;@ .seh_endproc
-;@ .def	bfn0;
-;@ .scl	3;
-;@ .type	32;
-;@ .endef
-;@ .p2align	4, 0x90
-bfn0:
-.Lfunc_begin2:
-;@ .file	1 "C:\\bhash\\source\\examples" "factorial.bhash"
-;@ .loc	1 1 0
-;@ .seh_proc bfn0
+.फलन_अंत१:
+;@ .अपवाद_प्रक्रियांत
+;@ .परिभाषा	फलन०;
+;@ .संग्रहवर्ग	३;
+;@ .प्रकार	३२;
+;@ .परिभाषांत
+;@ .घात_संरेखण	४, १४४
+फलन०:
+.फलन_आरंभ२:
+;@ .फ़ाइल	१ "\{६७}:\\\{९८.१०४.९७.११५.१०४}\\\{११५.१११.११७.११४.९९.१०१}\\\{१०१.१२०.९७.१०९.११२.१०८.१०१.११५}" "\{१०२.९७.९९.११६.१११.११४.१०५.९७.१०८}.\{९८.१०४.९७.११५.१०४}"
+;@ .स्थान	१ १ ०
+;@ .अपवाद_प्रक्रिया फलन०
 घटाना आर-एस-पी, १८४
-;@ .seh_stackalloc 184
-;@ .seh_endprologue
+;@ .ढेर_आवंटन १८४
+;@ .प्रस्तावनांत
 रखो ६४ [आर-एस-पी + ४८], आर-सी-एक्स
-.Ltmp0:
-;@ .loc	1 0 0 is_stmt 0
-पता-लो आर-डी-एक्स, [आर-आई-पी + .Ltext0]
-पता-लो आर-८, [आर-आई-पी + .Ltext1]
+.अस्थायी०:
+;@ .स्थान	१ ० ० कथन ०
+पता-लो आर-डी-एक्स, [आर-आई-पी + .पाठ०]
+पता-लो आर-८, [आर-आई-पी + .पाठ१]
 पता-लो आर-सी-एक्स, [आर-एस-पी + १६०]
-बुलाओ bh_trace_enter
+बुलाओ अनुसरण_प्रवेश
 रखो आर-सी-एक्स, ६४ [आर-एस-पी + ४८]
 पता-लो आर-ए-एक्स, [आर-एस-पी + १२८]
 रखो ६४ [आर-एस-पी + ५६], आर-ए-एक्स
@@ -113,610 +113,610 @@ bfn0:
 पता-लो आर-डी-एक्स, [आर-एस-पी + १२८]
 विशेष-या ई-ए-एक्स, ई-ए-एक्स
 रखो आर-८-डी, ई-ए-एक्स
-बुलाओ bh_roots_push
-;@ .loc	1 2 24 prologue_end is_stmt 1
+बुलाओ मूल_सहेजो
+;@ .स्थान	१ २ २४ प्रस्तावना_अंत कथन १
 रखो ६४ [आर-एस-पी + ११२], १
-;@ .loc	1 3 23
+;@ .स्थान	१ ३ २३
 रखो ६४ [आर-एस-पी + १०४], २
-.LBB2_1:
-;@ .loc	1 4 11
+.खंड२_१:
+;@ .स्थान	१ ४ ११
 रखो आर-ए-एक्स, ६४ [आर-एस-पी + १०४]
 तुलना आर-ए-एक्स, ६४ [आर-एस-पी + १२०]
-बड़ा-पर-कूदो .LBB2_3
-;@ .loc	1 5 14
+बड़ा-पर-कूदो .खंड२_३
+;@ .स्थान	१ ५ १४
 रखो आर-ए-एक्स, ६४ [आर-एस-पी + ११२]
 सच्चिह्न-गुणा आर-ए-एक्स, ६४ [आर-एस-पी + १०४]
 रखो ६४ [आर-एस-पी + ११२], आर-ए-एक्स
-;@ .loc	1 6 13
+;@ .स्थान	१ ६ १३
 रखो आर-ए-एक्स, ६४ [आर-एस-पी + १०४]
 जोड़ो आर-ए-एक्स, १
 रखो ६४ [आर-एस-पी + १०४], आर-ए-एक्स
-;@ .loc	1 4 11
-कूदो .LBB2_1
-.LBB2_3:
-;@ .loc	1 8 11
+;@ .स्थान	१ ४ ११
+कूदो .खंड२_१
+.खंड२_३:
+;@ .स्थान	१ ८ ११
 रखो आर-ए-एक्स, ६४ [आर-एस-पी + ११२]
 रखो ६४ [आर-एस-पी + ४०], आर-ए-एक्स
-;@ .loc	1 8 5 is_stmt 0
-बुलाओ bh_trace_leave
+;@ .स्थान	१ ८ ५ कथन ०
+बुलाओ अनुसरण_निकास
 पता-लो आर-सी-एक्स, [आर-एस-पी + १३६]
-बुलाओ bh_roots_pop
+बुलाओ मूल_निकालो
 रखो आर-ए-एक्स, ६४ [आर-एस-पी + ४०]
-;@ .loc	1 8 5 epilogue_begin
+;@ .स्थान	१ ८ ५ उपसंहार_आरंभ
 जोड़ो आर-एस-पी, १८४
 लौटो
-.Ltmp1:
-.Lfunc_end2:
-;@ .seh_endproc
-;@ .def	bfn1;
-;@ .scl	3;
-;@ .type	32;
-;@ .endef
-;@ .p2align	4, 0x90
-bfn1:
-.Lfunc_begin3:
-;@ .loc	1 11 0 is_stmt 1
-;@ .seh_proc bfn1
+.अस्थायी१:
+.फलन_अंत२:
+;@ .अपवाद_प्रक्रियांत
+;@ .परिभाषा	फलन१;
+;@ .संग्रहवर्ग	३;
+;@ .प्रकार	३२;
+;@ .परिभाषांत
+;@ .घात_संरेखण	४, १४४
+फलन१:
+.फलन_आरंभ३:
+;@ .स्थान	१ ११ ० कथन १
+;@ .अपवाद_प्रक्रिया फलन१
 घटाना आर-एस-पी, १०४
-;@ .seh_stackalloc 104
-;@ .seh_endprologue
-.Ltmp2:
-;@ .loc	1 0 0 is_stmt 0
-पता-लो आर-डी-एक्स, [आर-आई-पी + .Ltext2]
-पता-लो आर-८, [आर-आई-पी + .Ltext3]
+;@ .ढेर_आवंटन १०४
+;@ .प्रस्तावनांत
+.अस्थायी२:
+;@ .स्थान	१ ० ० कथन ०
+पता-लो आर-डी-एक्स, [आर-आई-पी + .पाठ२]
+पता-लो आर-८, [आर-आई-पी + .पाठ३]
 पता-लो आर-सी-एक्स, [आर-एस-पी + ८०]
-बुलाओ bh_trace_enter
+बुलाओ अनुसरण_प्रवेश
 पता-लो आर-ए-एक्स, [आर-एस-पी + ४८]
 रखो ६४ [आर-एस-पी + ४०], आर-ए-एक्स
 पता-लो आर-सी-एक्स, [आर-एस-पी + ५६]
 पता-लो आर-डी-एक्स, [आर-एस-पी + ४८]
 विशेष-या ई-ए-एक्स, ई-ए-एक्स
 रखो आर-८-डी, ई-ए-एक्स
-बुलाओ bh_roots_push
-;@ .loc	1 12 10 prologue_end is_stmt 1
-पता-लो आर-सी-एक्स, [आर-आई-पी + .Ltext4]
-बुलाओ bh_trace_at
-पता-लो आर-सी-एक्स, [आर-आई-पी + .Ltext4]
-बुलाओ bh_trace_at
+बुलाओ मूल_सहेजो
+;@ .स्थान	१ १२ १० प्रस्तावना_अंत कथन १
+पता-लो आर-सी-एक्स, [आर-आई-पी + .पाठ४]
+बुलाओ अनुसरण_स्थान
+पता-लो आर-सी-एक्स, [आर-आई-पी + .पाठ४]
+बुलाओ अनुसरण_स्थान
 रखो ई-सी-एक्स, ५
-बुलाओ bfn0
+बुलाओ फलन०
 रखो आर-सी-एक्स, आर-ए-एक्स
-;@ .loc	1 12 5 is_stmt 0
-बुलाओ bh_print_int
-बुलाओ bh_print_end
-;@ .loc	1 11 1 is_stmt 1
-बुलाओ bh_trace_leave
+;@ .स्थान	१ १२ ५ कथन ०
+बुलाओ पूर्णांक_छापो
+बुलाओ छपाई_समाप्त
+;@ .स्थान	१ ११ १ कथन १
+बुलाओ अनुसरण_निकास
 पता-लो आर-सी-एक्स, [आर-एस-पी + ५६]
-बुलाओ bh_roots_pop
+बुलाओ मूल_निकालो
 निष्क्रिय
-;@ .loc	1 11 1 epilogue_begin is_stmt 0
+;@ .स्थान	१ ११ १ उपसंहार_आरंभ कथन ०
 जोड़ो आर-एस-पी, १०४
 लौटो
-.Ltmp3:
-.Lfunc_end3:
-;@ .seh_endproc
-;@ .def	bhash_entry;
-;@ .scl	3;
-;@ .type	32;
-;@ .endef
-;@ .p2align	4, 0x90
-bhash_entry:
-.Lfunc_begin4:
-;@ .seh_proc bhash_entry
+.अस्थायी३:
+.फलन_अंत३:
+;@ .अपवाद_प्रक्रियांत
+;@ .परिभाषा	भाष_प्रवेश;
+;@ .संग्रहवर्ग	३;
+;@ .प्रकार	३२;
+;@ .परिभाषांत
+;@ .घात_संरेखण	४, १४४
+भाष_प्रवेश:
+.फलन_आरंभ४:
+;@ .अपवाद_प्रक्रिया भाष_प्रवेश
 घटाना आर-एस-पी, ४०
-;@ .seh_stackalloc 40
-;@ .seh_endprologue
-बुलाओ bfn1
+;@ .ढेर_आवंटन ४०
+;@ .प्रस्तावनांत
+बुलाओ फलन१
 विशेष-या ई-ए-एक्स, ई-ए-एक्स
 जोड़ो आर-एस-पी, ४०
 लौटो
-.Lfunc_end4:
-;@ .seh_endproc
-;@ .def	main;
-;@ .scl	2;
-;@ .type	32;
-;@ .endef
-;@ .globl	main
-;@ .p2align	4, 0x90
-main:
-.Lfunc_begin5:
-;@ .seh_proc main
+.फलन_अंत४:
+;@ .अपवाद_प्रक्रियांत
+;@ .परिभाषा	मुख्य;
+;@ .संग्रहवर्ग	२;
+;@ .प्रकार	३२;
+;@ .परिभाषांत
+;@ .सार्वजनिक	मुख्य
+;@ .घात_संरेखण	४, १४४
+मुख्य:
+.फलन_आरंभ५:
+;@ .अपवाद_प्रक्रिया मुख्य
 चढ़ाओ आर-बी-पी
-;@ .seh_pushreg rbp
+;@ .रजिस्टर_सहेजो आर-बी-पी
 घटाना आर-एस-पी, ६४
-;@ .seh_stackalloc 64
+;@ .ढेर_आवंटन ६४
 पता-लो आर-बी-पी, [आर-एस-पी + ६४]
-;@ .seh_setframe rbp, 64
-;@ .seh_endprologue
+;@ .ढाँचा_निर्धारित आर-बी-पी, ६४
+;@ .प्रस्तावनांत
 रखो ६४ [आर-बी-पी - १६], आर-डी-एक्स
 रखो ३२ [आर-बी-पी - २०], ई-सी-एक्स
-बुलाओ __main
-बुलाओ bh_runtime_abi_v18
-बुलाओ bh_runtime_init
+बुलाओ मुख्य_आरंभ
+बुलाओ कार्यकाल_द्विआधारी_अंतरफलक_संस्करण१८
+बुलाओ कार्यकाल_आरंभ
 रखो ई-सी-एक्स, ३२ [आर-बी-पी - २०]
 रखो आर-डी-एक्स, ६४ [आर-बी-पी - १६]
-बुलाओ bh_application_arguments
-पता-लो आर-सी-एक्स, [आर-आई-पी + ".Lclass-5"]
-पता-लो आर-डी-एक्स, [आर-आई-पी + ".Ltypeinfo-5"]
-बुलाओ bh_exception_configure
-पता-लो आर-सी-एक्स, [आर-आई-पी + .Lstatic_roots]
+बुलाओ अनुप्रयोग_तर्क
+पता-लो आर-सी-एक्स, [आर-आई-पी + ".वर्ग-५"]
+पता-लो आर-डी-एक्स, [आर-आई-पी + ".प्रकार_सूचना-५"]
+बुलाओ अपवाद_व्यवस्था
+पता-लो आर-सी-एक्स, [आर-आई-पी + .स्थिर_मूल]
 विशेष-या ई-ए-एक्स, ई-ए-एक्स
 रखो ई-डी-एक्स, ई-ए-एक्स
-बुलाओ bh_static_roots_configure
+बुलाओ स्थिर_मूल_व्यवस्था
 रखो ई-सी-एक्स, ३२ [आर-बी-पी - २०]
 रखो आर-डी-एक्स, ६४ [आर-बी-पी - १६]
-पता-लो आर-८, [आर-आई-पी + .Ltext5]
-बुलाओ bh_print_licenses_if_requested
+पता-लो आर-८, [आर-आई-पी + .पाठ५]
+बुलाओ अनुरोध_पर_अनुज्ञप्तियाँ_छापो
 रखो ई-सी-एक्स, ३२ [आर-बी-पी - २०]
 रखो आर-डी-एक्स, ६४ [आर-बी-पी - १६]
 रखो ३२ [आर-बी-पी - ८], ई-ए-एक्स
-पता-लो आर-८, [आर-आई-पी + .Lbhash_build_info]
-बुलाओ bh_print_build_info_if_requested
+पता-लो आर-८, [आर-आई-पी + .भाष_निर्माण_सूचना]
+बुलाओ अनुरोध_पर_निर्माण_सूचना_छापो
 रखो ई-सी-एक्स, ३२ [आर-बी-पी - ८]
 या ई-सी-एक्स, ई-ए-एक्स
 विशेष-या ई-ए-एक्स, ई-ए-एक्स
 तुलना ई-सी-एक्स, ०
 रखो ३२ [आर-बी-पी - ४], ई-ए-एक्स
-अशून्य-पर-कूदो .LBB5_2
-पता-लो आर-सी-एक्स, [आर-आई-पी + bhash_entry]
-बुलाओ bh_run
+अशून्य-पर-कूदो .खंड५_२
+पता-लो आर-सी-एक्स, [आर-आई-पी + भाष_प्रवेश]
+बुलाओ चलाओ
 रखो ३२ [आर-बी-पी - २४], ई-ए-एक्स
-बुलाओ bh_shutdown
+बुलाओ कार्यकाल_समाप्त
 रखो ई-ए-एक्स, ३२ [आर-बी-पी - २४]
 रखो ३२ [आर-बी-पी - ४], ई-ए-एक्स
-.LBB5_2:
+.खंड५_२:
 रखो ई-ए-एक्स, ३२ [आर-बी-पी - ४]
 जोड़ो आर-एस-पी, ६४
 उतारो आर-बी-पी
 लौटो
-.Lfunc_end5:
-;@ .seh_endproc
-;@ .section	.rdata,"dr"
-;@ .globl	bhash_debug_schema
-;@ .p2align	3, 0x0
-bhash_debug_schema:
-;@ .quad	199
-;@ .ascii	"{\"version\":1,\"abi\":18,\"classes\":{\"-5\":{\"name\":\"\340\244\205\340\244\252\340\244\265\340\244\276\340\244\246\",\"fields\":[{\"name\":\"\340\244\270\340\244\202\340\244\246\340\245\207\340\244\266\",\"offset\":8,\"type\":\"TEXT\"},{\"name\":\"\340\244\270\340\245\215\340\244\245\340\244\276\340\244\250\",\"offset\":16,\"type\":\"TEXT\"}]}},\"collections\":{}}"
-;@ .zero	1
-;@ .p2align	3, 0x0
-.Lbox_types1:
-;@ .quad	-1
-;@ .quad	-4
-;@ .p2align	3, 0x0
-.Lbox_info1:
-;@ .quad	0
-;@ .quad	0
-;@ .quad	2
-;@ .quad	.Lbox_types1
-;@ .p2align	3, 0x0
-.Lbox_refs1:
-;@ .p2align	3, 0x0
-.Lbox_gc1:
-;@ .quad	.Lbox_name
-;@ .quad	16
-;@ .quad	0
-;@ .quad	.Lbox_refs1
-;@ .quad	0
-;@ .quad	0
-;@ .quad	0
-;@ .p2align	3, 0x0
-.Lbox_types2:
-;@ .quad	-2
-;@ .quad	-4
-;@ .p2align	3, 0x0
-.Lbox_info2:
-;@ .quad	0
-;@ .quad	0
-;@ .quad	2
-;@ .quad	.Lbox_types2
-;@ .p2align	3, 0x0
-.Lbox_refs2:
-;@ .p2align	3, 0x0
-.Lbox_gc2:
-;@ .quad	.Lbox_name
-;@ .quad	16
-;@ .quad	0
-;@ .quad	.Lbox_refs2
-;@ .quad	0
-;@ .quad	0
-;@ .quad	0
-;@ .p2align	3, 0x0
-.Lbox_types3:
-;@ .quad	-3
-;@ .quad	-4
-;@ .p2align	3, 0x0
-.Lbox_info3:
-;@ .quad	0
-;@ .quad	0
-;@ .quad	2
-;@ .quad	.Lbox_types3
-;@ .p2align	3, 0x0
-.Lbox_refs3:
-;@ .quad	8
-;@ .p2align	3, 0x0
-.Lbox_gc3:
-;@ .quad	.Lbox_name
-;@ .quad	16
-;@ .quad	1
-;@ .quad	.Lbox_refs3
-;@ .quad	0
-;@ .quad	0
-;@ .quad	0
-;@ .p2align	3, 0x0
-.Lbox_types6:
-;@ .quad	-6
-;@ .quad	-4
-;@ .p2align	3, 0x0
-.Lbox_info6:
-;@ .quad	0
-;@ .quad	0
-;@ .quad	2
-;@ .quad	.Lbox_types6
-;@ .p2align	3, 0x0
-.Lbox_refs6:
-;@ .p2align	3, 0x0
-.Lbox_gc6:
-;@ .quad	.Lbox_name
-;@ .quad	16
-;@ .quad	0
-;@ .quad	.Lbox_refs6
-;@ .quad	0
-;@ .quad	0
-;@ .quad	0
-;@ .p2align	3, 0x0
-.Lbox_types7:
-;@ .quad	-7
-;@ .quad	-4
-;@ .p2align	3, 0x0
-.Lbox_info7:
-;@ .quad	0
-;@ .quad	0
-;@ .quad	2
-;@ .quad	.Lbox_types7
-;@ .p2align	3, 0x0
-.Lbox_refs7:
-;@ .p2align	3, 0x0
-.Lbox_gc7:
-;@ .quad	.Lbox_name
-;@ .quad	16
-;@ .quad	0
-;@ .quad	.Lbox_refs7
-;@ .quad	0
-;@ .quad	0
-;@ .quad	0
-;@ .p2align	3, 0x0
-.Lbox_types8:
-;@ .quad	-8
-;@ .quad	-4
-;@ .p2align	3, 0x0
-.Lbox_info8:
-;@ .quad	0
-;@ .quad	0
-;@ .quad	2
-;@ .quad	.Lbox_types8
-;@ .p2align	3, 0x0
-.Lbox_refs8:
-;@ .p2align	3, 0x0
-.Lbox_gc8:
-;@ .quad	.Lbox_name
-;@ .quad	16
-;@ .quad	0
-;@ .quad	.Lbox_refs8
-;@ .quad	0
-;@ .quad	0
-;@ .quad	0
-.Lbox_name:
-;@ .asciz	"box"
-;@ .p2align	3, 0x0
-".Lvtable-5":
-;@ .p2align	3, 0x0
-".Litable-5":
-;@ .p2align	3, 0x0
-".Ltypes-5":
-;@ .quad	-5
-;@ .quad	-4
-;@ .p2align	3, 0x0
-".Ltypeinfo-5":
-;@ .quad	".Lvtable-5"
-;@ .quad	".Litable-5"
-;@ .quad	2
-;@ .quad	".Ltypes-5"
-;@ .p2align	3, 0x0
-".Lrefs-5":
-;@ .quad	8
-;@ .quad	16
-".Lclassname-5":
-;@ .asciz	"\340\244\205\340\244\252\340\244\265\340\244\276\340\244\246"
-;@ .p2align	3, 0x0
-".Lclass-5":
-;@ .quad	".Lclassname-5"
-;@ .quad	24
-;@ .quad	2
-;@ .quad	".Lrefs-5"
-;@ .quad	0
-;@ .quad	0
-;@ .quad	0
-;@ .p2align	3, 0x0
-.Lstatic_roots:
-;@ .p2align	3, 0x0
-.Ltext0:
-;@ .quad	27
-;@ .ascii	"\340\244\225\340\245\215\340\244\260\340\244\256\340\244\227\340\245\201\340\244\243\340\244\277\340\244\244"
-;@ .zero	5
-;@ .p2align	3, 0x0
-.Ltext1:
-;@ .quad	42
-;@ .ascii	"/bhash/source/examples/factorial.bhash:1:1"
-;@ .zero	6
-;@ .p2align	3, 0x0
-.Ltext2:
-;@ .quad	15
-;@ .ascii	"\340\244\256\340\245\201\340\244\226\340\245\215\340\244\257"
-;@ .zero	1
-;@ .p2align	3, 0x0
-.Ltext3:
-;@ .quad	43
-;@ .ascii	"/bhash/source/examples/factorial.bhash:11:1"
-;@ .zero	5
-;@ .p2align	3, 0x0
-.Ltext4:
-;@ .quad	44
-;@ .ascii	"/bhash/source/examples/factorial.bhash:12:10"
-;@ .zero	4
-;@ .p2align	3, 0x0
-.Ltext5:
-;@ .quad	27152
-;@ .ascii	"\n--- LICENSE ---\n\n                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined by Sections 1 through 9 of this document.\n\n      \"Licensor\" shall mean the copyright owner or entity authorized by\n      the copyright owner that is granting the License.\n\n      \"Legal Entity\" shall mean the union of the acting entity and all\n      other entities that control, are controlled by, or are under common\n      control with that entity. For the purposes of this definition,\n      \"control\" means (i) the power, direct or indirect, to cause the\n      direction or management of such entity, whether by contract or\n      otherwise, or (ii) ownership of fifty percent (50%) or more of the\n      outstanding shares, or (iii) beneficial ownership of such entity.\n\n      \"You\" (or \"Your\") shall mean an individual or Legal Entity\n      exercising permissions granted by this License.\n\n      \"Source\" form shall mean the preferred form for making modifications,\n      including but not limited to software source code, documentation\n      source, and configuration files.\n\n      \"Object\" form shall mean any form resulting from mechanical\n      transformation or translation of a Source form, including but\n      not limited to compiled object code, generated documentation,\n      and conversions to other media types.\n\n      \"Work\" shall mean the work of authorship, whether in Source or\n      Object form, made available under the License, as indicated by a\n      copyright notice that is included in or attached to the work\n      (an example is provided in the Appendix below).\n\n      \"Derivative Works\" shall mean any work, whether in Source or Object\n      form, that is based on (or derived from) the Work and for which the\n      editorial revisions, annotations, elaborations, or other modifications\n      represent, as a whole, an original work of authorship. For the purposes\n      of this License, Derivative Works shall not include works that remain\n      separable from, or merely link (or bind by name) to the interfaces of,\n      the Work and Derivative Works thereof.\n\n      \"Contribution\" shall mean any work of authorship, including\n      the original version of the Work and any modifications or additions\n      to that Work or Derivative Works thereof, that is intentionally\n      submitted to Licensor for inclusion in the Work by the copyright owner\n      or by an individual or Legal Entity authorized to submit on behalf of\n      the copyright owner. For the purposes of this definition, \"submitted\"\n      means any form of electronic, verbal, or written communication sent\n      to the Licensor or its representatives, including but not limited to\n      communication on electronic mailing lists, source code control systems,\n      and issue tracking systems that are managed by, or on behalf of, the\n      Licensor for the purpose of discussing and improving the Work, but\n      excluding communication that is conspicuously marked or otherwise\n      designated in writing by the copyright owner as \"Not a Contribution.\"\n\n      \"Contributor\" shall mean Licensor and any individual or Legal Entity\n      on behalf of whom a Contribution has been received by Licensor and\n      subsequently incorporated within the Work.\n\n   2. Grant of Copyright License. Subject to the terms and conditions of\n      this License, each Contributor hereby grants to You a perpetual,\n      worldwide, non-exclusive, no-charge, royalty-free, irrevocable\n      copyright license to reproduce, prepare Derivative Works of,\n      publicly display, publicly perform, sublicense, and distribute the\n      Work and such Derivative Works in Source or Object form.\n\n   3. Grant of Patent License. Subject to the terms and conditions of\n      this License, each Contributor hereby grants to You a perpetual,\n      worldwide, non-exclusive, no-charge, royalty-free, irrevocable\n      (except as stated in this section) patent license to make, have made,\n      use, offer to sell, sell, import, and otherwise transfer the Work,\n      where such license applies only to those patent claims licensable\n      by such Contributor that are necessarily infringed by their\n      Contribution(s) alone or by combination of their Contribution(s)\n      with the Work to which such Contribution(s) was submitted. If You\n      institute patent litigation against any entity (including a\n      cross-claim or counterclaim in a lawsuit) alleging that the Work\n      or a Contribution incorporated within the Work constitutes direct\n      or contributory patent infringement, then any patent licenses\n      granted to You under this License for that Work shall terminate\n      as of the date such litigation is filed.\n\n   4. Redistribution. You may reproduce and distribute copies of the\n      Work or Derivative Works thereof in any medium, with or without\n      modifications, and in Source or Object form, provided that You\n      meet the following conditions:\n\n      (a) You must give any other recipients of the Work or\n          Derivative Works a copy of this License; and\n\n      (b) You must cause any modified files to carry prominent notices\n          stating that You changed the files; and\n\n      (c) You must retain, in the Source form of any Derivative Works\n          that You distribute, all copyright, patent, trademark, and\n          attribution notices from the Source form of the Work,\n          excluding those notices that do not pertain to any part of\n          the Derivative Works; and\n\n      (d) If the Work includes a \"NOTICE\" text file as part of its\n          distribution, then any Derivative Works that You distribute must\n          include a readable copy of the attribution notices contained\n          within such NOTICE file, excluding those notices that do not\n          pertain to any part of the Derivative Works, in at least one\n          of the following places: within a NOTICE text file distributed\n          as part of the Derivative Works; within the Source form or\n          documentation, if provided along with the Derivative Works; or,\n          within a display generated by the Derivative Works, if and\n          wherever such third-party notices normally appear. The contents\n          of the NOTICE file are for informational purposes only and\n          do not modify the License. You may add Your own attribution\n          notices within Derivative Works that You distribute, alongside\n          or as an addendum to the NOTICE text from the Work, provided\n          that such additional attribution notices cannot be construed\n          as modifying the License.\n\n      You may add Your own copyright statement to Your modifications and\n      may provide additional or different license terms and conditions\n      for use, reproduction, or distribution of Your modifications, or\n      for any such Derivative Works as a whole, provided Your use,\n      reproduction, and distribution of the Work otherwise complies with\n      the conditions stated in this License.\n\n   5. Submission of Contributions. Unless You explicitly state otherwise,\n      any Contribution intentionally submitted for inclusion in the Work\n      by You to the Licensor shall be under the terms and conditions of\n      this License, without any additional terms or conditions.\n      Notwithstanding the above, nothing herein shall supersede or modify\n      the terms of any separate license agreement you may have executed\n      with Licensor regarding such Contributions.\n\n   6. Trademarks. This License does not grant permission to use the trade\n      names, trademarks, service marks, or product names of the Licensor,\n      except as required for reasonable and customary use in describing the\n      origin of the Work and reproducing the content of the NOTICE file.\n\n   7. Disclaimer of Warranty. Unless required by applicable law or\n      agreed to in writing, Licensor provides the Work (and each\n      Contributor provides its Contributions) on an \"AS IS\" BASIS,\n      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or\n      implied, including, without limitation, any warranties or conditions\n      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A\n      PARTICULAR PURPOSE. You are solely responsible for determining the\n      appropriateness of using or redistributing the Work and assume any\n      risks associated with Your exercise of permissions under this License.\n\n   8. Limitation of Liability. In no event and under no legal theory,\n      whether in tort (including negligence), contract, or otherwise,\n      unless required by applicable law (such as deliberate and grossly\n      negligent acts) or agreed to in writing, shall any Contributor be\n      liable to You for damages, including any direct, indirect, special,\n      incidental, or consequential damages of any character arising as a\n      result of this License or out of the use or inability to use the\n      Work (including but not limited to damages for loss of goodwill,\n      work stoppage, computer failure or malfunction, or any and all\n      other commercial damages or losses), even if such Contributor\n      has been advised of the possibility of such damages.\n\n   9. Accepting Warranty or Additional Liability. While redistributing\n      the Work or Derivative Works thereof, You may choose to offer,\n      and charge a fee for, acceptance of support, warranty, indemnity,\n      or other liability obligations and/or rights consistent with this\n      License. However, in accepting such obligations, You may act only\n      on Your own behalf and on Your sole responsibility, not on behalf\n      of any other Contributor, and only if You agree to indemnify,\n      defend, and hold each Contributor harmless for any liability\n      incurred by, or claims asserted against, such Contributor by reason\n      of your accepting any such warranty or additional liability.\n\n   END OF TERMS AND CONDITIONS\n\n   APPENDIX: How to apply the Apache License to your work.\n\n      To apply the Apache License to your work, attach the following\n      boilerplate notice, with the fields enclosed by brackets \"[]\"\n      replaced with your own identifying information. (Don't include\n      the brackets!)  The text should be enclosed in the appropriate\n      comment syntax for the file format. We also recommend that a\n      file or class name and description of purpose be included on the\n      same \"printed page\" as the copyright notice for easier\n      identification within third-party archives.\n\n   Copyright [yyyy] [name of copyright owner]\n\n   Licensed under the Apache License, Version 2.0 (the \"License\");\n   you may not use this file except in compliance with the License.\n   You may obtain a copy of the License at\n\n       http://www.apache.org/licenses/LICENSE-2.0\n\n   Unless required by applicable law or agreed to in writing, software\n   distributed under the License is distributed on an \"AS IS\" BASIS,\n   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n   See the License for the specific language governing permissions and\n   limitations under the License.\n\n--- NOTICE ---\nBhash (\340\244\255\340\244\276\340\244\267)\nCopyright 2026 Bhash contributors\n\nBhash is a project of Nij Bhasha Sanstha, Inc.\nhttps://github.com/bhashitva/bhash\nhttps://bhashitva.org/\n\nBhash project code is licensed under the Apache License, Version 2.0.\nThird-party components retain their own copyright notices and licenses;\nsee THIRD_PARTY_NOTICES.md in the source repository and compiler distribution.\n\nThis notice provides attribution only and does not modify the Apache License.\n\n--- LICENSING.md ---\n# Bhash licensing\n\n[\340\244\271\340\244\277\340\244\250\340\245\215\340\244\246\340\245\200 \340\244\270\340\244\202\340\244\270\340\245\215\340\244\225\340\244\260\340\244\243](LICENSING-hi.md)\n\nUnless a file states otherwise, Bhash project materials in this repository, including\nthe compiler, ANTLR grammar, runtime helpers, examples, scripts and documentation,\nare licensed under the **Apache License, Version 2.0** (`Apache-2.0`). The authoritative\nterms are in [LICENSE](LICENSE); project attribution is in [NOTICE](NOTICE).\nExisting contributors retain their respective copyrights. This licensing statement\ndoes not assign ownership of their contributions to another person or organization.\n\n## Programs written in Bhash\n\nYou choose the license for your own application code. Using the Bhash compiler does\nnot, by itself, require you to license your application under Apache 2.0 or disclose\nits source code. Commercial and proprietary applications are permitted.\n\nBhash runtime helpers and other Bhash support code included in generated applications\nremain Apache-2.0 licensed. Generated JVM JARs include the license, notice and this\nguide under `META-INF/bhash/`; generated CLR and browser output folders include them\nat the output root. Keep the applicable license and attribution material when\nredistributing those components, and follow the modification/notice requirements\nin Section 4 of the license. These obligations do not change the license you select\nfor your own application code.\n\n## Third-party components\n\nThird-party code is not relicensed by this project. The compiler includes the ANTLR\n4.13.2 runtime under BSD-3-Clause; its copyright and full terms are preserved in\n[THIRD_PARTY_NOTICES.md](https://github.com/bhashitva/bhash/blob/main/THIRD_PARTY_NOTICES.md) and `META-INF/LICENSE-antlr.txt`.\nThe compiler/language server also includes Eclipse LSP4J and JSON-RPC 0.24.0\nunder the Eclipse Distribution License 1.0 (BSD-3-Clause) option and Gson 2.13.2\nunder Apache-2.0. Their notices are in THIRD_PARTY_NOTICES.md. Generated Bhash\napplications do not include ANTLR, LSP4J or Gson. The VS Code extension bundles\nMIT-licensed Microsoft language client libraries with their own notices.\n\nJava/.NET SDKs, runtime distributions and other platform components retain their\nown licenses. Browser WebAssembly bundles include the .NET runtime; preserve the\napplicable platform and third-party notices when distributing them. Apache 2.0 for\nBhash does not replace those licenses.\n\n## Contributions and branding\n\nContributions intentionally submitted for inclusion are provided under Apache 2.0,\nunless explicitly stated otherwise, as described in Section 5. See\n[CONTRIBUTING.md](https://github.com/bhashitva/bhash/blob/main/CONTRIBUTING.md). Apache 2.0 does not provide a general trademark\nlicense for the Bhash or Nij Bhasha Sanstha names or logos; see Section 6.\n\nFundraising is voluntary and does not add conditions to the software license.\n\n## Optional managed native toolchain\n\nManaged toolchain archives separately redistribute LLVM/Clang/LLD and selected Linux system development/runtime components under their respective licenses. Their per-package notices are retained in `licenses/`, versions in `packages.json`, and matching corresponding sources in the companion `-sources.zip` identified by `sources.json`. Redistributors must make that companion archive and notices available alongside the binary toolchain. See [managed toolchains](docs/managed-native-toolchain.en.md); the Bhash Apache license does not replace those component licenses.\n\n## SQLite applications\n\nSQLite 3.54.1 is public domain (https://www.sqlite.org/copyright.html). Native database\napplications statically include its amalgamation. CLR database output includes the\nverified Linux x64, Windows x64 and macOS ARM64 SQLite libraries; preserve the complete\noutput folder, including SQLITE_RUNTIME.json and this guide. These libraries do not\nrequire installing SQLite separately. Windows libraries use the static Microsoft CRT.\nJVM database applications include Xerial sqlite-jdbc 3.54.1.0 under Apache-2.0 and\nits original Zentus BSD license; full terms remain under\nMETA-INF/maven/org.xerial/sqlite-jdbc/LICENSE and LICENSE.zentus in generated JARs.\nSQLite source, build inputs and checksums are in src/main/resources/dev/bhash/sqlite/.\nThe compiler itself bundles the driver and the native assets; see THIRD_PARTY_NOTICES.md.\n\n--- MinGW-w64 runtime notices ---\nMinGW-w64 runtime licensing\n***************************\n\nThis program or library was built using MinGW-w64 and statically\nlinked against the MinGW-w64 runtime. Some parts of the runtime\nare under licenses which require that the copyright and license\nnotices are included when distributing the code in binary form.\nThese notices are listed below.\n\n\n========================\nOverall copyright notice\n========================\n\nCopyright (c) 2009, 2010, 2011, 2012, 2013 by the mingw-w64 project\n\nThis license has been certified as open source. It has also been designated\nas GPL compatible by the Free Software Foundation (FSF).\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are met:\n\n   1. Redistributions in source code must retain the accompanying copyright\n      notice, this list of conditions, and the following disclaimer.\n   2. Redistributions in binary form must reproduce the accompanying\n      copyright notice, this list of conditions, and the following disclaimer\n      in the documentation and/or other materials provided with the\n      distribution.\n   3. Names of the copyright holders must not be used to endorse or promote\n      products derived from this software without prior written permission\n      from the copyright holders.\n   4. The right to distribute this software or to use it for any purpose does\n      not give you the right to use Servicemarks (sm) or Trademarks (tm) of\n      the copyright holders.  Use of them is covered by separate agreement\n      with the copyright holders.\n   5. If any files are modified, you must cause the modified files to carry\n      prominent notices stating that you changed the files and the date of\n      any change.\n\nDisclaimer\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS ``AS IS'' AND ANY EXPRESSED\nOR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES\nOF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO\nEVENT SHALL THE COPYRIGHT HOLDERS BE LIABLE FOR ANY DIRECT, INDIRECT,\nINCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT\nLIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA,\nOR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF\nLIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING\nNEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE,\nEVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.\n\n======================================== \ngetopt, getopt_long, and getop_long_only\n======================================== \n\nCopyright (c) 2002 Todd C. Miller <Todd.Miller@courtesan.com> \n \nPermission to use, copy, modify, and distribute this software for any \npurpose with or without fee is hereby granted, provided that the above \ncopyright notice and this permission notice appear in all copies. \n \t \nTHE SOFTWARE IS PROVIDED \"AS IS\" AND THE AUTHOR DISCLAIMS ALL WARRANTIES\nWITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF\nMERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR\nANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES\nWHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN\nACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF\nOR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.\n\nSponsored in part by the Defense Advanced Research Projects\nAgency (DARPA) and Air Force Research Laboratory, Air Force\nMateriel Command, USAF, under agreement number F39502-99-1-0512.\n\n        *       *       *       *       *       *       * \n\nCopyright (c) 2000 The NetBSD Foundation, Inc.\nAll rights reserved.\n\nThis code is derived from software contributed to The NetBSD Foundation\nby Dieter Baron and Thomas Klausner.\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions\nare met:\n 1. Redistributions of source code must retain the above copyright\n    notice, this list of conditions and the following disclaimer.\n 2. Redistributions in binary form must reproduce the above copyright\n    notice, this list of conditions and the following disclaimer in the\n    documentation and/or other materials provided with the distribution.\n\nTHIS SOFTWARE IS PROVIDED BY THE NETBSD FOUNDATION, INC. AND CONTRIBUTORS\n``AS IS'' AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED\nTO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR\nPURPOSE ARE DISCLAIMED.  IN NO EVENT SHALL THE FOUNDATION OR CONTRIBUTORS\nBE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR\nCONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF\nSUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS\nINTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN\nCONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)\nARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE\nPOSSIBILITY OF SUCH DAMAGE.\n\n\n===============================================================\ngdtoa: Converting between IEEE floating point numbers and ASCII\n===============================================================\n\nThe author of this software is David M. Gay.\n\nCopyright (C) 1997, 1998, 1999, 2000, 2001 by Lucent Technologies\nAll Rights Reserved\n\nPermission to use, copy, modify, and distribute this software and\nits documentation for any purpose and without fee is hereby\ngranted, provided that the above copyright notice appear in all\ncopies and that both that the copyright notice and this\npermission notice and warranty disclaimer appear in supporting\ndocumentation, and that the name of Lucent or any of its entities\nnot be used in advertising or publicity pertaining to\ndistribution of the software without specific, written prior\npermission.\n\nLUCENT DISCLAIMS ALL WARRANTIES WITH REGARD TO THIS SOFTWARE,\nINCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS.\nIN NO EVENT SHALL LUCENT OR ANY OF ITS ENTITIES BE LIABLE FOR ANY\nSPECIAL, INDIRECT OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES\nWHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER\nIN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION,\nARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF\nTHIS SOFTWARE.\n\n        *       *       *       *       *       *       *\n\nThe author of this software is David M. Gay.\n\nCopyright (C) 2005 by David M. Gay\nAll Rights Reserved\n\nPermission to use, copy, modify, and distribute this software and its\ndocumentation for any purpose and without fee is hereby granted,\nprovided that the above copyright notice appear in all copies and that\nboth that the copyright notice and this permission notice and warranty\ndisclaimer appear in supporting documentation, and that the name of\nthe author or any of his current or former employers not be used in\nadvertising or publicity pertaining to distribution of the software\nwithout specific, written prior permission.\n\nTHE AUTHOR DISCLAIMS ALL WARRANTIES WITH REGARD TO THIS SOFTWARE,\nINCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS.  IN\nNO EVENT SHALL THE AUTHOR OR ANY OF HIS CURRENT OR FORMER EMPLOYERS BE\nLIABLE FOR ANY SPECIAL, INDIRECT OR CONSEQUENTIAL DAMAGES OR ANY\nDAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS,\nWHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION,\nARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS\nSOFTWARE.\n\n        *       *       *       *       *       *       *\n\nThe author of this software is David M. Gay.\n\nCopyright (C) 2004 by David M. Gay.\nAll Rights Reserved\nBased on material in the rest of /netlib/fp/gdota.tar.gz,\nwhich is copyright (C) 1998, 2000 by Lucent Technologies.\n\nPermission to use, copy, modify, and distribute this software and\nits documentation for any purpose and without fee is hereby\ngranted, provided that the above copyright notice appear in all\ncopies and that both that the copyright notice and this\npermission notice and warranty disclaimer appear in supporting\ndocumentation, and that the name of Lucent or any of its entities\nnot be used in advertising or publicity pertaining to\ndistribution of the software without specific, written prior\npermission.\n\nLUCENT DISCLAIMS ALL WARRANTIES WITH REGARD TO THIS SOFTWARE,\nINCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS.\nIN NO EVENT SHALL LUCENT OR ANY OF ITS ENTITIES BE LIABLE FOR ANY\nSPECIAL, INDIRECT OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES\nWHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER\nIN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION,\nARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF\nTHIS SOFTWARE.\n\n\n=========================\nParts of the math library\n=========================\n\nCopyright (C) 1993 by Sun Microsystems, Inc. All rights reserved.\n\nDeveloped at SunSoft, a Sun Microsystems, Inc. business.\nPermission to use, copy, modify, and distribute this\nsoftware is freely granted, provided that this notice\nis preserved.\n\n        *       *       *       *       *       *       *\n\nCopyright (C) 1993 by Sun Microsystems, Inc. All rights reserved.\n\nDeveloped at SunPro, a Sun Microsystems, Inc. business.\nPermission to use, copy, modify, and distribute this\nsoftware is freely granted, provided that this notice\nis preserved.\n\n        *       *       *       *       *       *       *\n\nFIXME: Cephes math lib\nCopyright (C) 1984-1998 Stephen L. Moshier\n\nIt sounds vague, but as to be found at\n<http://lists.debian.org/debian-legal/2004/12/msg00295.html>, it gives an\nimpression that the author could be willing to give an explicit\npermission to distribute those files e.g. under a BSD style license. So\nprobably there is no problem here, although it could be good to get a\npermission from the author and then add a license into the Cephes files\nin MinGW runtime. At least on follow-up it is marked that debian sees the\nversion a-like BSD one. As MinGW.org (where those cephes parts are coming\nfrom) distributes them now over 6 years, it should be fine.\n\n===================================\nHeaders and IDLs imported from Wine\n===================================\n\nSome header and IDL files were imported from the Wine project. These files\nare prominent maked in source. Their copyright belongs to contributors and\nthey are distributed under LGPL license.\n\nDisclaimer\n\nThis library is free software; you can redistribute it and/or\nmodify it under the terms of the GNU Lesser General Public\nLicense as published by the Free Software Foundation; either\nversion 2.1 of the License, or (at your option) any later version.\n\nThis library is distributed in the hope that it will be useful,\nbut WITHOUT ANY WARRANTY; without even the implied warranty of\nMERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU\nLesser General Public License for more details.\n"
-;@ .section	.bhash,"dr"
-.Lbhash_build_info:
-;@ .asciz	"{\"format\":1,\"target\":\"x86_64-w64-windows-gnu\",\"runtime_abi\":18,\"runtime_sha256\":\"6aef685d7482a49b25f40d5f67a6379e31449517af0d5e4dc98dacdf75564317\",\"runtime_header_sha256\":\"f6623eaba678a1801e91f04d252d83e522b33a3dd7b5f833e8ff593c18d4a876\",\"compiler_version\":\"0.1.0-SNAPSHOT\",\"compiler_sha256\":\"624418991d4488f52849c9c1d4e965547d92f5f13ed134e016adfd29d2607fad\",\"linker_version\":\"LLD 18.1.8 (compatible with GNU linkers)\",\"libc_build_version\":\"Windows UCRT (Windows 10+)\",\"mode\":\"debug\",\"sanitized\":false,\"llvm_version\":\"18.1.8\",\"networking\":false,\"sqlite\":false,\"postgresql\":false,\"http_server\":false,\"authentication\":false,\"toolchain_id\":\"bhash-windows-x86_64-llvm18-v1\",\"toolchain_sha256\":\"dc3e8db77a73dcc9577c26517a12fce1efd65843c85b660bd6b3e812142411aa\"}"
-;@ .section	.debug_abbrev,"dr"
-.Lsection_abbrev:
-;@ .byte	1
-;@ .byte	17
-;@ .byte	1
-;@ .byte	37
-;@ .byte	14
-;@ .byte	19
-;@ .byte	5
-;@ .byte	3
-;@ .byte	14
-;@ .byte	16
-;@ .byte	23
-;@ .byte	27
-;@ .byte	14
-;@ .ascii	"\264B"
-;@ .byte	25
-;@ .byte	17
-;@ .byte	1
-;@ .byte	18
-;@ .byte	6
-;@ .byte	0
-;@ .byte	0
-;@ .byte	2
-;@ .byte	22
-;@ .byte	0
-;@ .byte	73
-;@ .byte	19
-;@ .byte	3
-;@ .byte	14
-;@ .byte	0
-;@ .byte	0
-;@ .byte	3
-;@ .byte	15
-;@ .byte	0
-;@ .byte	0
-;@ .byte	0
-;@ .byte	4
-;@ .byte	46
-;@ .byte	1
-;@ .byte	17
-;@ .byte	1
-;@ .byte	18
-;@ .byte	6
-;@ .byte	64
-;@ .byte	24
-;@ .byte	3
-;@ .byte	14
-;@ .byte	58
-;@ .byte	11
-;@ .byte	59
-;@ .byte	11
-;@ .byte	39
-;@ .byte	25
-;@ .byte	73
-;@ .byte	19
-;@ .byte	0
-;@ .byte	0
-;@ .byte	5
-;@ .byte	5
-;@ .byte	0
-;@ .byte	2
-;@ .byte	24
-;@ .byte	3
-;@ .byte	14
-;@ .byte	58
-;@ .byte	11
-;@ .byte	59
-;@ .byte	11
-;@ .byte	73
-;@ .byte	19
-;@ .byte	0
-;@ .byte	0
-;@ .byte	6
-;@ .byte	52
-;@ .byte	0
-;@ .byte	2
-;@ .byte	24
-;@ .byte	3
-;@ .byte	14
-;@ .byte	58
-;@ .byte	11
-;@ .byte	59
-;@ .byte	11
-;@ .byte	73
-;@ .byte	19
-;@ .byte	0
-;@ .byte	0
-;@ .byte	7
-;@ .byte	46
-;@ .byte	0
-;@ .byte	17
-;@ .byte	1
-;@ .byte	18
-;@ .byte	6
-;@ .byte	64
-;@ .byte	24
-;@ .byte	3
-;@ .byte	14
-;@ .byte	58
-;@ .byte	11
-;@ .byte	59
-;@ .byte	11
-;@ .byte	39
-;@ .byte	25
-;@ .byte	0
-;@ .byte	0
-;@ .byte	8
-;@ .byte	36
-;@ .byte	0
-;@ .byte	3
-;@ .byte	14
-;@ .byte	62
-;@ .byte	11
-;@ .byte	11
-;@ .byte	11
-;@ .byte	0
-;@ .byte	0
-;@ .byte	0
-;@ .section	.debug_info,"dr"
-.Lsection_info:
-.Lcu_begin0:
-;@ .long	.Ldebug_info_end0-.Ldebug_info_start0
-.Ldebug_info_start0:
-;@ .short	4
-;@ .secrel32	.Lsection_abbrev
-;@ .byte	8
-;@ .byte	1
-;@ .secrel32	.Linfo_string0
-;@ .short	2
-;@ .secrel32	.Linfo_string1
-;@ .secrel32	.Lline_table_start0
-;@ .secrel32	.Linfo_string2
-;@ .quad	.Lfunc_begin2
-;@ .long	.Lfunc_end3-.Lfunc_begin2
-;@ .byte	2
-;@ .long	51
-;@ .secrel32	.Linfo_string3
-;@ .byte	3
-;@ .byte	2
-;@ .long	51
-;@ .secrel32	.Linfo_string4
-;@ .byte	2
-;@ .long	51
-;@ .secrel32	.Linfo_string5
-;@ .byte	4
-;@ .quad	.Lfunc_begin2
-;@ .long	.Lfunc_end2-.Lfunc_begin2
-;@ .byte	1
-;@ .byte	87
-;@ .secrel32	.Linfo_string6
-;@ .byte	1
-;@ .byte	1
-;@ .long	162
-;@ .byte	5
-;@ .byte	3
-;@ .byte	145
-;@ .asciz	"\370"
-;@ .secrel32	.Linfo_string9
-;@ .byte	1
-;@ .byte	1
-;@ .long	162
-;@ .byte	6
-;@ .byte	3
-;@ .byte	145
-;@ .asciz	"\360"
-;@ .secrel32	.Linfo_string10
-;@ .byte	1
-;@ .byte	2
-;@ .long	162
-;@ .byte	6
-;@ .byte	3
-;@ .byte	145
-;@ .asciz	"\350"
-;@ .secrel32	.Linfo_string11
-;@ .byte	1
-;@ .byte	3
-;@ .long	162
-;@ .byte	0
-;@ .byte	7
-;@ .quad	.Lfunc_begin3
-;@ .long	.Lfunc_end3-.Lfunc_begin3
-;@ .byte	1
-;@ .byte	87
-;@ .secrel32	.Linfo_string8
-;@ .byte	1
-;@ .byte	11
-;@ .byte	8
-;@ .secrel32	.Linfo_string7
-;@ .byte	5
-;@ .byte	8
-;@ .byte	0
-.Ldebug_info_end0:
-;@ .section	.debug_str,"dr"
-.Linfo_string:
-.Linfo_string0:
-;@ .asciz	"clang (Bhash native LLVM IR)"
-.Linfo_string1:
-;@ .asciz	"factorial.bhash"
-.Linfo_string2:
-;@ .asciz	"C:\\bhash\\source\\examples"
-.Linfo_string3:
-;@ .asciz	"\340\244\252\340\244\276\340\244\240"
-.Linfo_string4:
-;@ .asciz	"\340\244\265\340\244\270\340\245\215\340\244\244\340\245\201"
-.Linfo_string5:
-;@ .asciz	"\340\244\270\340\244\260\340\245\215\340\244\265\340\244\265\340\244\270\340\245\215\340\244\244\340\245\201"
-.Linfo_string6:
-;@ .asciz	"\340\244\225\340\245\215\340\244\260\340\244\256\340\244\227\340\245\201\340\244\243\340\244\277\340\244\244"
-.Linfo_string7:
-;@ .asciz	"\340\244\252\340\245\202\340\244\260\340\245\215\340\244\243\340\244\276\340\244\202\340\244\225"
-.Linfo_string8:
-;@ .asciz	"\340\244\256\340\245\201\340\244\226\340\245\215\340\244\257"
-.Linfo_string9:
-;@ .asciz	"\340\244\250"
-.Linfo_string10:
-;@ .asciz	"\340\244\253\340\244\262"
-.Linfo_string11:
-;@ .asciz	"\340\244\225"
-;@ .section	.debug_pubnames,"dr"
-;@ .long	.LpubNames_end0-.LpubNames_start0
-.LpubNames_start0:
-;@ .short	2
-;@ .secrel32	.Lcu_begin0
-;@ .long	170
-;@ .long	70
-;@ .asciz	"\340\244\225\340\245\215\340\244\260\340\244\256\340\244\227\340\245\201\340\244\243\340\244\277\340\244\244"
-;@ .long	141
-;@ .asciz	"\340\244\256\340\245\201\340\244\226\340\245\215\340\244\257"
-;@ .long	0
-.LpubNames_end0:
-;@ .section	.debug_pubtypes,"dr"
-;@ .long	.LpubTypes_end0-.LpubTypes_start0
-.LpubTypes_start0:
-;@ .short	2
-;@ .secrel32	.Lcu_begin0
-;@ .long	170
-;@ .long	42
-;@ .asciz	"\340\244\252\340\244\276\340\244\240"
-;@ .long	52
-;@ .asciz	"\340\244\265\340\244\270\340\245\215\340\244\244\340\245\201"
-;@ .long	61
-;@ .asciz	"\340\244\270\340\244\260\340\245\215\340\244\265\340\244\265\340\244\270\340\245\215\340\244\244\340\245\201"
-;@ .long	162
-;@ .asciz	"\340\244\252\340\245\202\340\244\260\340\245\215\340\244\243\340\244\276\340\244\202\340\244\225"
-;@ .long	0
-.LpubTypes_end0:
-;@ .section	.debug_line,"dr"
-.Lsection_line:
-.Lline_table_start0:
+.फलन_अंत५:
+;@ .अपवाद_प्रक्रियांत
+;@ .खंड	.केवल_पठन,"\{१००.११४}"
+;@ .सार्वजनिक	दोषजाँच_संरचना
+;@ .घात_संरेखण	३, ०
+दोषजाँच_संरचना:
+;@ .चतुर्शब्द	१९९
+;@ .अक्षर	"{\"\{११८.१०१.११४.११५.१०५.१११.११०}\":१,\"\{९७.९८.१०५}\":१८,\"\{९९.१०८.९७.११५.११५.१०१.११५}\":{\"-५\":{\"\{११०.९७.१०९.१०१}\":\"\३४०\२४४\२०५\३४०\२४४\२५२\३४०\२४४\२६५\३४०\२४४\२७६\३४०\२४४\२४६\",\"\{१०२.१०५.१०१.१०८.१००.११५}\":[{\"\{११०.९७.१०९.१०१}\":\"\३४०\२४४\२७०\३४०\२४४\२०२\३४०\२४४\२४६\३४०\२४५\२०७\३४०\२४४\२६६\",\"\{१११.१०२.१०२.११५.१०१.११६}\":८,\"\{११६.१२१.११२.१०१}\":\"\{८४.६९.८८.८४}\"},{\"\{११०.९७.१०९.१०१}\":\"\३४०\२४४\२७०\३४०\२४५\२१५\३४०\२४४\२४५\३४०\२४४\२७६\३४०\२४४\२५०\",\"\{१११.१०२.१०२.११५.१०१.११६}\":१६,\"\{११६.१२१.११२.१०१}\":\"\{८४.६९.८८.८४}\"}]}},\"\{९९.१११.१०८.१०८.१०१.९९.११६.१०५.१११.११०.११५}\":{}}"
+;@ .शून्य	१
+;@ .घात_संरेखण	३, ०
+.पेटी_प्रकार१:
+;@ .चतुर्शब्द	-१
+;@ .चतुर्शब्द	-४
+;@ .घात_संरेखण	३, ०
+.पेटी_सूचना१:
+;@ .चतुर्शब्द	०
+;@ .चतुर्शब्द	०
+;@ .चतुर्शब्द	२
+;@ .चतुर्शब्द	.पेटी_प्रकार१
+;@ .घात_संरेखण	३, ०
+.पेटी_संदर्भ१:
+;@ .घात_संरेखण	३, ०
+.पेटी_सफाई१:
+;@ .चतुर्शब्द	.पेटी_नाम
+;@ .चतुर्शब्द	१६
+;@ .चतुर्शब्द	०
+;@ .चतुर्शब्द	.पेटी_संदर्भ१
+;@ .चतुर्शब्द	०
+;@ .चतुर्शब्द	०
+;@ .चतुर्शब्द	०
+;@ .घात_संरेखण	३, ०
+.पेटी_प्रकार२:
+;@ .चतुर्शब्द	-२
+;@ .चतुर्शब्द	-४
+;@ .घात_संरेखण	३, ०
+.पेटी_सूचना२:
+;@ .चतुर्शब्द	०
+;@ .चतुर्शब्द	०
+;@ .चतुर्शब्द	२
+;@ .चतुर्शब्द	.पेटी_प्रकार२
+;@ .घात_संरेखण	३, ०
+.पेटी_संदर्भ२:
+;@ .घात_संरेखण	३, ०
+.पेटी_सफाई२:
+;@ .चतुर्शब्द	.पेटी_नाम
+;@ .चतुर्शब्द	१६
+;@ .चतुर्शब्द	०
+;@ .चतुर्शब्द	.पेटी_संदर्भ२
+;@ .चतुर्शब्द	०
+;@ .चतुर्शब्द	०
+;@ .चतुर्शब्द	०
+;@ .घात_संरेखण	३, ०
+.पेटी_प्रकार३:
+;@ .चतुर्शब्द	-३
+;@ .चतुर्शब्द	-४
+;@ .घात_संरेखण	३, ०
+.पेटी_सूचना३:
+;@ .चतुर्शब्द	०
+;@ .चतुर्शब्द	०
+;@ .चतुर्शब्द	२
+;@ .चतुर्शब्द	.पेटी_प्रकार३
+;@ .घात_संरेखण	३, ०
+.पेटी_संदर्भ३:
+;@ .चतुर्शब्द	८
+;@ .घात_संरेखण	३, ०
+.पेटी_सफाई३:
+;@ .चतुर्शब्द	.पेटी_नाम
+;@ .चतुर्शब्द	१६
+;@ .चतुर्शब्द	१
+;@ .चतुर्शब्द	.पेटी_संदर्भ३
+;@ .चतुर्शब्द	०
+;@ .चतुर्शब्द	०
+;@ .चतुर्शब्द	०
+;@ .घात_संरेखण	३, ०
+.पेटी_प्रकार६:
+;@ .चतुर्शब्द	-६
+;@ .चतुर्शब्द	-४
+;@ .घात_संरेखण	३, ०
+.पेटी_सूचना६:
+;@ .चतुर्शब्द	०
+;@ .चतुर्शब्द	०
+;@ .चतुर्शब्द	२
+;@ .चतुर्शब्द	.पेटी_प्रकार६
+;@ .घात_संरेखण	३, ०
+.पेटी_संदर्भ६:
+;@ .घात_संरेखण	३, ०
+.पेटी_सफाई६:
+;@ .चतुर्शब्द	.पेटी_नाम
+;@ .चतुर्शब्द	१६
+;@ .चतुर्शब्द	०
+;@ .चतुर्शब्द	.पेटी_संदर्भ६
+;@ .चतुर्शब्द	०
+;@ .चतुर्शब्द	०
+;@ .चतुर्शब्द	०
+;@ .घात_संरेखण	३, ०
+.पेटी_प्रकार७:
+;@ .चतुर्शब्द	-७
+;@ .चतुर्शब्द	-४
+;@ .घात_संरेखण	३, ०
+.पेटी_सूचना७:
+;@ .चतुर्शब्द	०
+;@ .चतुर्शब्द	०
+;@ .चतुर्शब्द	२
+;@ .चतुर्शब्द	.पेटी_प्रकार७
+;@ .घात_संरेखण	३, ०
+.पेटी_संदर्भ७:
+;@ .घात_संरेखण	३, ०
+.पेटी_सफाई७:
+;@ .चतुर्शब्द	.पेटी_नाम
+;@ .चतुर्शब्द	१६
+;@ .चतुर्शब्द	०
+;@ .चतुर्शब्द	.पेटी_संदर्भ७
+;@ .चतुर्शब्द	०
+;@ .चतुर्शब्द	०
+;@ .चतुर्शब्द	०
+;@ .घात_संरेखण	३, ०
+.पेटी_प्रकार८:
+;@ .चतुर्शब्द	-८
+;@ .चतुर्शब्द	-४
+;@ .घात_संरेखण	३, ०
+.पेटी_सूचना८:
+;@ .चतुर्शब्द	०
+;@ .चतुर्शब्द	०
+;@ .चतुर्शब्द	२
+;@ .चतुर्शब्द	.पेटी_प्रकार८
+;@ .घात_संरेखण	३, ०
+.पेटी_संदर्भ८:
+;@ .घात_संरेखण	३, ०
+.पेटी_सफाई८:
+;@ .चतुर्शब्द	.पेटी_नाम
+;@ .चतुर्शब्द	१६
+;@ .चतुर्शब्द	०
+;@ .चतुर्शब्द	.पेटी_संदर्भ८
+;@ .चतुर्शब्द	०
+;@ .चतुर्शब्द	०
+;@ .चतुर्शब्द	०
+.पेटी_नाम:
+;@ .शून्यांत_अक्षर	"\{९८.१११.१२०}"
+;@ .घात_संरेखण	३, ०
+".आभासी_सारणी-५":
+;@ .घात_संरेखण	३, ०
+".अंतरफलक_सारणी-५":
+;@ .घात_संरेखण	३, ०
+".प्रकार-५":
+;@ .चतुर्शब्द	-५
+;@ .चतुर्शब्द	-४
+;@ .घात_संरेखण	३, ०
+".प्रकार_सूचना-५":
+;@ .चतुर्शब्द	".आभासी_सारणी-५"
+;@ .चतुर्शब्द	".अंतरफलक_सारणी-५"
+;@ .चतुर्शब्द	२
+;@ .चतुर्शब्द	".प्रकार-५"
+;@ .घात_संरेखण	३, ०
+".संदर्भ-५":
+;@ .चतुर्शब्द	८
+;@ .चतुर्शब्द	१६
+".वर्ग_नाम-५":
+;@ .शून्यांत_अक्षर	"अपवाद"
+;@ .घात_संरेखण	३, ०
+".वर्ग-५":
+;@ .चतुर्शब्द	".वर्ग_नाम-५"
+;@ .चतुर्शब्द	२४
+;@ .चतुर्शब्द	२
+;@ .चतुर्शब्द	".संदर्भ-५"
+;@ .चतुर्शब्द	०
+;@ .चतुर्शब्द	०
+;@ .चतुर्शब्द	०
+;@ .घात_संरेखण	३, ०
+.स्थिर_मूल:
+;@ .घात_संरेखण	३, ०
+.पाठ०:
+;@ .चतुर्शब्द	२७
+;@ .अक्षर	"क्रमगुणित"
+;@ .शून्य	५
+;@ .घात_संरेखण	३, ०
+.पाठ१:
+;@ .चतुर्शब्द	४२
+;@ .अक्षर	"/\{९८.१०४.९७.११५.१०४}/\{११५.१११.११७.११४.९९.१०१}/\{१०१.१२०.९७.१०९.११२.१०८.१०१.११५}/\{१०२.९७.९९.११६.१११.११४.१०५.९७.१०८}.\{९८.१०४.९७.११५.१०४}:१:१"
+;@ .शून्य	६
+;@ .घात_संरेखण	३, ०
+.पाठ२:
+;@ .चतुर्शब्द	१५
+;@ .अक्षर	"मुख्य"
+;@ .शून्य	१
+;@ .घात_संरेखण	३, ०
+.पाठ३:
+;@ .चतुर्शब्द	४३
+;@ .अक्षर	"/\{९८.१०४.९७.११५.१०४}/\{११५.१११.११७.११४.९९.१०१}/\{१०१.१२०.९७.१०९.११२.१०८.१०१.११५}/\{१०२.९७.९९.११६.१११.११४.१०५.९७.१०८}.\{९८.१०४.९७.११५.१०४}:११:१"
+;@ .शून्य	५
+;@ .घात_संरेखण	३, ०
+.पाठ४:
+;@ .चतुर्शब्द	४४
+;@ .अक्षर	"/\{९८.१०४.९७.११५.१०४}/\{११५.१११.११७.११४.९९.१०१}/\{१०१.१२०.९७.१०९.११२.१०८.१०१.११५}/\{१०२.९७.९९.११६.१११.११४.१०५.९७.१०८}.\{९८.१०४.९७.११५.१०४}:१२:१०"
+;@ .शून्य	४
+;@ .घात_संरेखण	३, ०
+.पाठ५:
+;@ .चतुर्शब्द	२७१५२
+;@ .अक्षर	"\{९२.११०}--- \{७६.७३.६७.६९.७८.८३.६९} ---\{९२.११०}\{९२.११०}                                 \{६५.११२.९७.९९.१०४.१०१} \{७६.१०५.९९.१०१.११०.११५.१०१}\{९२.११०}                           \{८६.१०१.११४.११५.१०५.१११.११०} २.०, \{७४.९७.११०.११७.९७.११४.१२१} २००४\{९२.११०}                        \{१०४.११६.११६.११२}://\{११९.११९.११९}.\{९७.११२.९७.९९.१०४.१०१}.\{१११.११४.१०३}/\{१०८.१०५.९९.१०१.११०.११५.१०१.११५}/\{९२.११०}\{९२.११०}   \{८४.६९.८२.७७.८३} \{६५.७८.६८} \{६७.७९.७८.६८.७३.८४.७३.७९.७८.८३} \{७०.७९.८२} \{८५.८३.६९}, \{८२.६९.८०.८२.७९.६८.८५.६७.८४.७३.७९.७८}, \{६५.७८.६८} \{६८.७३.८३.८४.८२.७३.६६.८५.८४.७३.७९.७८}\{९२.११०}\{९२.११०}   १. \{६८.१०१.१०२.१०५.११०.१०५.११६.१०५.१११.११०.११५}.\{९२.११०}\{९२.११०}      \"\{७६.१०५.९९.१०१.११०.११५.१०१}\" \{११५.१०४.९७.१०८.१०८} \{१०९.१०१.९७.११०} \{११६.१०४.१०१} \{११६.१०१.११४.१०९.११५} \{९७.११०.१००} \{९९.१११.११०.१००.१०५.११६.१०५.१११.११०.११५} \{१०२.१११.११४} \{११७.११५.१०१}, \{११४.१०१.११२.११४.१११.१००.११७.९९.११६.१०५.१११.११०},\{९२.११०}      \{९७.११०.१००} \{१००.१०५.११५.११६.११४.१०५.९८.११७.११६.१०५.१११.११०} \{९७.११५} \{१००.१०१.१०२.१०५.११०.१०१.१००} \{९८.१२१} \{८३.१०१.९९.११६.१०५.१११.११०.११५} १ \{११६.१०४.११४.१११.११७.१०३.१०४} ९ \{१११.१०२} \{११६.१०४.१०५.११५} \{१००.१११.९९.११७.१०९.१०१.११०.११६}.\{९२.११०}\{९२.११०}      \"\{७६.१०५.९९.१०१.११०.११५.१११.११४}\" \{११५.१०४.९७.१०८.१०८} \{१०९.१०१.९७.११०} \{११६.१०४.१०१} \{९९.१११.११२.१२१.११४.१०५.१०३.१०४.११६} \{१११.११९.११०.१०१.११४} \{१११.११४} \{१०१.११०.११६.१०५.११६.१२१} \{९७.११७.११६.१०४.१११.११४.१०५.१२२.१०१.१००} \{९८.१२१}\{९२.११०}      \{११६.१०४.१०१} \{९९.१११.११२.१२१.११४.१०५.१०३.१०४.११६} \{१११.११९.११०.१०१.११४} \{११६.१०४.९७.११६} \{१०५.११५} \{१०३.११४.९७.११०.११६.१०५.११०.१०३} \{११६.१०४.१०१} \{७६.१०५.९९.१०१.११०.११५.१०१}.\{९२.११०}\{९२.११०}      \"\{७६.१०१.१०३.९७.१०८} \{६९.११०.११६.१०५.११६.१२१}\" \{११५.१०४.९७.१०८.१०८} \{१०९.१०१.९७.११०} \{११६.१०४.१०१} \{११७.११०.१०५.१११.११०} \{१११.१०२} \{११६.१०४.१०१} \{९७.९९.११६.१०५.११०.१०३} \{१०१.११०.११६.१०५.११६.१२१} \{९७.११०.१००} \{९७.१०८.१०८}\{९२.११०}      \{१११.११६.१०४.१०१.११४} \{१०१.११०.११६.१०५.११६.१०५.१०१.११५} \{११६.१०४.९७.११६} \{९९.१११.११०.११६.११४.१११.१०८}, \{९७.११४.१०१} \{९९.१११.११०.११६.११४.१११.१०८.१०८.१०१.१००} \{९८.१२१}, \{१११.११४} \{९७.११४.१०१} \{११७.११०.१००.१०१.११४} \{९९.१११.१०९.१०९.१११.११०}\{९२.११०}      \{९९.१११.११०.११६.११४.१११.१०८} \{११९.१०५.११६.१०४} \{११६.१०४.९७.११६} \{१०१.११०.११६.१०५.११६.१२१}. \{७०.१११.११४} \{११६.१०४.१०१} \{११२.११७.११४.११२.१११.११५.१०१.११५} \{१११.१०२} \{११६.१०४.१०५.११५} \{१००.१०१.१०२.१०५.११०.१०५.११६.१०५.१११.११०},\{९२.११०}      \"\{९९.१११.११०.११६.११४.१११.१०८}\" \{१०९.१०१.९७.११०.११५} (\{१०५}) \{११६.१०४.१०१} \{११२.१११.११९.१०१.११४}, \{१००.१०५.११४.१०१.९९.११६} \{१११.११४} \{१०५.११०.१००.१०५.११४.१०१.९९.११६}, \{११६.१११} \{९९.९७.११७.११५.१०१} \{११६.१०४.१०१}\{९२.११०}      \{१००.१०५.११४.१०१.९९.११६.१०५.१११.११०} \{१११.११४} \{१०९.९७.११०.९७.१०३.१०१.१०९.१०१.११०.११६} \{१११.१०२} \{११५.११७.९९.१०४} \{१०१.११०.११६.१०५.११६.१२१}, \{११९.१०४.१०१.११६.१०४.१०१.११४} \{९८.१२१} \{९९.१११.११०.११६.११४.९७.९९.११६} \{१११.११४}\{९२.११०}      \{१११.११६.१०४.१०१.११४.११९.१०५.११५.१०१}, \{१११.११४} (\{१०५.१०५}) \{१११.११९.११०.१०१.११४.११५.१०४.१०५.११२} \{१११.१०२} \{१०२.१०५.१०२.११६.१२१} \{११२.१०१.११४.९९.१०१.११०.११६} (५०%) \{१११.११४} \{१०९.१११.११४.१०१} \{१११.१०२} \{११६.१०४.१०१}\{९२.११०}      \{१११.११७.११६.११५.११६.९७.११०.१००.१०५.११०.१०३} \{११५.१०४.९७.११४.१०१.११५}, \{१११.११४} (\{१०५.१०५.१०५}) \{९८.१०१.११०.१०१.१०२.१०५.९९.१०५.९७.१०८} \{१११.११९.११०.१०१.११४.११५.१०४.१०५.११२} \{१११.१०२} \{११५.११७.९९.१०४} \{१०१.११०.११६.१०५.११६.१२१}.\{९२.११०}\{९२.११०}      \"\{८९.१११.११७}\" (\{१११.११४} \"\{८९.१११.११७.११४}\") \{११५.१०४.९७.१०८.१०८} \{१०९.१०१.९७.११०} \{९७.११०} \{१०५.११०.१००.१०५.११८.१०५.१००.११७.९७.१०८} \{१११.११४} \{७६.१०१.१०३.९७.१०८} \{६९.११०.११६.१०५.११६.१२१}\{९२.११०}      \{१०१.१२०.१०१.११४.९९.१०५.११५.१०५.११०.१०३} \{११२.१०१.११४.१०९.१०५.११५.११५.१०५.१११.११०.११५} \{१०३.११४.९७.११०.११६.१०१.१००} \{९८.१२१} \{११६.१०४.१०५.११५} \{७६.१०५.९९.१०१.११०.११५.१०१}.\{९२.११०}\{९२.११०}      \"\{८३.१११.११७.११४.९९.१०१}\" \{१०२.१११.११४.१०९} \{११५.१०४.९७.१०८.१०८} \{१०९.१०१.९७.११०} \{११६.१०४.१०१} \{११२.११४.१०१.१०२.१०१.११४.११४.१०१.१००} \{१०२.१११.११४.१०९} \{१०२.१११.११४} \{१०९.९७.१०७.१०५.११०.१०३} \{१०९.१११.१००.१०५.१०२.१०५.९९.९७.११६.१०५.१११.११०.११५},\{९२.११०}      \{१०५.११०.९९.१०८.११७.१००.१०५.११०.१०३} \{९८.११७.११६} \{११०.१११.११६} \{१०८.१०५.१०९.१०५.११६.१०१.१००} \{११६.१११} \{११५.१११.१०२.११६.११९.९७.११४.१०१} \{११५.१११.११७.११४.९९.१०१} \{९९.१११.१००.१०१}, \{१००.१११.९९.११७.१०९.१०१.११०.११६.९७.११६.१०५.१११.११०}\{९२.११०}      \{११५.१११.११७.११४.९९.१०१}, \{९७.११०.१००} \{९९.१११.११०.१०२.१०५.१०३.११७.११४.९७.११६.१०५.१११.११०} \{१०२.१०५.१०८.१०१.११५}.\{९२.११०}\{९२.११०}      \"\{७९.९८.१०६.१०१.९९.११६}\" \{१०२.१११.११४.१०९} \{११५.१०४.९७.१०८.१०८} \{१०९.१०१.९७.११०} \{९७.११०.१२१} \{१०२.१११.११४.१०९} \{११४.१०१.११५.११७.१०८.११६.१०५.११०.१०३} \{१०२.११४.१११.१०९} \{१०९.१०१.९९.१०४.९७.११०.१०५.९९.९७.१०८}\{९२.११०}      \{११६.११४.९७.११०.११५.१०२.१११.११४.१०९.९७.११६.१०५.१११.११०} \{१११.११४} \{११६.११४.९७.११०.११५.१०८.९७.११६.१०५.१११.११०} \{१११.१०२} \{९७} \{८३.१११.११७.११४.९९.१०१} \{१०२.१११.११४.१०९}, \{१०५.११०.९९.१०८.११७.१००.१०५.११०.१०३} \{९८.११७.११६}\{९२.११०}      \{११०.१११.११६} \{१०८.१०५.१०९.१०५.११६.१०१.१००} \{११६.१११} \{९९.१११.१०९.११२.१०५.१०८.१०१.१००} \{१११.९८.१०६.१०१.९९.११६} \{९९.१११.१००.१०१}, \{१०३.१०१.११०.१०१.११४.९७.११६.१०१.१००} \{१००.१११.९९.११७.१०९.१०१.११०.११६.९७.११६.१०५.१११.११०},\{९२.११०}      \{९७.११०.१००} \{९९.१११.११०.११८.१०१.११४.११५.१०५.१११.११०.११५} \{११६.१११} \{१११.११६.१०४.१०१.११४} \{१०९.१०१.१००.१०५.९७} \{११६.१२१.११२.१०१.११५}.\{९२.११०}\{९२.११०}      \"\{८७.१११.११४.१०७}\" \{११५.१०४.९७.१०८.१०८} \{१०९.१०१.९७.११०} \{११६.१०४.१०१} \{११९.१११.११४.१०७} \{१११.१०२} \{९७.११७.११६.१०४.१११.११४.११५.१०४.१०५.११२}, \{११९.१०४.१०१.११६.१०४.१०१.११४} \{१०५.११०} \{८३.१११.११७.११४.९९.१०१} \{१११.११४}\{९२.११०}      \{७९.९८.१०६.१०१.९९.११६} \{१०२.१११.११४.१०९}, \{१०९.९७.१००.१०१} \{९७.११८.९७.१०५.१०८.९७.९८.१०८.१०१} \{११७.११०.१००.१०१.११४} \{११६.१०४.१०१} \{७६.१०५.९९.१०१.११०.११५.१०१}, \{९७.११५} \{१०५.११०.१००.१०५.९९.९७.११६.१०१.१००} \{९८.१२१} \{९७}\{९२.११०}      \{९९.१११.११२.१२१.११४.१०५.१०३.१०४.११६} \{११०.१११.११६.१०५.९९.१०१} \{११६.१०४.९७.११६} \{१०५.११५} \{१०५.११०.९९.१०८.११७.१००.१०१.१००} \{१०५.११०} \{१११.११४} \{९७.११६.११६.९७.९९.१०४.१०१.१००} \{११६.१११} \{११६.१०४.१०१} \{११९.१११.११४.१०७}\{९२.११०}      (\{९७.११०} \{१०१.१२०.९७.१०९.११२.१०८.१०१} \{१०५.११५} \{११२.११४.१११.११८.१०५.१००.१०१.१००} \{१०५.११०} \{११६.१०४.१०१} \{६५.११२.११२.१०१.११०.१००.१०५.१२०} \{९८.१०१.१०८.१११.११९}).\{९२.११०}\{९२.११०}      \"\{६८.१०१.११४.१०५.११८.९७.११६.१०५.११८.१०१} \{८७.१११.११४.१०७.११५}\" \{११५.१०४.९७.१०८.१०८} \{१०९.१०१.९७.११०} \{९७.११०.१२१} \{११९.१११.११४.१०७}, \{११९.१०४.१०१.११६.१०४.१०१.११४} \{१०५.११०} \{८३.१११.११७.११४.९९.१०१} \{१११.११४} \{७९.९८.१०६.१०१.९९.११६}\{९२.११०}      \{१०२.१११.११४.१०९}, \{११६.१०४.९७.११६} \{१०५.११५} \{९८.९७.११५.१०१.१००} \{१११.११०} (\{१११.११४} \{१००.१०१.११४.१०५.११८.१०१.१००} \{१०२.११४.१११.१०९}) \{११६.१०४.१०१} \{८७.१११.११४.१०७} \{९७.११०.१००} \{१०२.१११.११४} \{११९.१०४.१०५.९९.१०४} \{११६.१०४.१०१}\{९२.११०}      \{१०१.१००.१०५.११६.१११.११४.१०५.९७.१०८} \{११४.१०१.११८.१०५.११५.१०५.१११.११०.११५}, \{९७.११०.११०.१११.११६.९७.११६.१०५.१११.११०.११५}, \{१०१.१०८.९७.९८.१११.११४.९७.११६.१०५.१११.११०.११५}, \{१११.११४} \{१११.११६.१०४.१०१.११४} \{१०९.१११.१००.१०५.१०२.१०५.९९.९७.११६.१०५.१११.११०.११५}\{९२.११०}      \{११४.१०१.११२.११४.१०१.११५.१०१.११०.११६}, \{९७.११५} \{९७} \{११९.१०४.१११.१०८.१०१}, \{९७.११०} \{१११.११४.१०५.१०३.१०५.११०.९७.१०८} \{११९.१११.११४.१०७} \{१११.१०२} \{९७.११७.११६.१०४.१११.११४.११५.१०४.१०५.११२}. \{७०.१११.११४} \{११६.१०४.१०१} \{११२.११७.११४.११२.१११.११५.१०१.११५}\{९२.११०}      \{१११.१०२} \{११६.१०४.१०५.११५} \{७६.१०५.९९.१०१.११०.११५.१०१}, \{६८.१०१.११४.१०५.११८.९७.११६.१०५.११८.१०१} \{८७.१११.११४.१०७.११५} \{११५.१०४.९७.१०८.१०८} \{११०.१११.११६} \{१०५.११०.९९.१०८.११७.१००.१०१} \{११९.१११.११४.१०७.११५} \{११६.१०४.९७.११६} \{११४.१०१.१०९.९७.१०५.११०}\{९२.११०}      \{११५.१०१.११२.९७.११४.९७.९८.१०८.१०१} \{१०२.११४.१११.१०९}, \{१११.११४} \{१०९.१०१.११४.१०१.१०८.१२१} \{१०८.१०५.११०.१०७} (\{१११.११४} \{९८.१०५.११०.१००} \{९८.१२१} \{११०.९७.१०९.१०१}) \{११६.१११} \{११६.१०४.१०१} \{१०५.११०.११६.१०१.११४.१०२.९७.९९.१०१.११५} \{१११.१०२},\{९२.११०}      \{११६.१०४.१०१} \{८७.१११.११४.१०७} \{९७.११०.१००} \{६८.१०१.११४.१०५.११८.९७.११६.१०५.११८.१०१} \{८७.१११.११४.१०७.११५} \{११६.१०४.१०१.११४.१०१.१११.१०२}.\{९२.११०}\{९२.११०}      \"\{६७.१११.११०.११६.११४.१०५.९८.११७.११६.१०५.१११.११०}\" \{११५.१०४.९७.१०८.१०८} \{१०९.१०१.९७.११०} \{९७.११०.१२१} \{११९.१११.११४.१०७} \{१११.१०२} \{९७.११७.११६.१०४.१११.११४.११५.१०४.१०५.११२}, \{१०५.११०.९९.१०८.११७.१००.१०५.११०.१०३}\{९२.११०}      \{११६.१०४.१०१} \{१११.११४.१०५.१०३.१०५.११०.९७.१०८} \{११८.१०१.११४.११५.१०५.१११.११०} \{१११.१०२} \{११६.१०४.१०१} \{८७.१११.११४.१०७} \{९७.११०.१००} \{९७.११०.१२१} \{१०९.१११.१००.१०५.१०२.१०५.९९.९७.११६.१०५.१११.११०.११५} \{१११.११४} \{९७.१००.१००.१०५.११६.१०५.१११.११०.११५}\{९२.११०}      \{११६.१११} \{११६.१०४.९७.११६} \{८७.१११.११४.१०७} \{१११.११४} \{६८.१०१.११४.१०५.११८.९७.११६.१०५.११८.१०१} \{८७.१११.११४.१०७.११५} \{११६.१०४.१०१.११४.१०१.१११.१०२}, \{११६.१०४.९७.११६} \{१०५.११५} \{१०५.११०.११६.१०१.११०.११६.१०५.१११.११०.९७.१०८.१०८.१२१}\{९२.११०}      \{११५.११७.९८.१०९.१०५.११६.११६.१०१.१००} \{११६.१११} \{७६.१०५.९९.१०१.११०.११५.१११.११४} \{१०२.१११.११४} \{१०५.११०.९९.१०८.११७.११५.१०५.१११.११०} \{१०५.११०} \{११६.१०४.१०१} \{८७.१११.११४.१०७} \{९८.१२१} \{११६.१०४.१०१} \{९९.१११.११२.१२१.११४.१०५.१०३.१०४.११६} \{१११.११९.११०.१०१.११४}\{९२.११०}      \{१११.११४} \{९८.१२१} \{९७.११०} \{१०५.११०.१००.१०५.११८.१०५.१००.११७.९७.१०८} \{१११.११४} \{७६.१०१.१०३.९७.१०८} \{६९.११०.११६.१०५.११६.१२१} \{९७.११७.११६.१०४.१११.११४.१०५.१२२.१०१.१००} \{११६.१११} \{११५.११७.९८.१०९.१०५.११६} \{१११.११०} \{९८.१०१.१०४.९७.१०८.१०२} \{१११.१०२}\{९२.११०}      \{११६.१०४.१०१} \{९९.१११.११२.१२१.११४.१०५.१०३.१०४.११६} \{१११.११९.११०.१०१.११४}. \{७०.१११.११४} \{११६.१०४.१०१} \{११२.११७.११४.११२.१११.११५.१०१.११५} \{१११.१०२} \{११६.१०४.१०५.११५} \{१००.१०१.१०२.१०५.११०.१०५.११६.१०५.१११.११०}, \"\{११५.११७.९८.१०९.१०५.११६.११६.१०१.१००}\"\{९२.११०}      \{१०९.१०१.९७.११०.११५} \{९७.११०.१२१} \{१०२.१११.११४.१०९} \{१११.१०२} \{१०१.१०८.१०१.९९.११६.११४.१११.११०.१०५.९९}, \{११८.१०१.११४.९८.९७.१०८}, \{१११.११४} \{११९.११४.१०५.११६.११६.१०१.११०} \{९९.१११.१०९.१०९.११७.११०.१०५.९९.९७.११६.१०५.१११.११०} \{११५.१०१.११०.११६}\{९२.११०}      \{११६.१११} \{११६.१०४.१०१} \{७६.१०५.९९.१०१.११०.११५.१११.११४} \{१११.११४} \{१०५.११६.११५} \{११४.१०१.११२.११४.१०१.११५.१०१.११०.११६.९७.११६.१०५.११८.१०१.११५}, \{१०५.११०.९९.१०८.११७.१००.१०५.११०.१०३} \{९८.११७.११६} \{११०.१११.११६} \{१०८.१०५.१०९.१०५.११६.१०१.१००} \{११६.१११}\{९२.११०}      \{९९.१११.१०९.१०९.११७.११०.१०५.९९.९७.११६.१०५.१११.११०} \{१११.११०} \{१०१.१०८.१०१.९९.११६.११४.१११.११०.१०५.९९} \{१०९.९७.१०५.१०८.१०५.११०.१०३} \{१०८.१०५.११५.११६.११५}, \{११५.१११.११७.११४.९९.१०१} \{९९.१११.१००.१०१} \{९९.१११.११०.११६.११४.१११.१०८} \{११५.१२१.११५.११६.१०१.१०९.११५},\{९२.११०}      \{९७.११०.१००} \{१०५.११५.११५.११७.१०१} \{११६.११४.९७.९९.१०७.१०५.११०.१०३} \{११५.१२१.११५.११६.१०१.१०९.११५} \{११६.१०४.९७.११६} \{९७.११४.१०१} \{१०९.९७.११०.९७.१०३.१०१.१००} \{९८.१२१}, \{१११.११४} \{१११.११०} \{९८.१०१.१०४.९७.१०८.१०२} \{१११.१०२}, \{११६.१०४.१०१}\{९२.११०}      \{७६.१०५.९९.१०१.११०.११५.१११.११४} \{१०२.१११.११४} \{११६.१०४.१०१} \{११२.११७.११४.११२.१११.११५.१०१} \{१११.१०२} \{१००.१०५.११५.९९.११७.११५.११५.१०५.११०.१०३} \{९७.११०.१००} \{१०५.१०९.११२.११४.१११.११८.१०५.११०.१०३} \{११६.१०४.१०१} \{८७.१११.११४.१०७}, \{९८.११७.११६}\{९२.११०}      \{१०१.१२०.९९.१०८.११७.१००.१०५.११०.१०३} \{९९.१११.१०९.१०९.११७.११०.१०५.९९.९७.११६.१०५.१११.११०} \{११६.१०४.९७.११६} \{१०५.११५} \{९९.१११.११०.११५.११२.१०५.९९.११७.१११.११७.११५.१०८.१२१} \{१०९.९७.११४.१०७.१०१.१००} \{१११.११४} \{१११.११६.१०४.१०१.११४.११९.१०५.११५.१०१}\{९२.११०}      \{१००.१०१.११५.१०५.१०३.११०.९७.११६.१०१.१००} \{१०५.११०} \{११९.११४.१०५.११६.१०५.११०.१०३} \{९८.१२१} \{११६.१०४.१०१} \{९९.१११.११२.१२१.११४.१०५.१०३.१०४.११६} \{१११.११९.११०.१०१.११४} \{९७.११५} \"\{७८.१११.११६} \{९७} \{६७.१११.११०.११६.११४.१०५.९८.११७.११६.१०५.१११.११०}.\"\{९२.११०}\{९२.११०}      \"\{६७.१११.११०.११६.११४.१०५.९८.११७.११६.१११.११४}\" \{११५.१०४.९७.१०८.१०८} \{१०९.१०१.९७.११०} \{७६.१०५.९९.१०१.११०.११५.१११.११४} \{९७.११०.१००} \{९७.११०.१२१} \{१०५.११०.१००.१०५.११८.१०५.१००.११७.९७.१०८} \{१११.११४} \{७६.१०१.१०३.९७.१०८} \{६९.११०.११६.१०५.११६.१२१}\{९२.११०}      \{१११.११०} \{९८.१०१.१०४.९७.१०८.१०२} \{१११.१०२} \{११९.१०४.१११.१०९} \{९७} \{६७.१११.११०.११६.११४.१०५.९८.११७.११६.१०५.१११.११०} \{१०४.९७.११५} \{९८.१०१.१०१.११०} \{११४.१०१.९९.१०१.१०५.११८.१०१.१००} \{९८.१२१} \{७६.१०५.९९.१०१.११०.११५.१११.११४} \{९७.११०.१००}\{९२.११०}      \{११५.११७.९८.११५.१०१.११३.११७.१०१.११०.११६.१०८.१२१} \{१०५.११०.९९.१११.११४.११२.१११.११४.९७.११६.१०१.१००} \{११९.१०५.११६.१०४.१०५.११०} \{११६.१०४.१०१} \{८७.१११.११४.१०७}.\{९२.११०}\{९२.११०}   २. \{७१.११४.९७.११०.११६} \{१११.१०२} \{६७.१११.११२.१२१.११४.१०५.१०३.१०४.११६} \{७६.१०५.९९.१०१.११०.११५.१०१}. \{८३.११७.९८.१०६.१०१.९९.११६} \{११६.१११} \{११६.१०४.१०१} \{११६.१०१.११४.१०९.११५} \{९७.११०.१००} \{९९.१११.११०.१००.१०५.११६.१०५.१११.११०.११५} \{१११.१०२}\{९२.११०}      \{११६.१०४.१०५.११५} \{७६.१०५.९९.१०१.११०.११५.१०१}, \{१०१.९७.९९.१०४} \{६७.१११.११०.११६.११४.१०५.९८.११७.११६.१११.११४} \{१०४.१०१.११४.१०१.९८.१२१} \{१०३.११४.९७.११०.११६.११५} \{११६.१११} \{८९.१११.११७} \{९७} \{११२.१०१.११४.११२.१०१.११६.११७.९७.१०८},\{९२.११०}      \{११९.१११.११४.१०८.१००.११९.१०५.१००.१०१}, \{११०.१११.११०}-\{१०१.१२०.९९.१०८.११७.११५.१०५.११८.१०१}, \{११०.१११}-\{९९.१०४.९७.११४.१०३.१०१}, \{११४.१११.१२१.९७.१०८.११६.१२१}-\{१०२.११४.१०१.१०१}, \{१०५.११४.११४.१०१.११८.१११.९९.९७.९८.१०८.१०१}\{९२.११०}      \{९९.१११.११२.१२१.११४.१०५.१०३.१०४.११६} \{१०८.१०५.९९.१०१.११०.११५.१०१} \{११६.१११} \{११४.१०१.११२.११४.१११.१००.११७.९९.१०१}, \{११२.११४.१०१.११२.९७.११४.१०१} \{६८.१०१.११४.१०५.११८.९७.११६.१०५.११८.१०१} \{८७.१११.११४.१०७.११५} \{१११.१०२},\{९२.११०}      \{११२.११७.९८.१०८.१०५.९९.१०८.१२१} \{१००.१०५.११५.११२.१०८.९७.१२१}, \{११२.११७.९८.१०८.१०५.९९.१०८.१२१} \{११२.१०१.११४.१०२.१११.११४.१०९}, \{११५.११७.९८.१०८.१०५.९९.१०१.११०.११५.१०१}, \{९७.११०.१००} \{१००.१०५.११५.११६.११४.१०५.९८.११७.११६.१०१} \{११६.१०४.१०१}\{९२.११०}      \{८७.१११.११४.१०७} \{९७.११०.१००} \{११५.११७.९९.१०४} \{६८.१०१.११४.१०५.११८.९७.११६.१०५.११८.१०१} \{८७.१११.११४.१०७.११५} \{१०५.११०} \{८३.१११.११७.११४.९९.१०१} \{१११.११४} \{७९.९८.१०६.१०१.९९.११६} \{१०२.१११.११४.१०९}.\{९२.११०}\{९२.११०}   ३. \{७१.११४.९७.११०.११६} \{१११.१०२} \{८०.९७.११६.१०१.११०.११६} \{७६.१०५.९९.१०१.११०.११५.१०१}. \{८३.११७.९८.१०६.१०१.९९.११६} \{११६.१११} \{११६.१०४.१०१} \{११६.१०१.११४.१०९.११५} \{९७.११०.१००} \{९९.१११.११०.१००.१०५.११६.१०५.१११.११०.११५} \{१११.१०२}\{९२.११०}      \{११६.१०४.१०५.११५} \{७६.१०५.९९.१०१.११०.११५.१०१}, \{१०१.९७.९९.१०४} \{६७.१११.११०.११६.११४.१०५.९८.११७.११६.१११.११४} \{१०४.१०१.११४.१०१.९८.१२१} \{१०३.११४.९७.११०.११६.११५} \{११६.१११} \{८९.१११.११७} \{९७} \{११२.१०१.११४.११२.१०१.११६.११७.९७.१०८},\{९२.११०}      \{११९.१११.११४.१०८.१००.११९.१०५.१००.१०१}, \{११०.१११.११०}-\{१०१.१२०.९९.१०८.११७.११५.१०५.११८.१०१}, \{११०.१११}-\{९९.१०४.९७.११४.१०३.१०१}, \{११४.१११.१२१.९७.१०८.११६.१२१}-\{१०२.११४.१०१.१०१}, \{१०५.११४.११४.१०१.११८.१११.९९.९७.९८.१०८.१०१}\{९२.११०}      (\{१०१.१२०.९९.१०१.११२.११६} \{९७.११५} \{११५.११६.९७.११६.१०१.१००} \{१०५.११०} \{११६.१०४.१०५.११५} \{११५.१०१.९९.११६.१०५.१११.११०}) \{११२.९७.११६.१०१.११०.११६} \{१०८.१०५.९९.१०१.११०.११५.१०१} \{११६.१११} \{१०९.९७.१०७.१०१}, \{१०४.९७.११८.१०१} \{१०९.९७.१००.१०१},\{९२.११०}      \{११७.११५.१०१}, \{१११.१०२.१०२.१०१.११४} \{११६.१११} \{११५.१०१.१०८.१०८}, \{११५.१०१.१०८.१०८}, \{१०५.१०९.११२.१११.११४.११६}, \{९७.११०.१००} \{१११.११६.१०४.१०१.११४.११९.१०५.११५.१०१} \{११६.११४.९७.११०.११५.१०२.१०१.११४} \{११६.१०४.१०१} \{८७.१११.११४.१०७},\{९२.११०}      \{११९.१०४.१०१.११४.१०१} \{११५.११७.९९.१०४} \{१०८.१०५.९९.१०१.११०.११५.१०१} \{९७.११२.११२.१०८.१०५.१०१.११५} \{१११.११०.१०८.१२१} \{११६.१११} \{११६.१०४.१११.११५.१०१} \{११२.९७.११६.१०१.११०.११६} \{९९.१०८.९७.१०५.१०९.११५} \{१०८.१०५.९९.१०१.११०.११५.९७.९८.१०८.१०१}\{९२.११०}      \{९८.१२१} \{११५.११७.९९.१०४} \{६७.१११.११०.११६.११४.१०५.९८.११७.११६.१११.११४} \{११६.१०४.९७.११६} \{९७.११४.१०१} \{११०.१०१.९९.१०१.११५.११५.९७.११४.१०५.१०८.१२१} \{१०५.११०.१०२.११४.१०५.११०.१०३.१०१.१००} \{९८.१२१} \{११६.१०४.१०१.१०५.११४}\{९२.११०}      \{६७.१११.११०.११६.११४.१०५.९८.११७.११६.१०५.१११.११०}(\{११५}) \{९७.१०८.१११.११०.१०१} \{१११.११४} \{९८.१२१} \{९९.१११.१०९.९८.१०५.११०.९७.११६.१०५.१११.११०} \{१११.१०२} \{११६.१०४.१०१.१०५.११४} \{६७.१११.११०.११६.११४.१०५.९८.११७.११६.१०५.१११.११०}(\{११५})\{९२.११०}      \{११९.१०५.११६.१०४} \{११६.१०४.१०१} \{८७.१११.११४.१०७} \{११६.१११} \{११९.१०४.१०५.९९.१०४} \{११५.११७.९९.१०४} \{६७.१११.११०.११६.११४.१०५.९८.११७.११६.१०५.१११.११०}(\{११५}) \{११९.९७.११५} \{११५.११७.९८.१०९.१०५.११६.११६.१०१.१००}. \{७३.१०२} \{८९.१११.११७}\{९२.११०}      \{१०५.११०.११५.११६.१०५.११६.११७.११६.१०१} \{११२.९७.११६.१०१.११०.११६} \{१०८.१०५.११६.१०५.१०३.९७.११६.१०५.१११.११०} \{९७.१०३.९७.१०५.११०.११५.११६} \{९७.११०.१२१} \{१०१.११०.११६.१०५.११६.१२१} (\{१०५.११०.९९.१०८.११७.१००.१०५.११०.१०३} \{९७}\{९२.११०}      \{९९.११४.१११.११५.११५}-\{९९.१०८.९७.१०५.१०९} \{१११.११४} \{९९.१११.११७.११०.११६.१०१.११४.९९.१०८.९७.१०५.१०९} \{१०५.११०} \{९७} \{१०८.९७.११९.११५.११७.१०५.११६}) \{९७.१०८.१०८.१०१.१०३.१०५.११०.१०३} \{११६.१०४.९७.११६} \{११६.१०४.१०१} \{८७.१११.११४.१०७}\{९२.११०}      \{१११.११४} \{९७} \{६७.१११.११०.११६.११४.१०५.९८.११७.११६.१०५.१११.११०} \{१०५.११०.९९.१११.११४.११२.१११.११४.९७.११६.१०१.१००} \{११९.१०५.११६.१०४.१०५.११०} \{११६.१०४.१०१} \{८७.१११.११४.१०७} \{९९.१११.११०.११५.११६.१०५.११६.११७.११६.१०१.११५} \{१००.१०५.११४.१०१.९९.११६}\{९२.११०}      \{१११.११४} \{९९.१११.११०.११६.११४.१०५.९८.११७.११६.१११.११४.१२१} \{११२.९७.११६.१०१.११०.११६} \{१०५.११०.१०२.११४.१०५.११०.१०३.१०१.१०९.१०१.११०.११६}, \{११६.१०४.१०१.११०} \{९७.११०.१२१} \{११२.९७.११६.१०१.११०.११६} \{१०८.१०५.९९.१०१.११०.११५.१०१.११५}\{९२.११०}      \{१०३.११४.९७.११०.११६.१०१.१००} \{११६.१११} \{८९.१११.११७} \{११७.११०.१००.१०१.११४} \{११६.१०४.१०५.११५} \{७६.१०५.९९.१०१.११०.११५.१०१} \{१०२.१११.११४} \{११६.१०४.९७.११६} \{८७.१११.११४.१०७} \{११५.१०४.९७.१०८.१०८} \{११६.१०१.११४.१०९.१०५.११०.९७.११६.१०१}\{९२.११०}      \{९७.११५} \{१११.१०२} \{११६.१०४.१०१} \{१००.९७.११६.१०१} \{११५.११७.९९.१०४} \{१०८.१०५.११६.१०५.१०३.९७.११६.१०५.१११.११०} \{१०५.११५} \{१०२.१०५.१०८.१०१.१००}.\{९२.११०}\{९२.११०}   ४. \{८२.१०१.१००.१०५.११५.११६.११४.१०५.९८.११७.११६.१०५.१११.११०}. \{८९.१११.११७} \{१०९.९७.१२१} \{११४.१०१.११२.११४.१११.१००.११७.९९.१०१} \{९७.११०.१००} \{१००.१०५.११५.११६.११४.१०५.९८.११७.११६.१०१} \{९९.१११.११२.१०५.१०१.११५} \{१११.१०२} \{११६.१०४.१०१}\{९२.११०}      \{८७.१११.११४.१०७} \{१११.११४} \{६८.१०१.११४.१०५.११८.९७.११६.१०५.११८.१०१} \{८७.१११.११४.१०७.११५} \{११६.१०४.१०१.११४.१०१.१११.१०२} \{१०५.११०} \{९७.११०.१२१} \{१०९.१०१.१००.१०५.११७.१०९}, \{११९.१०५.११६.१०४} \{१११.११४} \{११९.१०५.११६.१०४.१११.११७.११६}\{९२.११०}      \{१०९.१११.१००.१०५.१०२.१०५.९९.९७.११६.१०५.१११.११०.११५}, \{९७.११०.१००} \{१०५.११०} \{८३.१११.११७.११४.९९.१०१} \{१११.११४} \{७९.९८.१०६.१०१.९९.११६} \{१०२.१११.११४.१०९}, \{११२.११४.१११.११८.१०५.१००.१०१.१००} \{११६.१०४.९७.११६} \{८९.१११.११७}\{९२.११०}      \{१०९.१०१.१०१.११६} \{११६.१०४.१०१} \{१०२.१११.१०८.१०८.१११.११९.१०५.११०.१०३} \{९९.१११.११०.१००.१०५.११६.१०५.१११.११०.११५}:\{९२.११०}\{९२.११०}      (\{९७}) \{८९.१११.११७} \{१०९.११७.११५.११६} \{१०३.१०५.११८.१०१} \{९७.११०.१२१} \{१११.११६.१०४.१०१.११४} \{११४.१०१.९९.१०५.११२.१०५.१०१.११०.११६.११५} \{१११.१०२} \{११६.१०४.१०१} \{८७.१११.११४.१०७} \{१११.११४}\{९२.११०}          \{६८.१०१.११४.१०५.११८.९७.११६.१०५.११८.१०१} \{८७.१११.११४.१०७.११५} \{९७} \{९९.१११.११२.१२१} \{१११.१०२} \{११६.१०४.१०५.११५} \{७६.१०५.९९.१०१.११०.११५.१०१}; \{९७.११०.१००}\{९२.११०}\{९२.११०}      (\{९८}) \{८९.१११.११७} \{१०९.११७.११५.११६} \{९९.९७.११७.११५.१०१} \{९७.११०.१२१} \{१०९.१११.१००.१०५.१०२.१०५.१०१.१००} \{१०२.१०५.१०८.१०१.११५} \{११६.१११} \{९९.९७.११४.११४.१२१} \{११२.११४.१११.१०९.१०५.११०.१०१.११०.११६} \{११०.१११.११६.१०५.९९.१०१.११५}\{९२.११०}          \{११५.११६.९७.११६.१०५.११०.१०३} \{११६.१०४.९७.११६} \{८९.१११.११७} \{९९.१०४.९७.११०.१०३.१०१.१००} \{११६.१०४.१०१} \{१०२.१०५.१०८.१०१.११५}; \{९७.११०.१००}\{९२.११०}\{९२.११०}      (\{९९}) \{८९.१११.११७} \{१०९.११७.११५.११६} \{११४.१०१.११६.९७.१०५.११०}, \{१०५.११०} \{११६.१०४.१०१} \{८३.१११.११७.११४.९९.१०१} \{१०२.१११.११४.१०९} \{१११.१०२} \{९७.११०.१२१} \{६८.१०१.११४.१०५.११८.९७.११६.१०५.११८.१०१} \{८७.१११.११४.१०७.११५}\{९२.११०}          \{११६.१०४.९७.११६} \{८९.१११.११७} \{१००.१०५.११५.११६.११४.१०५.९८.११७.११६.१०१}, \{९७.१०८.१०८} \{९९.१११.११२.१२१.११४.१०५.१०३.१०४.११६}, \{११२.९७.११६.१०१.११०.११६}, \{११६.११४.९७.१००.१०१.१०९.९७.११४.१०७}, \{९७.११०.१००}\{९२.११०}          \{९७.११६.११६.११४.१०५.९८.११७.११६.१०५.१११.११०} \{११०.१११.११६.१०५.९९.१०१.११५} \{१०२.११४.१११.१०९} \{११६.१०४.१०१} \{८३.१११.११७.११४.९९.१०१} \{१०२.१११.११४.१०९} \{१११.१०२} \{११६.१०४.१०१} \{८७.१११.११४.१०७},\{९२.११०}          \{१०१.१२०.९९.१०८.११७.१००.१०५.११०.१०३} \{११६.१०४.१११.११५.१०१} \{११०.१११.११६.१०५.९९.१०१.११५} \{११६.१०४.९७.११६} \{१००.१११} \{११०.१११.११६} \{११२.१०१.११४.११६.९७.१०५.११०} \{११६.१११} \{९७.११०.१२१} \{११२.९७.११४.११६} \{१११.१०२}\{९२.११०}          \{११६.१०४.१०१} \{६८.१०१.११४.१०५.११८.९७.११६.१०५.११८.१०१} \{८७.१११.११४.१०७.११५}; \{९७.११०.१००}\{९२.११०}\{९२.११०}      (\{१००}) \{७३.१०२} \{११६.१०४.१०१} \{८७.१११.११४.१०७} \{१०५.११०.९९.१०८.११७.१००.१०१.११५} \{९७} \"\{७८.७९.८४.७३.६७.६९}\" \{११६.१०१.१२०.११६} \{१०२.१०५.१०८.१०१} \{९७.११५} \{११२.९७.११४.११६} \{१११.१०२} \{१०५.११६.११५}\{९२.११०}          \{१००.१०५.११५.११६.११४.१०५.९८.११७.११६.१०५.१११.११०}, \{११६.१०४.१०१.११०} \{९७.११०.१२१} \{६८.१०१.११४.१०५.११८.९७.११६.१०५.११८.१०१} \{८७.१११.११४.१०७.११५} \{११६.१०४.९७.११६} \{८९.१११.११७} \{१००.१०५.११५.११६.११४.१०५.९८.११७.११६.१०१} \{१०९.११७.११५.११६}\{९२.११०}          \{१०५.११०.९९.१०८.११७.१००.१०१} \{९७} \{११४.१०१.९७.१००.९७.९८.१०८.१०१} \{९९.१११.११२.१२१} \{१११.१०२} \{११६.१०४.१०१} \{९७.११६.११६.११४.१०५.९८.११७.११६.१०५.१११.११०} \{११०.१११.११६.१०५.९९.१०१.११५} \{९९.१११.११०.११६.९७.१०५.११०.१०१.१००}\{९२.११०}          \{११९.१०५.११६.१०४.१०५.११०} \{११५.११७.९९.१०४} \{७८.७९.८४.७३.६७.६९} \{१०२.१०५.१०८.१०१}, \{१०१.१२०.९९.१०८.११७.१००.१०५.११०.१०३} \{११६.१०४.१११.११५.१०१} \{११०.१११.११६.१०५.९९.१०१.११५} \{११६.१०४.९७.११६} \{१००.१११} \{११०.१११.११६}\{९२.११०}          \{११२.१०१.११४.११६.९७.१०५.११०} \{११६.१११} \{९७.११०.१२१} \{११२.९७.११४.११६} \{१११.१०२} \{११६.१०४.१०१} \{६८.१०१.११४.१०५.११८.९७.११६.१०५.११८.१०१} \{८७.१११.११४.१०७.११५}, \{१०५.११०} \{९७.११६} \{१०८.१०१.९७.११५.११६} \{१११.११०.१०१}\{९२.११०}          \{१११.१०२} \{११६.१०४.१०१} \{१०२.१११.१०८.१०८.१११.११९.१०५.११०.१०३} \{११२.१०८.९७.९९.१०१.११५}: \{११९.१०५.११६.१०४.१०५.११०} \{९७} \{७८.७९.८४.७३.६७.६९} \{११६.१०१.१२०.११६} \{१०२.१०५.१०८.१०१} \{१००.१०५.११५.११६.११४.१०५.९८.११७.११६.१०१.१००}\{९२.११०}          \{९७.११५} \{११२.९७.११४.११६} \{१११.१०२} \{११६.१०४.१०१} \{६८.१०१.११४.१०५.११८.९७.११६.१०५.११८.१०१} \{८७.१११.११४.१०७.११५}; \{११९.१०५.११६.१०४.१०५.११०} \{११६.१०४.१०१} \{८३.१११.११७.११४.९९.१०१} \{१०२.१११.११४.१०९} \{१११.११४}\{९२.११०}          \{१००.१११.९९.११७.१०९.१०१.११०.११६.९७.११६.१०५.१११.११०}, \{१०५.१०२} \{११२.११४.१११.११८.१०५.१००.१०१.१००} \{९७.१०८.१११.११०.१०३} \{११९.१०५.११६.१०४} \{११६.१०४.१०१} \{६८.१०१.११४.१०५.११८.९७.११६.१०५.११८.१०१} \{८७.१११.११४.१०७.११५}; \{१११.११४},\{९२.११०}          \{११९.१०५.११६.१०४.१०५.११०} \{९७} \{१००.१०५.११५.११२.१०८.९७.१२१} \{१०३.१०१.११०.१०१.११४.९७.११६.१०१.१००} \{९८.१२१} \{११६.१०४.१०१} \{६८.१०१.११४.१०५.११८.९७.११६.१०५.११८.१०१} \{८७.१११.११४.१०७.११५}, \{१०५.१०२} \{९७.११०.१००}\{९२.११०}          \{११९.१०४.१०१.११४.१०१.११८.१०१.११४} \{११५.११७.९९.१०४} \{११६.१०४.१०५.११४.१००}-\{११२.९७.११४.११६.१२१} \{११०.१११.११६.१०५.९९.१०१.११५} \{११०.१११.११४.१०९.९७.१०८.१०८.१२१} \{९७.११२.११२.१०१.९७.११४}. \{८४.१०४.१०१} \{९९.१११.११०.११६.१०१.११०.११६.११५}\{९२.११०}          \{१११.१०२} \{११६.१०४.१०१} \{७८.७९.८४.७३.६७.६९} \{१०२.१०५.१०८.१०१} \{९७.११४.१०१} \{१०२.१११.११४} \{१०५.११०.१०२.१११.११४.१०९.९७.११६.१०५.१११.११०.९७.१०८} \{११२.११७.११४.११२.१११.११५.१०१.११५} \{१११.११०.१०८.१२१} \{९७.११०.१००}\{९२.११०}          \{१००.१११} \{११०.१११.११६} \{१०९.१११.१००.१०५.१०२.१२१} \{११६.१०४.१०१} \{७६.१०५.९९.१०१.११०.११५.१०१}. \{८९.१११.११७} \{१०९.९७.१२१} \{९७.१००.१००} \{८९.१११.११७.११४} \{१११.११९.११०} \{९७.११६.११६.११४.१०५.९८.११७.११६.१०५.१११.११०}\{९२.११०}          \{११०.१११.११६.१०५.९९.१०१.११५} \{११९.१०५.११६.१०४.१०५.११०} \{६८.१०१.११४.१०५.११८.९७.११६.१०५.११८.१०१} \{८७.१११.११४.१०७.११५} \{११६.१०४.९७.११६} \{८९.१११.११७} \{१००.१०५.११५.११६.११४.१०५.९८.११७.११६.१०१}, \{९७.१०८.१११.११०.१०३.११५.१०५.१००.१०१}\{९२.११०}          \{१११.११४} \{९७.११५} \{९७.११०} \{९७.१००.१००.१०१.११०.१००.११७.१०९} \{११६.१११} \{११६.१०४.१०१} \{७८.७९.८४.७३.६७.६९} \{११६.१०१.१२०.११६} \{१०२.११४.१११.१०९} \{११६.१०४.१०१} \{८७.१११.११४.१०७}, \{११२.११४.१११.११८.१०५.१००.१०१.१००}\{९२.११०}          \{११६.१०४.९७.११६} \{११५.११७.९९.१०४} \{९७.१००.१००.१०५.११६.१०५.१११.११०.९७.१०८} \{९७.११६.११६.११४.१०५.९८.११७.११६.१०५.१११.११०} \{११०.१११.११६.१०५.९९.१०१.११५} \{९९.९७.११०.११०.१११.११६} \{९८.१०१} \{९९.१११.११०.११५.११६.११४.११७.१०१.१००}\{९२.११०}          \{९७.११५} \{१०९.१११.१००.१०५.१०२.१२१.१०५.११०.१०३} \{११६.१०४.१०१} \{७६.१०५.९९.१०१.११०.११५.१०१}.\{९२.११०}\{९२.११०}      \{८९.१११.११७} \{१०९.९७.१२१} \{९७.१००.१००} \{८९.१११.११७.११४} \{१११.११९.११०} \{९९.१११.११२.१२१.११४.१०५.१०३.१०४.११६} \{११५.११६.९७.११६.१०१.१०९.१०१.११०.११६} \{११६.१११} \{८९.१११.११७.११४} \{१०९.१११.१००.१०५.१०२.१०५.९९.९७.११६.१०५.१११.११०.११५} \{९७.११०.१००}\{९२.११०}      \{१०९.९७.१२१} \{११२.११४.१११.११८.१०५.१००.१०१} \{९७.१००.१००.१०५.११६.१०५.१११.११०.९७.१०८} \{१११.११४} \{१००.१०५.१०२.१०२.१०१.११४.१०१.११०.११६} \{१०८.१०५.९९.१०१.११०.११५.१०१} \{११६.१०१.११४.१०९.११५} \{९७.११०.१००} \{९९.१११.११०.१००.१०५.११६.१०५.१११.११०.११५}\{९२.११०}      \{१०२.१११.११४} \{११७.११५.१०१}, \{११४.१०१.११२.११४.१११.१००.११७.९९.११६.१०५.१११.११०}, \{१११.११४} \{१००.१०५.११५.११६.११४.१०५.९८.११७.११६.१०५.१११.११०} \{१११.१०२} \{८९.१११.११७.११४} \{१०९.१११.१००.१०५.१०२.१०५.९९.९७.११६.१०५.१११.११०.११५}, \{१११.११४}\{९२.११०}      \{१०२.१११.११४} \{९७.११०.१२१} \{११५.११७.९९.१०४} \{६८.१०१.११४.१०५.११८.९७.११६.१०५.११८.१०१} \{८७.१११.११४.१०७.११५} \{९७.११५} \{९७} \{११९.१०४.१११.१०८.१०१}, \{११२.११४.१११.११८.१०५.१००.१०१.१००} \{८९.१११.११७.११४} \{११७.११५.१०१},\{९२.११०}      \{११४.१०१.११२.११४.१११.१००.११७.९९.११६.१०५.१११.११०}, \{९७.११०.१००} \{१००.१०५.११५.११६.११४.१०५.९८.११७.११६.१०५.१११.११०} \{१११.१०२} \{११६.१०४.१०१} \{८७.१११.११४.१०७} \{१११.११६.१०४.१०१.११४.११९.१०५.११५.१०१} \{९९.१११.१०९.११२.१०८.१०५.१०१.११५} \{११९.१०५.११६.१०४}\{९२.११०}      \{११६.१०४.१०१} \{९९.१११.११०.१००.१०५.११६.१०५.१११.११०.११५} \{११५.११६.९७.११६.१०१.१००} \{१०५.११०} \{११६.१०४.१०५.११५} \{७६.१०५.९९.१०१.११०.११५.१०१}.\{९२.११०}\{९२.११०}   ५. \{८३.११७.९८.१०९.१०५.११५.११५.१०५.१११.११०} \{१११.१०२} \{६७.१११.११०.११६.११४.१०५.९८.११७.११६.१०५.१११.११०.११५}. \{८५.११०.१०८.१०१.११५.११५} \{८९.१११.११७} \{१०१.१२०.११२.१०८.१०५.९९.१०५.११६.१०८.१२१} \{११५.११६.९७.११६.१०१} \{१११.११६.१०४.१०१.११४.११९.१०५.११५.१०१},\{९२.११०}      \{९७.११०.१२१} \{६७.१११.११०.११६.११४.१०५.९८.११७.११६.१०५.१११.११०} \{१०५.११०.११६.१०१.११०.११६.१०५.१११.११०.९७.१०८.१०८.१२१} \{११५.११७.९८.१०९.१०५.११६.११६.१०१.१००} \{१०२.१११.११४} \{१०५.११०.९९.१०८.११७.११५.१०५.१११.११०} \{१०५.११०} \{११६.१०४.१०१} \{८७.१११.११४.१०७}\{९२.११०}      \{९८.१२१} \{८९.१११.११७} \{११६.१११} \{११६.१०४.१०१} \{७६.१०५.९९.१०१.११०.११५.१११.११४} \{११५.१०४.९७.१०८.१०८} \{९८.१०१} \{११७.११०.१००.१०१.११४} \{११६.१०४.१०१} \{११६.१०१.११४.१०९.११५} \{९७.११०.१००} \{९९.१११.११०.१००.१०५.११६.१०५.१११.११०.११५} \{१११.१०२}\{९२.११०}      \{११६.१०४.१०५.११५} \{७६.१०५.९९.१०१.११०.११५.१०१}, \{११९.१०५.११६.१०४.१११.११७.११६} \{९७.११०.१२१} \{९७.१००.१००.१०५.११६.१०५.१११.११०.९७.१०८} \{११६.१०१.११४.१०९.११५} \{१११.११४} \{९९.१११.११०.१००.१०५.११६.१०५.१११.११०.११५}.\{९२.११०}      \{७८.१११.११६.११९.१०५.११६.१०४.११५.११६.९७.११०.१००.१०५.११०.१०३} \{११६.१०४.१०१} \{९७.९८.१११.११८.१०१}, \{११०.१११.११६.१०४.१०५.११०.१०३} \{१०४.१०१.११४.१०१.१०५.११०} \{११५.१०४.९७.१०८.१०८} \{११५.११७.११२.१०१.११४.११५.१०१.१००.१०१} \{१११.११४} \{१०९.१११.१००.१०५.१०२.१२१}\{९२.११०}      \{११६.१०४.१०१} \{११६.१०१.११४.१०९.११५} \{१११.१०२} \{९७.११०.१२१} \{११५.१०१.११२.९७.११४.९७.११६.१०१} \{१०८.१०५.९९.१०१.११०.११५.१०१} \{९७.१०३.११४.१०१.१०१.१०९.१०१.११०.११६} \{१२१.१११.११७} \{१०९.९७.१२१} \{१०४.९७.११८.१०१} \{१०१.१२०.१०१.९९.११७.११६.१०१.१००}\{९२.११०}      \{११९.१०५.११६.१०४} \{७६.१०५.९९.१०१.११०.११५.१११.११४} \{११४.१०१.१०३.९७.११४.१००.१०५.११०.१०३} \{११५.११७.९९.१०४} \{६७.१११.११०.११६.११४.१०५.९८.११७.११६.१०५.१११.११०.११५}.\{९२.११०}\{९२.११०}   ६. \{८४.११४.९७.१००.१०१.१०९.९७.११४.१०७.११५}. \{८४.१०४.१०५.११५} \{७६.१०५.९९.१०१.११०.११५.१०१} \{१००.१११.१०१.११५} \{११०.१११.११६} \{१०३.११४.९७.११०.११६} \{११२.१०१.११४.१०९.१०५.११५.११५.१०५.१११.११०} \{११६.१११} \{११७.११५.१०१} \{११६.१०४.१०१} \{११६.११४.९७.१००.१०१}\{९२.११०}      \{११०.९७.१०९.१०१.११५}, \{११६.११४.९७.१००.१०१.१०९.९७.११४.१०७.११५}, \{११५.१०१.११४.११८.१०५.९९.१०१} \{१०९.९७.११४.१०७.११५}, \{१११.११४} \{११२.११४.१११.१००.११७.९९.११६} \{११०.९७.१०९.१०१.११५} \{१११.१०२} \{११६.१०४.१०१} \{७६.१०५.९९.१०१.११०.११५.१११.११४},\{९२.११०}      \{१०१.१२०.९९.१०१.११२.११६} \{९७.११५} \{११४.१०१.११३.११७.१०५.११४.१०१.१००} \{१०२.१११.११४} \{११४.१०१.९७.११५.१११.११०.९७.९८.१०८.१०१} \{९७.११०.१००} \{९९.११७.११५.११६.१११.१०९.९७.११४.१२१} \{११७.११५.१०१} \{१०५.११०} \{१००.१०१.११५.९९.११४.१०५.९८.१०५.११०.१०३} \{११६.१०४.१०१}\{९२.११०}      \{१११.११४.१०५.१०३.१०५.११०} \{१११.१०२} \{११६.१०४.१०१} \{८७.१११.११४.१०७} \{९७.११०.१००} \{११४.१०१.११२.११४.१११.१००.११७.९९.१०५.११०.१०३} \{११६.१०४.१०१} \{९९.१११.११०.११६.१०१.११०.११६} \{१११.१०२} \{११६.१०४.१०१} \{७८.७९.८४.७३.६७.६९} \{१०२.१०५.१०८.१०१}.\{९२.११०}\{९२.११०}   ७. \{६८.१०५.११५.९९.१०८.९७.१०५.१०९.१०१.११४} \{१११.१०२} \{८७.९७.११४.११४.९७.११०.११६.१२१}. \{८५.११०.१०८.१०१.११५.११५} \{११४.१०१.११३.११७.१०५.११४.१०१.१००} \{९८.१२१} \{९७.११२.११२.१०८.१०५.९९.९७.९८.१०८.१०१} \{१०८.९७.११९} \{१११.११४}\{९२.११०}      \{९७.१०३.११४.१०१.१०१.१००} \{११६.१११} \{१०५.११०} \{११९.११४.१०५.११६.१०५.११०.१०३}, \{७६.१०५.९९.१०१.११०.११५.१११.११४} \{११२.११४.१११.११८.१०५.१००.१०१.११५} \{११६.१०४.१०१} \{८७.१११.११४.१०७} (\{९७.११०.१००} \{१०१.९७.९९.१०४}\{९२.११०}      \{६७.१११.११०.११६.११४.१०५.९८.११७.११६.१११.११४} \{११२.११४.१११.११८.१०५.१००.१०१.११५} \{१०५.११६.११५} \{६७.१११.११०.११६.११४.१०५.९८.११७.११६.१०५.१११.११०.११५}) \{१११.११०} \{९७.११०} \"\{६५.८३} \{७३.८३}\" \{६६.६५.८३.७३.८३},\{९२.११०}      \{८७.७३.८४.७२.७९.८५.८४} \{८७.६५.८२.८२.६५.७८.८४.७३.६९.८३} \{७९.८२} \{६७.७९.७८.६८.७३.८४.७३.७९.७८.८३} \{७९.७०} \{६५.७८.८९} \{७५.७३.७८.६८}, \{१०१.१०५.११६.१०४.१०१.११४} \{१०१.१२०.११२.११४.१०१.११५.११५} \{१११.११४}\{९२.११०}      \{१०५.१०९.११२.१०८.१०५.१०१.१००}, \{१०५.११०.९९.१०८.११७.१००.१०५.११०.१०३}, \{११९.१०५.११६.१०४.१११.११७.११६} \{१०८.१०५.१०९.१०५.११६.९७.११६.१०५.१११.११०}, \{९७.११०.१२१} \{११९.९७.११४.११४.९७.११०.११६.१०५.१०१.११५} \{१११.११४} \{९९.१११.११०.१००.१०५.११६.१०५.१११.११०.११५}\{९२.११०}      \{१११.१०२} \{८४.७३.८४.७६.६९}, \{७८.७९.७८}-\{७३.७८.७०.८२.७३.७८.७१.६९.७७.६९.७८.८४}, \{७७.६९.८२.६७.७२.६५.७८.८४.६५.६६.७३.७६.७३.८४.८९}, \{१११.११४} \{७०.७३.८४.७८.६९.८३.८३} \{७०.७९.८२} \{६५}\{९२.११०}      \{८०.६५.८२.८४.७३.६७.८५.७६.६५.८२} \{८०.८५.८२.८०.७९.८३.६९}. \{८९.१११.११७} \{९७.११४.१०१} \{११५.१११.१०८.१०१.१०८.१२१} \{११४.१०१.११५.११२.१११.११०.११५.१०५.९८.१०८.१०१} \{१०२.१११.११४} \{१००.१०१.११६.१०१.११४.१०९.१०५.११०.१०५.११०.१०३} \{११६.१०४.१०१}\{९२.११०}      \{९७.११२.११२.११४.१११.११२.११४.१०५.९७.११६.१०१.११०.१०१.११५.११५} \{१११.१०२} \{११७.११५.१०५.११०.१०३} \{१११.११४} \{११४.१०१.१००.१०५.११५.११६.११४.१०५.९८.११७.११६.१०५.११०.१०३} \{११६.१०४.१०१} \{८७.१११.११४.१०७} \{९७.११०.१००} \{९७.११५.११५.११७.१०९.१०१} \{९७.११०.१२१}\{९२.११०}      \{११४.१०५.११५.१०७.११५} \{९७.११५.११५.१११.९९.१०५.९७.११६.१०१.१००} \{११९.१०५.११६.१०४} \{८९.१११.११७.११४} \{१०१.१२०.१०१.११४.९९.१०५.११५.१०१} \{१११.१०२} \{११२.१०१.११४.१०९.१०५.११५.११५.१०५.१११.११०.११५} \{११७.११०.१००.१०१.११४} \{११६.१०४.१०५.११५} \{७६.१०५.९९.१०१.११०.११५.१०१}.\{९२.११०}\{९२.११०}   ८. \{७६.१०५.१०९.१०५.११६.९७.११६.१०५.१११.११०} \{१११.१०२} \{७६.१०५.९७.९८.१०५.१०८.१०५.११६.१२१}. \{७३.११०} \{११०.१११} \{१०१.११८.१०१.११०.११६} \{९७.११०.१००} \{११७.११०.१००.१०१.११४} \{११०.१११} \{१०८.१०१.१०३.९७.१०८} \{११६.१०४.१०१.१११.११४.१२१},\{९२.११०}      \{११९.१०४.१०१.११६.१०४.१०१.११४} \{१०५.११०} \{११६.१११.११४.११६} (\{१०५.११०.९९.१०८.११७.१००.१०५.११०.१०३} \{११०.१०१.१०३.१०८.१०५.१०३.१०१.११०.९९.१०१}), \{९९.१११.११०.११६.११४.९७.९९.११६}, \{१११.११४} \{१११.११६.१०४.१०१.११४.११९.१०५.११५.१०१},\{९२.११०}      \{११७.११०.१०८.१०१.११५.११५} \{११४.१०१.११३.११७.१०५.११४.१०१.१००} \{९८.१२१} \{९७.११२.११२.१०८.१०५.९९.९७.९८.१०८.१०१} \{१०८.९७.११९} (\{११५.११७.९९.१०४} \{९७.११५} \{१००.१०१.१०८.१०५.९८.१०१.११४.९७.११६.१०१} \{९७.११०.१००} \{१०३.११४.१११.११५.११५.१०८.१२१}\{९२.११०}      \{११०.१०१.१०३.१०८.१०५.१०३.१०१.११०.११६} \{९७.९९.११६.११५}) \{१११.११४} \{९७.१०३.११४.१०१.१०१.१००} \{११६.१११} \{१०५.११०} \{११९.११४.१०५.११६.१०५.११०.१०३}, \{११५.१०४.९७.१०८.१०८} \{९७.११०.१२१} \{६७.१११.११०.११६.११४.१०५.९८.११७.११६.१११.११४} \{९८.१०१}\{९२.११०}      \{१०८.१०५.९७.९८.१०८.१०१} \{११६.१११} \{८९.१११.११७} \{१०२.१११.११४} \{१००.९७.१०९.९७.१०३.१०१.११५}, \{१०५.११०.९९.१०८.११७.१००.१०५.११०.१०३} \{९७.११०.१२१} \{१००.१०५.११४.१०१.९९.११६}, \{१०५.११०.१००.१०५.११४.१०१.९९.११६}, \{११५.११२.१०१.९९.१०५.९७.१०८},\{९२.११०}      \{१०५.११०.९९.१०५.१००.१०१.११०.११६.९७.१०८}, \{१११.११४} \{९९.१११.११०.११५.१०१.११३.११७.१०१.११०.११६.१०५.९७.१०८} \{१००.९७.१०९.९७.१०३.१०१.११५} \{१११.१०२} \{९७.११०.१२१} \{९९.१०४.९७.११४.९७.९९.११६.१०१.११४} \{९७.११४.१०५.११५.१०५.११०.१०३} \{९७.११५} \{९७}\{९२.११०}      \{११४.१०१.११५.११७.१०८.११६} \{१११.१०२} \{११६.१०४.१०५.११५} \{७६.१०५.९९.१०१.११०.११५.१०१} \{१११.११४} \{१११.११७.११६} \{१११.१०२} \{११६.१०४.१०१} \{११७.११५.१०१} \{१११.११४} \{१०५.११०.९७.९८.१०५.१०८.१०५.११६.१२१} \{११६.१११} \{११७.११५.१०१} \{११६.१०४.१०१}\{९२.११०}      \{८७.१११.११४.१०७} (\{१०५.११०.९९.१०८.११७.१००.१०५.११०.१०३} \{९८.११७.११६} \{११०.१११.११६} \{१०८.१०५.१०९.१०५.११६.१०१.१००} \{११६.१११} \{१००.९७.१०९.९७.१०३.१०१.११५} \{१०२.१११.११४} \{१०८.१११.११५.११५} \{१११.१०२} \{१०३.१११.१११.१००.११९.१०५.१०८.१०८},\{९२.११०}      \{११९.१११.११४.१०७} \{११५.११६.१११.११२.११२.९७.१०३.१०१}, \{९९.१११.१०९.११२.११७.११६.१०१.११४} \{१०२.९७.१०५.१०८.११७.११४.१०१} \{१११.११४} \{१०९.९७.१०८.१०२.११७.११०.९९.११६.१०५.१११.११०}, \{१११.११४} \{९७.११०.१२१} \{९७.११०.१००} \{९७.१०८.१०८}\{९२.११०}      \{१११.११६.१०४.१०१.११४} \{९९.१११.१०९.१०९.१०१.११४.९९.१०५.९७.१०८} \{१००.९७.१०९.९७.१०३.१०१.११५} \{१११.११४} \{१०८.१११.११५.११५.१०१.११५}), \{१०१.११८.१०१.११०} \{१०५.१०२} \{११५.११७.९९.१०४} \{६७.१११.११०.११६.११४.१०५.९८.११७.११६.१११.११४}\{९२.११०}      \{१०४.९७.११५} \{९८.१०१.१०१.११०} \{९७.१००.११८.१०५.११५.१०१.१००} \{१११.१०२} \{११६.१०४.१०१} \{११२.१११.११५.११५.१०५.९८.१०५.१०८.१०५.११६.१२१} \{१११.१०२} \{११५.११७.९९.१०४} \{१००.९७.१०९.९७.१०३.१०१.११५}.\{९२.११०}\{९२.११०}   ९. \{६५.९९.९९.१०१.११२.११६.१०५.११०.१०३} \{८७.९७.११४.११४.९७.११०.११६.१२१} \{१११.११४} \{६५.१००.१००.१०५.११६.१०५.१११.११०.९७.१०८} \{७६.१०५.९७.९८.१०५.१०८.१०५.११६.१२१}. \{८७.१०४.१०५.१०८.१०१} \{११४.१०१.१००.१०५.११५.११६.११४.१०५.९८.११७.११६.१०५.११०.१०३}\{९२.११०}      \{११६.१०४.१०१} \{८७.१११.११४.१०७} \{१११.११४} \{६८.१०१.११४.१०५.११८.९७.११६.१०५.११८.१०१} \{८७.१११.११४.१०७.११५} \{११६.१०४.१०१.११४.१०१.१११.१०२}, \{८९.१११.११७} \{१०९.९७.१२१} \{९९.१०४.१११.१११.११५.१०१} \{११६.१११} \{१११.१०२.१०२.१०१.११४},\{९२.११०}      \{९७.११०.१००} \{९९.१०४.९७.११४.१०३.१०१} \{९७} \{१०२.१०१.१०१} \{१०२.१११.११४}, \{९७.९९.९९.१०१.११२.११६.९७.११०.९९.१०१} \{१११.१०२} \{११५.११७.११२.११२.१११.११४.११६}, \{११९.९७.११४.११४.९७.११०.११६.१२१}, \{१०५.११०.१००.१०१.१०९.११०.१०५.११६.१२१},\{९२.११०}      \{१११.११४} \{१११.११६.१०४.१०१.११४} \{१०८.१०५.९७.९८.१०५.१०८.१०५.११६.१२१} \{१११.९८.१०८.१०५.१०३.९७.११६.१०५.१११.११०.११५} \{९७.११०.१००}/\{१११.११४} \{११४.१०५.१०३.१०४.११६.११५} \{९९.१११.११०.११५.१०५.११५.११६.१०१.११०.११६} \{११९.१०५.११६.१०४} \{११६.१०४.१०५.११५}\{९२.११०}      \{७६.१०५.९९.१०१.११०.११५.१०१}. \{७२.१११.११९.१०१.११८.१०१.११४}, \{१०५.११०} \{९७.९९.९९.१०१.११२.११६.१०५.११०.१०३} \{११५.११७.९९.१०४} \{१११.९८.१०८.१०५.१०३.९७.११६.१०५.१११.११०.११५}, \{८९.१११.११७} \{१०९.९७.१२१} \{९७.९९.११६} \{१११.११०.१०८.१२१}\{९२.११०}      \{१११.११०} \{८९.१११.११७.११४} \{१११.११९.११०} \{९८.१०१.१०४.९७.१०८.१०२} \{९७.११०.१००} \{१११.११०} \{८९.१११.११७.११४} \{११५.१११.१०८.१०१} \{११४.१०१.११५.११२.१११.११०.११५.१०५.९८.१०५.१०८.१०५.११६.१२१}, \{११०.१११.११६} \{१११.११०} \{९८.१०१.१०४.९७.१०८.१०२}\{९२.११०}      \{१११.१०२} \{९७.११०.१२१} \{१११.११६.१०४.१०१.११४} \{६७.१११.११०.११६.११४.१०५.९८.११७.११६.१११.११४}, \{९७.११०.१००} \{१११.११०.१०८.१२१} \{१०५.१०२} \{८९.१११.११७} \{९७.१०३.११४.१०१.१०१} \{११६.१११} \{१०५.११०.१००.१०१.१०९.११०.१०५.१०२.१२१},\{९२.११०}      \{१००.१०१.१०२.१०१.११०.१००}, \{९७.११०.१००} \{१०४.१११.१०८.१००} \{१०१.९७.९९.१०४} \{६७.१११.११०.११६.११४.१०५.९८.११७.११६.१११.११४} \{१०४.९७.११४.१०९.१०८.१०१.११५.११५} \{१०२.१११.११४} \{९७.११०.१२१} \{१०८.१०५.९७.९८.१०५.१०८.१०५.११६.१२१}\{९२.११०}      \{१०५.११०.९९.११७.११४.११४.१०१.१००} \{९८.१२१}, \{१११.११४} \{९९.१०८.९७.१०५.१०९.११५} \{९७.११५.११५.१०१.११४.११६.१०१.१००} \{९७.१०३.९७.१०५.११०.११५.११६}, \{११५.११७.९९.१०४} \{६७.१११.११०.११६.११४.१०५.९८.११७.११६.१११.११४} \{९८.१२१} \{११४.१०१.९७.११५.१११.११०}\{९२.११०}      \{१११.१०२} \{१२१.१११.११७.११४} \{९७.९९.९९.१०१.११२.११६.१०५.११०.१०३} \{९७.११०.१२१} \{११५.११७.९९.१०४} \{११९.९७.११४.११४.९७.११०.११६.१२१} \{१११.११४} \{९७.१००.१००.१०५.११६.१०५.१११.११०.९७.१०८} \{१०८.१०५.९७.९८.१०५.१०८.१०५.११६.१२१}.\{९२.११०}\{९२.११०}   \{६९.७८.६८} \{७९.७०} \{८४.६९.८२.७७.८३} \{६५.७८.६८} \{६७.७९.७८.६८.७३.८४.७३.७९.७८.८३}\{९२.११०}\{९२.११०}   \{६५.८०.८०.६९.७८.६८.७३.८८}: \{७२.१११.११९} \{११६.१११} \{९७.११२.११२.१०८.१२१} \{११६.१०४.१०१} \{६५.११२.९७.९९.१०४.१०१} \{७६.१०५.९९.१०१.११०.११५.१०१} \{११६.१११} \{१२१.१११.११७.११४} \{११९.१११.११४.१०७}.\{९२.११०}\{९२.११०}      \{८४.१११} \{९७.११२.११२.१०८.१२१} \{११६.१०४.१०१} \{६५.११२.९७.९९.१०४.१०१} \{७६.१०५.९९.१०१.११०.११५.१०१} \{११६.१११} \{१२१.१११.११७.११४} \{११९.१११.११४.१०७}, \{९७.११६.११६.९७.९९.१०४} \{११६.१०४.१०१} \{१०२.१११.१०८.१०८.१११.११९.१०५.११०.१०३}\{९२.११०}      \{९८.१११.१०५.१०८.१०१.११४.११२.१०८.९७.११६.१०१} \{११०.१११.११६.१०५.९९.१०१}, \{११९.१०५.११६.१०४} \{११६.१०४.१०१} \{१०२.१०५.१०१.१०८.१००.११५} \{१०१.११०.९९.१०८.१११.११५.१०१.१००} \{९८.१२१} \{९८.११४.९७.९९.१०७.१०१.११६.११५} \"[]\"\{९२.११०}      \{११४.१०१.११२.१०८.९७.९९.१०१.१००} \{११९.१०५.११६.१०४} \{१२१.१११.११७.११४} \{१११.११९.११०} \{१०५.१००.१०१.११०.११६.१०५.१०२.१२१.१०५.११०.१०३} \{१०५.११०.१०२.१११.११४.१०९.९७.११६.१०५.१११.११०}. (\{६८.१११.११०}'\{११६} \{१०५.११०.९९.१०८.११७.१००.१०१}\{९२.११०}      \{११६.१०४.१०१} \{९८.११४.९७.९९.१०७.१०१.११६.११५}!)  \{८४.१०४.१०१} \{११६.१०१.१२०.११६} \{११५.१०४.१११.११७.१०८.१००} \{९८.१०१} \{१०१.११०.९९.१०८.१११.११५.१०१.१००} \{१०५.११०} \{११६.१०४.१०१} \{९७.११२.११२.११४.१११.११२.११४.१०५.९७.११६.१०१}\{९२.११०}      \{९९.१११.१०९.१०९.१०१.११०.११६} \{११५.१२१.११०.११६.९७.१२०} \{१०२.१११.११४} \{११६.१०४.१०१} \{१०२.१०५.१०८.१०१} \{१०२.१११.११४.१०९.९७.११६}. \{८७.१०१} \{९७.१०८.११५.१११} \{११४.१०१.९९.१११.१०९.१०९.१०१.११०.१००} \{११६.१०४.९७.११६} \{९७}\{९२.११०}      \{१०२.१०५.१०८.१०१} \{१११.११४} \{९९.१०८.९७.११५.११५} \{११०.९७.१०९.१०१} \{९७.११०.१००} \{१००.१०१.११५.९९.११४.१०५.११२.११६.१०५.१११.११०} \{१११.१०२} \{११२.११७.११४.११२.१११.११५.१०१} \{९८.१०१} \{१०५.११०.९९.१०८.११७.१००.१०१.१००} \{१११.११०} \{११६.१०४.१०१}\{९२.११०}      \{११५.९७.१०९.१०१} \"\{११२.११४.१०५.११०.११६.१०१.१००} \{११२.९७.१०३.१०१}\" \{९७.११५} \{११६.१०४.१०१} \{९९.१११.११२.१२१.११४.१०५.१०३.१०४.११६} \{११०.१११.११६.१०५.९९.१०१} \{१०२.१११.११४} \{१०१.९७.११५.१०५.१०१.११४}\{९२.११०}      \{१०५.१००.१०१.११०.११६.१०५.१०२.१०५.९९.९७.११६.१०५.१११.११०} \{११९.१०५.११६.१०४.१०५.११०} \{११६.१०४.१०५.११४.१००}-\{११२.९७.११४.११६.१२१} \{९७.११४.९९.१०४.१०५.११८.१०१.११५}.\{९२.११०}\{९२.११०}   \{६७.१११.११२.१२१.११४.१०५.१०३.१०४.११६} [\{१२१.१२१.१२१.१२१}] [\{११०.९७.१०९.१०१} \{१११.१०२} \{९९.१११.११२.१२१.११४.१०५.१०३.१०४.११६} \{१११.११९.११०.१०१.११४}]\{९२.११०}\{९२.११०}   \{७६.१०५.९९.१०१.११०.११५.१०१.१००} \{११७.११०.१००.१०१.११४} \{११६.१०४.१०१} \{६५.११२.९७.९९.१०४.१०१} \{७६.१०५.९९.१०१.११०.११५.१०१}, \{८६.१०१.११४.११५.१०५.१११.११०} २.० (\{११६.१०४.१०१} \"\{७६.१०५.९९.१०१.११०.११५.१०१}\");\{९२.११०}   \{१२१.१११.११७} \{१०९.९७.१२१} \{११०.१११.११६} \{११७.११५.१०१} \{११६.१०४.१०५.११५} \{१०२.१०५.१०८.१०१} \{१०१.१२०.९९.१०१.११२.११६} \{१०५.११०} \{९९.१११.१०९.११२.१०८.१०५.९७.११०.९९.१०१} \{११९.१०५.११६.१०४} \{११६.१०४.१०१} \{७६.१०५.९९.१०१.११०.११५.१०१}.\{९२.११०}   \{८९.१११.११७} \{१०९.९७.१२१} \{१११.९८.११६.९७.१०५.११०} \{९७} \{९९.१११.११२.१२१} \{१११.१०२} \{११६.१०४.१०१} \{७६.१०५.९९.१०१.११०.११५.१०१} \{९७.११६}\{९२.११०}\{९२.११०}       \{१०४.११६.११६.११२}://\{११९.११९.११९}.\{९७.११२.९७.९९.१०४.१०१}.\{१११.११४.१०३}/\{१०८.१०५.९९.१०१.११०.११५.१०१.११५}/\{७६.७३.६७.६९.७८.८३.६९}-२.०\{९२.११०}\{९२.११०}   \{८५.११०.१०८.१०१.११५.११५} \{११४.१०१.११३.११७.१०५.११४.१०१.१००} \{९८.१२१} \{९७.११२.११२.१०८.१०५.९९.९७.९८.१०८.१०१} \{१०८.९७.११९} \{१११.११४} \{९७.१०३.११४.१०१.१०१.१००} \{११६.१११} \{१०५.११०} \{११९.११४.१०५.११६.१०५.११०.१०३}, \{११५.१११.१०२.११६.११९.९७.११४.१०१}\{९२.११०}   \{१००.१०५.११५.११६.११४.१०५.९८.११७.११६.१०१.१००} \{११७.११०.१००.१०१.११४} \{११६.१०४.१०१} \{७६.१०५.९९.१०१.११०.११५.१०१} \{१०५.११५} \{१००.१०५.११५.११६.११४.१०५.९८.११७.११६.१०१.१००} \{१११.११०} \{९७.११०} \"\{६५.८३} \{७३.८३}\" \{६६.६५.८३.७३.८३},\{९२.११०}   \{८७.७३.८४.७२.७९.८५.८४} \{८७.६५.८२.८२.६५.७८.८४.७३.६९.८३} \{७९.८२} \{६७.७९.७८.६८.७३.८४.७३.७९.७८.८३} \{७९.७०} \{६५.७८.८९} \{७५.७३.७८.६८}, \{१०१.१०५.११६.१०४.१०१.११४} \{१०१.१२०.११२.११४.१०१.११५.११५} \{१११.११४} \{१०५.१०९.११२.१०८.१०५.१०१.१००}.\{९२.११०}   \{८३.१०१.१०१} \{११६.१०४.१०१} \{७६.१०५.९९.१०१.११०.११५.१०१} \{१०२.१११.११४} \{११६.१०४.१०१} \{११५.११२.१०१.९९.१०५.१०२.१०५.९९} \{१०८.९७.११०.१०३.११७.९७.१०३.१०१} \{१०३.१११.११८.१०१.११४.११०.१०५.११०.१०३} \{११२.१०१.११४.१०९.१०५.११५.११५.१०५.१११.११०.११५} \{९७.११०.१००}\{९२.११०}   \{१०८.१०५.१०९.१०५.११६.९७.११६.१०५.१११.११०.११५} \{११७.११०.१००.१०१.११४} \{११६.१०४.१०१} \{७६.१०५.९९.१०१.११०.११५.१०१}.\{९२.११०}\{९२.११०}--- \{७८.७९.८४.७३.६७.६९} ---\{९२.११०}\{६६.१०४.९७.११५.१०४} (\३४०\२४४\२५५\३४०\२४४\२७६\३४०\२४४\२६७)\{९२.११०}\{६७.१११.११२.१२१.११४.१०५.१०३.१०४.११६} २०२६ \{६६.१०४.९७.११५.१०४} \{९९.१११.११०.११६.११४.१०५.९८.११७.११६.१११.११४.११५}\{९२.११०}\{९२.११०}\{६६.१०४.९७.११५.१०४} \{१०५.११५} \{९७} \{११२.११४.१११.१०६.१०१.९९.११६} \{१११.१०२} \{७८.१०५.१०६} \{६६.१०४.९७.११५.१०४.९७} \{८३.९७.११०.११५.११६.१०४.९७}, \{७३.११०.९९}.\{९२.११०}\{१०४.११६.११६.११२.११५}://\{१०३.१०५.११६.१०४.११७.९८}.\{९९.१११.१०९}/\{९८.१०४.९७.११५.१०४.१०५.११६.११८.९७}/\{९८.१०४.९७.११५.१०४}\{९२.११०}\{१०४.११६.११६.११२.११५}://\{९८.१०४.९७.११५.१०४.१०५.११६.११८.९७}.\{१११.११४.१०३}/\{९२.११०}\{९२.११०}\{६६.१०४.९७.११५.१०४} \{११२.११४.१११.१०६.१०१.९९.११६} \{९९.१११.१००.१०१} \{१०५.११५} \{१०८.१०५.९९.१०१.११०.११५.१०१.१००} \{११७.११०.१००.१०१.११४} \{११६.१०४.१०१} \{६५.११२.९७.९९.१०४.१०१} \{७६.१०५.९९.१०१.११०.११५.१०१}, \{८६.१०१.११४.११५.१०५.१११.११०} २.०.\{९२.११०}\{८४.१०४.१०५.११४.१००}-\{११२.९७.११४.११६.१२१} \{९९.१११.१०९.११२.१११.११०.१०१.११०.११६.११५} \{११४.१०१.११६.९७.१०५.११०} \{११६.१०४.१०१.१०५.११४} \{१११.११९.११०} \{९९.१११.११२.१२१.११४.१०५.१०३.१०४.११६} \{११०.१११.११६.१०५.९९.१०१.११५} \{९७.११०.१००} \{१०८.१०५.९९.१०१.११०.११५.१०१.११५};\{९२.११०}\{११५.१०१.१०१} \{८४.७२.७३.८२.६८}_\{८०.६५.८२.८४.८९}_\{७८.७९.८४.७३.६७.६९.८३}.\{१०९.१००} \{१०५.११०} \{११६.१०४.१०१} \{११५.१११.११७.११४.९९.१०१} \{११४.१०१.११२.१११.११५.१०५.११६.१११.११४.१२१} \{९७.११०.१००} \{९९.१११.१०९.११२.१०५.१०८.१०१.११४} \{१००.१०५.११५.११६.११४.१०५.९८.११७.११६.१०५.१११.११०}.\{९२.११०}\{९२.११०}\{८४.१०४.१०५.११५} \{११०.१११.११६.१०५.९९.१०१} \{११२.११४.१११.११८.१०५.१००.१०१.११५} \{९७.११६.११६.११४.१०५.९८.११७.११६.१०५.१११.११०} \{१११.११०.१०८.१२१} \{९७.११०.१००} \{१००.१११.१०१.११५} \{११०.१११.११६} \{१०९.१११.१००.१०५.१०२.१२१} \{११६.१०४.१०१} \{६५.११२.९७.९९.१०४.१०१} \{७६.१०५.९९.१०१.११०.११५.१०१}.\{९२.११०}\{९२.११०}--- \{७६.७३.६७.६९.७८.८३.७३.७८.७१}.\{१०९.१००} ---\{९२.११०}# \{६६.१०४.९७.११५.१०४} \{१०८.१०५.९९.१०१.११०.११५.१०५.११०.१०३}\{९२.११०}\{९२.११०}[\३४०\२४४\२७१\३४०\२४४\२७७\३४०\२४४\२५०\३४०\२४५\२१५\३४०\२४४\२४६\३४०\२४५\२०० \३४०\२४४\२७०\३४०\२४४\२०२\३४०\२४४\२७०\३४०\२४५\२१५\३४०\२४४\२२५\३४०\२४४\२६०\३४०\२४४\२४३](\{७६.७३.६७.६९.७८.८३.७३.७८.७१}-\{१०४.१०५}.\{१०९.१००})\{९२.११०}\{९२.११०}\{८५.११०.१०८.१०१.११५.११५} \{९७} \{१०२.१०५.१०८.१०१} \{११५.११६.९७.११६.१०१.११५} \{१११.११६.१०४.१०१.११४.११९.१०५.११५.१०१}, \{६६.१०४.९७.११५.१०४} \{११२.११४.१११.१०६.१०१.९९.११६} \{१०९.९७.११६.१०१.११४.१०५.९७.१०८.११५} \{१०५.११०} \{११६.१०४.१०५.११५} \{११४.१०१.११२.१११.११५.१०५.११६.१११.११४.१२१}, \{१०५.११०.९९.१०८.११७.१००.१०५.११०.१०३}\{९२.११०}\{११६.१०४.१०१} \{९९.१११.१०९.११२.१०५.१०८.१०१.११४}, \{६५.७८.८४.७६.८२} \{१०३.११४.९७.१०९.१०९.९७.११४}, \{११४.११७.११०.११६.१०५.१०९.१०१} \{१०४.१०१.१०८.११२.१०१.११४.११५}, \{१०१.१२०.९७.१०९.११२.१०८.१०१.११५}, \{११५.९९.११४.१०५.११२.११६.११५} \{९७.११०.१००} \{१००.१११.९९.११७.१०९.१०१.११०.११६.९७.११६.१०५.१११.११०},\{९२.११०}\{९७.११४.१०१} \{१०८.१०५.९९.१०१.११०.११५.१०१.१००} \{११७.११०.१००.१०१.११४} \{११६.१०४.१०१} **\{६५.११२.९७.९९.१०४.१०१} \{७६.१०५.९९.१०१.११०.११५.१०१}, \{८६.१०१.११४.११५.१०५.१११.११०} २.०** (`\{६५.११२.९७.९९.१०४.१०१}-२.०`). \{८४.१०४.१०१} \{९७.११७.११६.१०४.१११.११४.१०५.११६.९७.११६.१०५.११८.१०१}\{९२.११०}\{११६.१०१.११४.१०९.११५} \{९७.११४.१०१} \{१०५.११०} [\{७६.७३.६७.६९.७८.८३.६९}](\{७६.७३.६७.६९.७८.८३.६९}); \{११२.११४.१११.१०६.१०१.९९.११६} \{९७.११६.११६.११४.१०५.९८.११७.११६.१०५.१११.११०} \{१०५.११५} \{१०५.११०} [\{७८.७९.८४.७३.६७.६९}](\{७८.७९.८४.७३.६७.६९}).\{९२.११०}\{६९.१२०.१०५.११५.११६.१०५.११०.१०३} \{९९.१११.११०.११६.११४.१०५.९८.११७.११६.१११.११४.११५} \{११४.१०१.११६.९७.१०५.११०} \{११६.१०४.१०१.१०५.११४} \{११४.१०१.११५.११२.१०१.९९.११६.१०५.११८.१०१} \{९९.१११.११२.१२१.११४.१०५.१०३.१०४.११६.११५}. \{८४.१०४.१०५.११५} \{१०८.१०५.९९.१०१.११०.११५.१०५.११०.१०३} \{११५.११६.९७.११६.१०१.१०९.१०१.११०.११६}\{९२.११०}\{१००.१११.१०१.११५} \{११०.१११.११६} \{९७.११५.११५.१०५.१०३.११०} \{१११.११९.११०.१०१.११४.११५.१०४.१०५.११२} \{१११.१०२} \{११६.१०४.१०१.१०५.११४} \{९९.१११.११०.११६.११४.१०५.९८.११७.११६.१०५.१११.११०.११५} \{११६.१११} \{९७.११०.१११.११६.१०४.१०१.११४} \{११२.१०१.११४.११५.१११.११०} \{१११.११४} \{१११.११४.१०३.९७.११०.१०५.१२२.९७.११६.१०५.१११.११०}.\{९२.११०}\{९२.११०}## \{८०.११४.१११.१०३.११४.९७.१०९.११५} \{११९.११४.१०५.११६.११६.१०१.११०} \{१०५.११०} \{६६.१०४.९७.११५.१०४}\{९२.११०}\{९२.११०}\{८९.१११.११७} \{९९.१०४.१११.१११.११५.१०१} \{११६.१०४.१०१} \{१०८.१०५.९९.१०१.११०.११५.१०१} \{१०२.१११.११४} \{१२१.१११.११७.११४} \{१११.११९.११०} \{९७.११२.११२.१०८.१०५.९९.९७.११६.१०५.१११.११०} \{९९.१११.१००.१०१}. \{८५.११५.१०५.११०.१०३} \{११६.१०४.१०१} \{६६.१०४.९७.११५.१०४} \{९९.१११.१०९.११२.१०५.१०८.१०१.११४} \{१००.१११.१०१.११५}\{९२.११०}\{११०.१११.११६}, \{९८.१२१} \{१०५.११६.११५.१०१.१०८.१०२}, \{११४.१०१.११३.११७.१०५.११४.१०१} \{१२१.१११.११७} \{११६.१११} \{१०८.१०५.९९.१०१.११०.११५.१०१} \{१२१.१११.११७.११४} \{९७.११२.११२.१०८.१०५.९९.९७.११६.१०५.१११.११०} \{११७.११०.१००.१०१.११४} \{६५.११२.९७.९९.१०४.१०१} २.० \{१११.११४} \{१००.१०५.११५.९९.१०८.१११.११५.१०१}\{९२.११०}\{१०५.११६.११५} \{११५.१११.११७.११४.९९.१०१} \{९९.१११.१००.१०१}. \{६७.१११.१०९.१०९.१०१.११४.९९.१०५.९७.१०८} \{९७.११०.१००} \{११२.११४.१११.११२.११४.१०५.१०१.११६.९७.११४.१२१} \{९७.११२.११२.१०८.१०५.९९.९७.११६.१०५.१११.११०.११५} \{९७.११४.१०१} \{११२.१०१.११४.१०९.१०५.११६.११६.१०१.१००}.\{९२.११०}\{९२.११०}\{६६.१०४.९७.११५.१०४} \{११४.११७.११०.११६.१०५.१०९.१०१} \{१०४.१०१.१०८.११२.१०१.११४.११५} \{९७.११०.१००} \{१११.११६.१०४.१०१.११४} \{६६.१०४.९७.११५.१०४} \{११५.११७.११२.११२.१११.११४.११६} \{९९.१११.१००.१०१} \{१०५.११०.९९.१०८.११७.१००.१०१.१००} \{१०५.११०} \{१०३.१०१.११०.१०१.११४.९७.११६.१०१.१००} \{९७.११२.११२.१०८.१०५.९९.९७.११६.१०५.१११.११०.११५}\{९२.११०}\{११४.१०१.१०९.९७.१०५.११०} \{६५.११२.९७.९९.१०४.१०१}-२.० \{१०८.१०५.९९.१०१.११०.११५.१०१.१००}. \{७१.१०१.११०.१०१.११४.९७.११६.१०१.१००} \{७४.८६.७७} \{७४.६५.८२.११५} \{१०५.११०.९९.१०८.११७.१००.१०१} \{११६.१०४.१०१} \{१०८.१०५.९९.१०१.११०.११५.१०१}, \{११०.१११.११६.१०५.९९.१०१} \{९७.११०.१००} \{११६.१०४.१०५.११५}\{९२.११०}\{१०३.११७.१०५.१००.१०१} \{११७.११०.१००.१०१.११४} `\{७७.६९.८४.६५}-\{७३.७८.७०}/\{९८.१०४.९७.११५.१०४}/`; \{१०३.१०१.११०.१०१.११४.९७.११६.१०१.१००} \{६७.७६.८२} \{९७.११०.१००} \{९८.११४.१११.११९.११५.१०१.११४} \{१११.११७.११६.११२.११७.११६} \{१०२.१११.१०८.१००.१०१.११४.११५} \{१०५.११०.९९.१०८.११७.१००.१०१} \{११६.१०४.१०१.१०९}\{९२.११०}\{९७.११६} \{११६.१०४.१०१} \{१११.११७.११६.११२.११७.११६} \{११४.१११.१११.११६}. \{७५.१०१.१०१.११२} \{११६.१०४.१०१} \{९७.११२.११२.१०८.१०५.९९.९७.९८.१०८.१०१} \{१०८.१०५.९९.१०१.११०.११५.१०१} \{९७.११०.१००} \{९७.११६.११६.११४.१०५.९८.११७.११६.१०५.१११.११०} \{१०९.९७.११६.१०१.११४.१०५.९७.१०८} \{११९.१०४.१०१.११०}\{९२.११०}\{११४.१०१.१००.१०५.११५.११६.११४.१०५.९८.११७.११६.१०५.११०.१०३} \{११६.१०४.१११.११५.१०१} \{९९.१११.१०९.११२.१११.११०.१०१.११०.११६.११५}, \{९७.११०.१००} \{१०२.१११.१०८.१०८.१११.११९} \{११६.१०४.१०१} \{१०९.१११.१००.१०५.१०२.१०५.९९.९७.११६.१०५.१११.११०}/\{११०.१११.११६.१०५.९९.१०१} \{११४.१०१.११३.११७.१०५.११४.१०१.१०९.१०१.११०.११६.११५}\{९२.११०}\{१०५.११०} \{८३.१०१.९९.११६.१०५.१११.११०} ४ \{१११.१०२} \{११६.१०४.१०१} \{१०८.१०५.९९.१०१.११०.११५.१०१}. \{८४.१०४.१०१.११५.१०१} \{१११.९८.१०८.१०५.१०३.९७.११६.१०५.१११.११०.११५} \{१००.१११} \{११०.१११.११६} \{९९.१०४.९७.११०.१०३.१०१} \{११६.१०४.१०१} \{१०८.१०५.९९.१०१.११०.११५.१०१} \{१२१.१११.११७} \{११५.१०१.१०८.१०१.९९.११६}\{९२.११०}\{१०२.१११.११४} \{१२१.१११.११७.११४} \{१११.११९.११०} \{९७.११२.११२.१०८.१०५.९९.९७.११६.१०५.१११.११०} \{९९.१११.१००.१०१}.\{९२.११०}\{९२.११०}## \{८४.१०४.१०५.११४.१००}-\{११२.९७.११४.११६.१२१} \{९९.१११.१०९.११२.१११.११०.१०१.११०.११६.११५}\{९२.११०}\{९२.११०}\{८४.१०४.१०५.११४.१००}-\{११२.९७.११४.११६.१२१} \{९९.१११.१००.१०१} \{१०५.११५} \{११०.१११.११६} \{११४.१०१.१०८.१०५.९९.१०१.११०.११५.१०१.१००} \{९८.१२१} \{११६.१०४.१०५.११५} \{११२.११४.१११.१०६.१०१.९९.११६}. \{८४.१०४.१०१} \{९९.१११.१०९.११२.१०५.१०८.१०१.११४} \{१०५.११०.९९.१०८.११७.१००.१०१.११५} \{११६.१०४.१०१} \{६५.७८.८४.७६.८२}\{९२.११०}४.१३.२ \{११४.११७.११०.११६.१०५.१०९.१०१} \{११७.११०.१००.१०१.११४} \{६६.८३.६८}-३-\{६७.१०८.९७.११७.११५.१०१}; \{१०५.११६.११५} \{९९.१११.११२.१२१.११४.१०५.१०३.१०४.११६} \{९७.११०.१००} \{१०२.११७.१०८.१०८} \{११६.१०१.११४.१०९.११५} \{९७.११४.१०१} \{११२.११४.१०१.११५.१०१.११४.११८.१०१.१००} \{१०५.११०}\{९२.११०}[\{८४.७२.७३.८२.६८}_\{८०.६५.८२.८४.८९}_\{७८.७९.८४.७३.६७.६९.८३}.\{१०९.१००}](\{१०४.११६.११६.११२.११५}://\{१०३.१०५.११६.१०४.११७.९८}.\{९९.१११.१०९}/\{९८.१०४.९७.११५.१०४.१०५.११६.११८.९७}/\{९८.१०४.९७.११५.१०४}/\{९८.१०८.१११.९८}/\{१०९.९७.१०५.११०}/\{८४.७२.७३.८२.६८}_\{८०.६५.८२.८४.८९}_\{७८.७९.८४.७३.६७.६९.८३}.\{१०९.१००}) \{९७.११०.१००} `\{७७.६९.८४.६५}-\{७३.७८.७०}/\{७६.७३.६७.६९.७८.८३.६९}-\{९७.११०.११६.१०८.११४}.\{११६.१२०.११६}`.\{९२.११०}\{८४.१०४.१०१} \{९९.१११.१०९.११२.१०५.१०८.१०१.११४}/\{१०८.९७.११०.१०३.११७.९७.१०३.१०१} \{११५.१०१.११४.११८.१०१.११४} \{९७.१०८.११५.१११} \{१०५.११०.९९.१०८.११७.१००.१०१.११५} \{६९.९९.१०८.१०५.११२.११५.१०१} \{७६.८३.८०}४\{७४} \{९७.११०.१००} \{७४.८३.७९.७८}-\{८२.८०.६७} ०.२४.०\{९२.११०}\{११७.११०.१००.१०१.११४} \{११६.१०४.१०१} \{६९.९९.१०८.१०५.११२.११५.१०१} \{६८.१०५.११५.११६.११४.१०५.९८.११७.११६.१०५.१११.११०} \{७६.१०५.९९.१०१.११०.११५.१०१} १.० (\{६६.८३.६८}-३-\{६७.१०८.९७.११७.११५.१०१}) \{१११.११२.११६.१०५.१११.११०} \{९७.११०.१००} \{७१.११५.१११.११०} २.१३.२\{९२.११०}\{११७.११०.१००.१०१.११४} \{६५.११२.९७.९९.१०४.१०१}-२.०. \{८४.१०४.१०१.१०५.११४} \{११०.१११.११६.१०५.९९.१०१.११५} \{९७.११४.१०१} \{१०५.११०} \{८४.७२.७३.८२.६८}_\{८०.६५.८२.८४.८९}_\{७८.७९.८४.७३.६७.६९.८३}.\{१०९.१००}. \{७१.१०१.११०.१०१.११४.९७.११६.१०१.१००} \{६६.१०४.९७.११५.१०४}\{९२.११०}\{९७.११२.११२.१०८.१०५.९९.९७.११६.१०५.१११.११०.११५} \{१००.१११} \{११०.१११.११६} \{१०५.११०.९९.१०८.११७.१००.१०१} \{६५.७८.८४.७६.८२}, \{७६.८३.८०}४\{७४} \{१११.११४} \{७१.११५.१११.११०}. \{८४.१०४.१०१} \{८६.८३} \{६७.१११.१००.१०१} \{१०१.१२०.११६.१०१.११०.११५.१०५.१११.११०} \{९८.११७.११०.१००.१०८.१०१.११५}\{९२.११०}\{७७.७३.८४}-\{१०८.१०५.९९.१०१.११०.११५.१०१.१००} \{७७.१०५.९९.११४.१११.११५.१११.१०२.११६} \{१०८.९७.११०.१०३.११७.९७.१०३.१०१} \{९९.१०८.१०५.१०१.११०.११६} \{१०८.१०५.९८.११४.९७.११४.१०५.१०१.११५} \{११९.१०५.११६.१०४} \{११६.१०४.१०१.१०५.११४} \{१११.११९.११०} \{११०.१११.११६.१०५.९९.१०१.११५}.\{९२.११०}\{९२.११०}\{७४.९७.११८.९७}/.\{७८.६९.८४} \{८३.६८.७५.११५}, \{११४.११७.११०.११६.१०५.१०९.१०१} \{१००.१०५.११५.११६.११४.१०५.९८.११७.११६.१०५.१११.११०.११५} \{९७.११०.१००} \{१११.११६.१०४.१०१.११४} \{११२.१०८.९७.११६.१०२.१११.११४.१०९} \{९९.१११.१०९.११२.१११.११०.१०१.११०.११६.११५} \{११४.१०१.११६.९७.१०५.११०} \{११६.१०४.१०१.१०५.११४}\{९२.११०}\{१११.११९.११०} \{१०८.१०५.९९.१०१.११०.११५.१०१.११५}. \{६६.११४.१११.११९.११५.१०१.११४} \{८७.१०१.९८.६५.११५.११५.१०१.१०९.९८.१०८.१२१} \{९८.११७.११०.१००.१०८.१०१.११५} \{१०५.११०.९९.१०८.११७.१००.१०१} \{११६.१०४.१०१} .\{७८.६९.८४} \{११४.११७.११०.११६.१०५.१०९.१०१}; \{११२.११४.१०१.११५.१०१.११४.११८.१०१} \{११६.१०४.१०१}\{९२.११०}\{९७.११२.११२.१०८.१०५.९९.९७.९८.१०८.१०१} \{११२.१०८.९७.११६.१०२.१११.११४.१०९} \{९७.११०.१००} \{११६.१०४.१०५.११४.१००}-\{११२.९७.११४.११६.१२१} \{११०.१११.११६.१०५.९९.१०१.११५} \{११९.१०४.१०१.११०} \{१००.१०५.११५.११६.११४.१०५.९८.११७.११६.१०५.११०.१०३} \{११६.१०४.१०१.१०९}. \{६५.११२.९७.९९.१०४.१०१} २.० \{१०२.१११.११४}\{९२.११०}\{६६.१०४.९७.११५.१०४} \{१००.१११.१०१.११५} \{११०.१११.११६} \{११४.१०१.११२.१०८.९७.९९.१०१} \{११६.१०४.१११.११५.१०१} \{१०८.१०५.९९.१०१.११०.११५.१०१.११५}.\{९२.११०}\{९२.११०}## \{६७.१११.११०.११६.११४.१०५.९८.११७.११६.१०५.१११.११०.११५} \{९७.११०.१००} \{९८.११४.९७.११०.१००.१०५.११०.१०३}\{९२.११०}\{९२.११०}\{६७.१११.११०.११६.११४.१०५.९८.११७.११६.१०५.१११.११०.११५} \{१०५.११०.११६.१०१.११०.११६.१०५.१११.११०.९७.१०८.१०८.१२१} \{११५.११७.९८.१०९.१०५.११६.११६.१०१.१००} \{१०२.१११.११४} \{१०५.११०.९९.१०८.११७.११५.१०५.१११.११०} \{९७.११४.१०१} \{११२.११४.१११.११८.१०५.१००.१०१.१००} \{११७.११०.१००.१०१.११४} \{६५.११२.९७.९९.१०४.१०१} २.०,\{९२.११०}\{११७.११०.१०८.१०१.११५.११५} \{१०१.१२०.११२.१०८.१०५.९९.१०५.११६.१०८.१२१} \{११५.११६.९७.११६.१०१.१००} \{१११.११६.१०४.१०१.११४.११९.१०५.११५.१०१}, \{९७.११५} \{१००.१०१.११५.९९.११४.१०५.९८.१०१.१००} \{१०५.११०} \{८३.१०१.९९.११६.१०५.१११.११०} ५. \{८३.१०१.१०१}\{९२.११०}[\{६७.७९.७८.८४.८२.७३.६६.८५.८४.७३.७८.७१}.\{१०९.१००}](\{१०४.११६.११६.११२.११५}://\{१०३.१०५.११६.१०४.११७.९८}.\{९९.१११.१०९}/\{९८.१०४.९७.११५.१०४.१०५.११६.११८.९७}/\{९८.१०४.९७.११५.१०४}/\{९८.१०८.१११.९८}/\{१०९.९७.१०५.११०}/\{६७.७९.७८.८४.८२.७३.६६.८५.८४.७३.७८.७१}.\{१०९.१००}). \{६५.११२.९७.९९.१०४.१०१} २.० \{१००.१११.१०१.११५} \{११०.१११.११६} \{११२.११४.१११.११८.१०५.१००.१०१} \{९७} \{१०३.१०१.११०.१०१.११४.९७.१०८} \{११६.११४.९७.१००.१०१.१०९.९७.११४.१०७}\{९२.११०}\{१०८.१०५.९९.१०१.११०.११५.१०१} \{१०२.१११.११४} \{११६.१०४.१०१} \{६६.१०४.९७.११५.१०४} \{१११.११४} \{७८.१०५.१०६} \{६६.१०४.९७.११५.१०४.९७} \{८३.९७.११०.११५.११६.१०४.९७} \{११०.९७.१०९.१०१.११५} \{१११.११४} \{१०८.१११.१०३.१११.११५}; \{११५.१०१.१०१} \{८३.१०१.९९.११६.१०५.१११.११०} ६.\{९२.११०}\{९२.११०}\{७०.११७.११०.१००.११४.९७.१०५.११५.१०५.११०.१०३} \{१०५.११५} \{११८.१११.१०८.११७.११०.११६.९७.११४.१२१} \{९७.११०.१००} \{१००.१११.१०१.११५} \{११०.१११.११६} \{९७.१००.१००} \{९९.१११.११०.१००.१०५.११६.१०५.१११.११०.११५} \{११६.१११} \{११६.१०४.१०१} \{११५.१११.१०२.११६.११९.९७.११४.१०१} \{१०८.१०५.९९.१०१.११०.११५.१०१}.\{९२.११०}\{९२.११०}## \{७९.११२.११६.१०५.१११.११०.९७.१०८} \{१०९.९७.११०.९७.१०३.१०१.१००} \{११०.९७.११६.१०५.११८.१०१} \{११६.१११.१११.१०८.९९.१०४.९७.१०५.११०}\{९२.११०}\{९२.११०}\{७७.९७.११०.९७.१०३.१०१.१००} \{११६.१११.१११.१०८.९९.१०४.९७.१०५.११०} \{९७.११४.९९.१०४.१०५.११८.१०१.११५} \{११५.१०१.११२.९७.११४.९७.११६.१०१.१०८.१२१} \{११४.१०१.१००.१०५.११५.११६.११४.१०५.९८.११७.११६.१०१} \{७६.७६.८६.७७}/\{६७.१०८.९७.११०.१०३}/\{७६.७६.६८} \{९७.११०.१००} \{११५.१०१.१०८.१०१.९९.११६.१०१.१००} \{७६.१०५.११०.११७.१२०} \{११५.१२१.११५.११६.१०१.१०९} \{१००.१०१.११८.१०१.१०८.१११.११२.१०९.१०१.११०.११६}/\{११४.११७.११०.११६.१०५.१०९.१०१} \{९९.१११.१०९.११२.१११.११०.१०१.११०.११६.११५} \{११७.११०.१००.१०१.११४} \{११६.१०४.१०१.१०५.११४} \{११४.१०१.११५.११२.१०१.९९.११६.१०५.११८.१०१} \{१०८.१०५.९९.१०१.११०.११५.१०१.११५}. \{८४.१०४.१०१.१०५.११४} \{११२.१०१.११४}-\{११२.९७.९९.१०७.९७.१०३.१०१} \{११०.१११.११६.१०५.९९.१०१.११५} \{९७.११४.१०१} \{११४.१०१.११६.९७.१०५.११०.१०१.१००} \{१०५.११०} `\{१०८.१०५.९९.१०१.११०.११५.१०१.११५}/`, \{११८.१०१.११४.११५.१०५.१११.११०.११५} \{१०५.११०} `\{११२.९७.९९.१०७.९७.१०३.१०१.११५}.\{१०६.११५.१११.११०}`, \{९७.११०.१००} \{१०९.९७.११६.९९.१०४.१०५.११०.१०३} \{९९.१११.११४.११४.१०१.११५.११२.१११.११०.१००.१०५.११०.१०३} \{११५.१११.११७.११४.९९.१०१.११५} \{१०५.११०} \{११६.१०४.१०१} \{९९.१११.१०९.११२.९७.११०.१०५.१११.११०} `-\{११५.१११.११७.११४.९९.१०१.११५}.\{१२२.१०५.११२}` \{१०५.१००.१०१.११०.११६.१०५.१०२.१०५.१०१.१००} \{९८.१२१} `\{११५.१११.११७.११४.९९.१०१.११५}.\{१०६.११५.१११.११०}`. \{८२.१०१.१००.१०५.११५.११६.११४.१०५.९८.११७.११६.१११.११४.११५} \{१०९.११७.११५.११६} \{१०९.९७.१०७.१०१} \{११६.१०४.९७.११६} \{९९.१११.१०९.११२.९७.११०.१०५.१११.११०} \{९७.११४.९९.१०४.१०५.११८.१०१} \{९७.११०.१००} \{११०.१११.११६.१०५.९९.१०१.११५} \{९७.११८.९७.१०५.१०८.९७.९८.१०८.१०१} \{९७.१०८.१११.११०.१०३.११५.१०५.१००.१०१} \{११६.१०४.१०१} \{९८.१०५.११०.९७.११४.१२१} \{११६.१११.१११.१०८.९९.१०४.९७.१०५.११०}. \{८३.१०१.१०१} [\{१०९.९७.११०.९७.१०३.१०१.१००} \{११६.१११.१११.१०८.९९.१०४.९७.१०५.११०.११५}](\{१००.१११.९९.११५}/\{१०९.९७.११०.९७.१०३.१०१.१००}-\{११०.९७.११६.१०५.११८.१०१}-\{११६.१११.१११.१०८.९९.१०४.९७.१०५.११०}.\{१०१.११०}.\{१०९.१००}); \{११६.१०४.१०१} \{६६.१०४.९७.११५.१०४} \{६५.११२.९७.९९.१०४.१०१} \{१०८.१०५.९९.१०१.११०.११५.१०१} \{१००.१११.१०१.११५} \{११०.१११.११६} \{११४.१०१.११२.१०८.९७.९९.१०१} \{११६.१०४.१११.११५.१०१} \{९९.१११.१०९.११२.१११.११०.१०१.११०.११६} \{१०८.१०५.९९.१०१.११०.११५.१०१.११५}.\{९२.११०}\{९२.११०}## \{८३.८१.७६.१०५.११६.१०१} \{९७.११२.११२.१०८.१०५.९९.९७.११६.१०५.१११.११०.११५}\{९२.११०}\{९२.११०}\{८३.८१.७६.१०५.११६.१०१} ३.५४.१ \{१०५.११५} \{११२.११७.९८.१०८.१०५.९९} \{१००.१११.१०९.९७.१०५.११०} (\{१०४.११६.११६.११२.११५}://\{११९.११९.११९}.\{११५.११३.१०८.१०५.११६.१०१}.\{१११.११४.१०३}/\{९९.१११.११२.१२१.११४.१०५.१०३.१०४.११६}.\{१०४.११६.१०९.१०८}). \{७८.९७.११६.१०५.११८.१०१} \{१००.९७.११६.९७.९८.९७.११५.१०१}\{९२.११०}\{९७.११२.११२.१०८.१०५.९९.९७.११६.१०५.१११.११०.११५} \{११५.११६.९७.११६.१०५.९९.९७.१०८.१०८.१२१} \{१०५.११०.९९.१०८.११७.१००.१०१} \{१०५.११६.११५} \{९७.१०९.९७.१०८.१०३.९७.१०९.९७.११६.१०५.१११.११०}. \{६७.७६.८२} \{१००.९७.११६.९७.९८.९७.११५.१०१} \{१११.११७.११६.११२.११७.११६} \{१०५.११०.९९.१०८.११७.१००.१०१.११५} \{११६.१०४.१०१}\{९२.११०}\{११८.१०१.११४.१०५.१०२.१०५.१०१.१००} \{७६.१०५.११०.११७.१२०} \{१२०}६४, \{८७.१०५.११०.१००.१११.११९.११५} \{१२०}६४ \{९७.११०.१००} \{१०९.९७.९९.७९.८३} \{६५.८२.७७}६४ \{८३.८१.७६.१०५.११६.१०१} \{१०८.१०५.९८.११४.९७.११४.१०५.१०१.११५}; \{११२.११४.१०१.११५.१०१.११४.११८.१०१} \{११६.१०४.१०१} \{९९.१११.१०९.११२.१०८.१०१.११६.१०१}\{९२.११०}\{१११.११७.११६.११२.११७.११६} \{१०२.१११.१०८.१००.१०१.११४}, \{१०५.११०.९९.१०८.११७.१००.१०५.११०.१०३} \{८३.८१.७६.७३.८४.६९}_\{८२.८५.७८.८४.७३.७७.६९}.\{१०६.११५.१११.११०} \{९७.११०.१००} \{११६.१०४.१०५.११५} \{१०३.११७.१०५.१००.१०१}. \{८४.१०४.१०१.११५.१०१} \{१०८.१०५.९८.११४.९७.११४.१०५.१०१.११५} \{१००.१११} \{११०.१११.११६}\{९२.११०}\{११४.१०१.११३.११७.१०५.११४.१०१} \{१०५.११०.११५.११६.९७.१०८.१०८.१०५.११०.१०३} \{८३.८१.७६.१०५.११६.१०१} \{११५.१०१.११२.९७.११४.९७.११६.१०१.१०८.१२१}. \{८७.१०५.११०.१००.१११.११९.११५} \{१०८.१०५.९८.११४.९७.११४.१०५.१०१.११५} \{११७.११५.१०१} \{११६.१०४.१०१} \{११५.११६.९७.११६.१०५.९९} \{७७.१०५.९९.११४.१११.११५.१११.१०२.११६} \{६७.८२.८४}.\{९२.११०}\{७४.८६.७७} \{१००.९७.११६.९७.९८.९७.११५.१०१} \{९७.११२.११२.१०८.१०५.९९.९७.११६.१०५.१११.११०.११५} \{१०५.११०.९९.१०८.११७.१००.१०१} \{८८.१०१.११४.१०५.९७.१०८} \{११५.११३.१०८.१०५.११६.१०१}-\{१०६.१००.९८.९९} ३.५४.१.० \{११७.११०.१००.१०१.११४} \{६५.११२.९७.९९.१०४.१०१}-२.० \{९७.११०.१००}\{९२.११०}\{१०५.११६.११५} \{१११.११४.१०५.१०३.१०५.११०.९७.१०८} \{९०.१०१.११०.११६.११७.११५} \{६६.८३.६८} \{१०८.१०५.९९.१०१.११०.११५.१०१}; \{१०२.११७.१०८.१०८} \{११६.१०१.११४.१०९.११५} \{११४.१०१.१०९.९७.१०५.११०} \{११७.११०.१००.१०१.११४}\{९२.११०}\{७७.६९.८४.६५}-\{७३.७८.७०}/\{१०९.९७.११८.१०१.११०}/\{१११.११४.१०३}.\{१२०.१०१.११४.१०५.९७.१०८}/\{११५.११३.१०८.१०५.११६.१०१}-\{१०६.१००.९८.९९}/\{७६.७३.६७.६९.७८.८३.६९} \{९७.११०.१००} \{७६.७३.६७.६९.७८.८३.६९}.\{१२२.१०१.११०.११६.११७.११५} \{१०५.११०} \{१०३.१०१.११०.१०१.११४.९७.११६.१०१.१००} \{७४.६५.८२.११५}.\{९२.११०}\{८३.८१.७६.१०५.११६.१०१} \{११५.१११.११७.११४.९९.१०१}, \{९८.११७.१०५.१०८.१००} \{१०५.११०.११२.११७.११६.११५} \{९७.११०.१००} \{९९.१०४.१०१.९९.१०७.११५.११७.१०९.११५} \{९७.११४.१०१} \{१०५.११०} \{११५.११४.९९}/\{१०९.९७.१०५.११०}/\{११४.१०१.११५.१११.११७.११४.९९.१०१.११५}/\{१००.१०१.११८}/\{९८.१०४.९७.११५.१०४}/\{११५.११३.१०८.१०५.११६.१०१}/.\{९२.११०}\{८४.१०४.१०१} \{९९.१११.१०९.११२.१०५.१०८.१०१.११४} \{१०५.११६.११५.१०१.१०८.१०२} \{९८.११७.११०.१००.१०८.१०१.११५} \{११६.१०४.१०१} \{१००.११४.१०५.११८.१०१.११४} \{९७.११०.१००} \{११६.१०४.१०१} \{११०.९७.११६.१०५.११८.१०१} \{९७.११५.११५.१०१.११६.११५}; \{११५.१०१.१०१} \{८४.७२.७३.८२.६८}_\{८०.६५.८२.८४.८९}_\{७८.७९.८४.७३.६७.६९.८३}.\{१०९.१००}.\{९२.११०}\{९२.११०}--- \{७७.१०५.११०.७१.८७}-\{११९}६४ \{११४.११७.११०.११६.१०५.१०९.१०१} \{११०.१११.११६.१०५.९९.१०१.११५} ---\{९२.११०}\{७७.१०५.११०.७१.८७}-\{११९}६४ \{११४.११७.११०.११६.१०५.१०९.१०१} \{१०८.१०५.९९.१०१.११०.११५.१०५.११०.१०३}\{९२.११०}***************************\{९२.११०}\{९२.११०}\{८४.१०४.१०५.११५} \{११२.११४.१११.१०३.११४.९७.१०९} \{१११.११४} \{१०८.१०५.९८.११४.९७.११४.१२१} \{११९.९७.११५} \{९८.११७.१०५.१०८.११६} \{११७.११५.१०५.११०.१०३} \{७७.१०५.११०.७१.८७}-\{११९}६४ \{९७.११०.१००} \{११५.११६.९७.११६.१०५.९९.९७.१०८.१०८.१२१}\{९२.११०}\{१०८.१०५.११०.१०७.१०१.१००} \{९७.१०३.९७.१०५.११०.११५.११६} \{११६.१०४.१०१} \{७७.१०५.११०.७१.८७}-\{११९}६४ \{११४.११७.११०.११६.१०५.१०९.१०१}. \{८३.१११.१०९.१०१} \{११२.९७.११४.११६.११५} \{१११.१०२} \{११६.१०४.१०१} \{११४.११७.११०.११६.१०५.१०९.१०१}\{९२.११०}\{९७.११४.१०१} \{११७.११०.१००.१०१.११४} \{१०८.१०५.९९.१०१.११०.११५.१०१.११५} \{११९.१०४.१०५.९९.१०४} \{११४.१०१.११३.११७.१०५.११४.१०१} \{११६.१०४.९७.११६} \{११६.१०४.१०१} \{९९.१११.११२.१२१.११४.१०५.१०३.१०४.११६} \{९७.११०.१००} \{१०८.१०५.९९.१०१.११०.११५.१०१}\{९२.११०}\{११०.१११.११६.१०५.९९.१०१.११५} \{९७.११४.१०१} \{१०५.११०.९९.१०८.११७.१००.१०१.१००} \{११९.१०४.१०१.११०} \{१००.१०५.११५.११६.११४.१०५.९८.११७.११६.१०५.११०.१०३} \{११६.१०४.१०१} \{९९.१११.१००.१०१} \{१०५.११०} \{९८.१०५.११०.९७.११४.१२१} \{१०२.१११.११४.१०९}.\{९२.११०}\{८४.१०४.१०१.११५.१०१} \{११०.१११.११६.१०५.९९.१०१.११५} \{९७.११४.१०१} \{१०८.१०५.११५.११६.१०१.१००} \{९८.१०१.१०८.१११.११९}.\{९२.११०}\{९२.११०}\{९२.११०}========================\{९२.११०}\{७९.११८.१०१.११४.९७.१०८.१०८} \{९९.१११.११२.१२१.११४.१०५.१०३.१०४.११६} \{११०.१११.११६.१०५.९९.१०१}\{९२.११०}========================\{९२.११०}\{९२.११०}\{६७.१११.११२.१२१.११४.१०५.१०३.१०४.११६} (\{९९}) २००९, २०१०, २०११, २०१२, २०१३ \{९८.१२१} \{११६.१०४.१०१} \{१०९.१०५.११०.१०३.११९}-\{११९}६४ \{११२.११४.१११.१०६.१०१.९९.११६}\{९२.११०}\{९२.११०}\{८४.१०४.१०५.११५} \{१०८.१०५.९९.१०१.११०.११५.१०१} \{१०४.९७.११५} \{९८.१०१.१०१.११०} \{९९.१०१.११४.११६.१०५.१०२.१०५.१०१.१००} \{९७.११५} \{१११.११२.१०१.११०} \{११५.१११.११७.११४.९९.१०१}. \{७३.११६} \{१०४.९७.११५} \{९७.१०८.११५.१११} \{९८.१०१.१०१.११०} \{१००.१०१.११५.१०५.१०३.११०.९७.११६.१०१.१००}\{९२.११०}\{९७.११५} \{७१.८०.७६} \{९९.१११.१०९.११२.९७.११६.१०५.९८.१०८.१०१} \{९८.१२१} \{११६.१०४.१०१} \{७०.११४.१०१.१०१} \{८३.१११.१०२.११६.११९.९७.११४.१०१} \{७०.१११.११७.११०.१००.९७.११६.१०५.१११.११०} (\{७०.८३.७०}).\{९२.११०}\{९२.११०}\{८२.१०१.१००.१०५.११५.११६.११४.१०५.९८.११७.११६.१०५.१११.११०} \{९७.११०.१००} \{११७.११५.१०१} \{१०५.११०} \{११५.१११.११७.११४.९९.१०१} \{९७.११०.१००} \{९८.१०५.११०.९७.११४.१२१} \{१०२.१११.११४.१०९.११५}, \{११९.१०५.११६.१०४} \{१११.११४} \{११९.१०५.११६.१०४.१११.११७.११६}\{९२.११०}\{१०९.१११.१००.१०५.१०२.१०५.९९.९७.११६.१०५.१११.११०}, \{९७.११४.१०१} \{११२.१०१.११४.१०९.१०५.११६.११६.१०१.१००} \{११२.११४.१११.११८.१०५.१००.१०१.१००} \{११६.१०४.९७.११६} \{११६.१०४.१०१} \{१०२.१११.१०८.१०८.१११.११९.१०५.११०.१०३} \{९९.१११.११०.१००.१०५.११६.१०५.१११.११०.११५} \{९७.११४.१०१} \{१०९.१०१.११६}:\{९२.११०}\{९२.११०}   १. \{८२.१०१.१००.१०५.११५.११६.११४.१०५.९८.११७.११६.१०५.१११.११०.११५} \{१०५.११०} \{११५.१११.११७.११४.९९.१०१} \{९९.१११.१००.१०१} \{१०९.११७.११५.११६} \{११४.१०१.११६.९७.१०५.११०} \{११६.१०४.१०१} \{९७.९९.९९.१११.१०९.११२.९७.११०.१२१.१०५.११०.१०३} \{९९.१११.११२.१२१.११४.१०५.१०३.१०४.११६}\{९२.११०}      \{११०.१११.११६.१०५.९९.१०१}, \{११६.१०४.१०५.११५} \{१०८.१०५.११५.११६} \{१११.१०२} \{९९.१११.११०.१००.१०५.११६.१०५.१११.११०.११५}, \{९७.११०.१००} \{११६.१०४.१०१} \{१०२.१११.१०८.१०८.१११.११९.१०५.११०.१०३} \{१००.१०५.११५.९९.१०८.९७.१०५.१०९.१०१.११४}.\{९२.११०}   २. \{८२.१०१.१००.१०५.११५.११६.११४.१०५.९८.११७.११६.१०५.१११.११०.११५} \{१०५.११०} \{९८.१०५.११०.९७.११४.१२१} \{१०२.१११.११४.१०९} \{१०९.११७.११५.११६} \{११४.१०१.११२.११४.१११.१००.११७.९९.१०१} \{११६.१०४.१०१} \{९७.९९.९९.१११.१०९.११२.९७.११०.१२१.१०५.११०.१०३}\{९२.११०}      \{९९.१११.११२.१२१.११४.१०५.१०३.१०४.११६} \{११०.१११.११६.१०५.९९.१०१}, \{११६.१०४.१०५.११५} \{१०८.१०५.११५.११६} \{१११.१०२} \{९९.१११.११०.१००.१०५.११६.१०५.१११.११०.११५}, \{९७.११०.१००} \{११६.१०४.१०१} \{१०२.१११.१०८.१०८.१११.११९.१०५.११०.१०३} \{१००.१०५.११५.९९.१०८.९७.१०५.१०९.१०१.११४}\{९२.११०}      \{१०५.११०} \{११६.१०४.१०१} \{१००.१११.९९.११७.१०९.१०१.११०.११६.९७.११६.१०५.१११.११०} \{९७.११०.१००}/\{१११.११४} \{१११.११६.१०४.१०१.११४} \{१०९.९७.११६.१०१.११४.१०५.९७.१०८.११५} \{११२.११४.१११.११८.१०५.१००.१०१.१००} \{११९.१०५.११६.१०४} \{११६.१०४.१०१}\{९२.११०}      \{१००.१०५.११५.११६.११४.१०५.९८.११७.११६.१०५.१११.११०}.\{९२.११०}   ३. \{७८.९७.१०९.१०१.११५} \{१११.१०२} \{११६.१०४.१०१} \{९९.१११.११२.१२१.११४.१०५.१०३.१०४.११६} \{१०४.१११.१०८.१००.१०१.११४.११५} \{१०९.११७.११५.११६} \{११०.१११.११६} \{९८.१०१} \{११७.११५.१०१.१००} \{११६.१११} \{१०१.११०.१००.१११.११४.११५.१०१} \{१११.११४} \{११२.११४.१११.१०९.१११.११६.१०१}\{९२.११०}      \{११२.११४.१११.१००.११७.९९.११६.११५} \{१००.१०१.११४.१०५.११८.१०१.१००} \{१०२.११४.१११.१०९} \{११६.१०४.१०५.११५} \{११५.१११.१०२.११६.११९.९७.११४.१०१} \{११९.१०५.११६.१०४.१११.११७.११६} \{११२.११४.१०५.१११.११४} \{११९.११४.१०५.११६.११६.१०१.११०} \{११२.१०१.११४.१०९.१०५.११५.११५.१०५.१११.११०}\{९२.११०}      \{१०२.११४.१११.१०९} \{११६.१०४.१०१} \{९९.१११.११२.१२१.११४.१०५.१०३.१०४.११६} \{१०४.१११.१०८.१००.१०१.११४.११५}.\{९२.११०}   ४. \{८४.१०४.१०१} \{११४.१०५.१०३.१०४.११६} \{११६.१११} \{१००.१०५.११५.११६.११४.१०५.९८.११७.११६.१०१} \{११६.१०४.१०५.११५} \{११५.१११.१०२.११६.११९.९७.११४.१०१} \{१११.११४} \{११६.१११} \{११७.११५.१०१} \{१०५.११६} \{१०२.१११.११४} \{९७.११०.१२१} \{११२.११७.११४.११२.१११.११५.१०१} \{१००.१११.१०१.११५}\{९२.११०}      \{११०.१११.११६} \{१०३.१०५.११८.१०१} \{१२१.१११.११७} \{११६.१०४.१०१} \{११४.१०५.१०३.१०४.११६} \{११६.१११} \{११७.११५.१०१} \{८३.१०१.११४.११८.१०५.९९.१०१.१०९.९७.११४.१०७.११५} (\{११५.१०९}) \{१११.११४} \{८४.११४.९७.१००.१०१.१०९.९७.११४.१०७.११५} (\{११६.१०९}) \{१११.१०२}\{९२.११०}      \{११६.१०४.१०१} \{९९.१११.११२.१२१.११४.१०५.१०३.१०४.११६} \{१०४.१११.१०८.१००.१०१.११४.११५}.  \{८५.११५.१०१} \{१११.१०२} \{११६.१०४.१०१.१०९} \{१०५.११५} \{९९.१११.११८.१०१.११४.१०१.१००} \{९८.१२१} \{११५.१०१.११२.९७.११४.९७.११६.१०१} \{९७.१०३.११४.१०१.१०१.१०९.१०१.११०.११६}\{९२.११०}      \{११९.१०५.११६.१०४} \{११६.१०४.१०१} \{९९.१११.११२.१२१.११४.१०५.१०३.१०४.११६} \{१०४.१११.१०८.१००.१०१.११४.११५}.\{९२.११०}   ५. \{७३.१०२} \{९७.११०.१२१} \{१०२.१०५.१०८.१०१.११५} \{९७.११४.१०१} \{१०९.१११.१००.१०५.१०२.१०५.१०१.१००}, \{१२१.१११.११७} \{१०९.११७.११५.११६} \{९९.९७.११७.११५.१०१} \{११६.१०४.१०१} \{१०९.१११.१००.१०५.१०२.१०५.१०१.१००} \{१०२.१०५.१०८.१०१.११५} \{११६.१११} \{९९.९७.११४.११४.१२१}\{९२.११०}      \{११२.११४.१११.१०९.१०५.११०.१०१.११०.११६} \{११०.१११.११६.१०५.९९.१०१.११५} \{११५.११६.९७.११६.१०५.११०.१०३} \{११६.१०४.९७.११६} \{१२१.१११.११७} \{९९.१०४.९७.११०.१०३.१०१.१००} \{११६.१०४.१०१} \{१०२.१०५.१०८.१०१.११५} \{९७.११०.१००} \{११६.१०४.१०१} \{१००.९७.११६.१०१} \{१११.१०२}\{९२.११०}      \{९७.११०.१२१} \{९९.१०४.९७.११०.१०३.१०१}.\{९२.११०}\{९२.११०}\{६८.१०५.११५.९९.१०८.९७.१०५.१०९.१०१.११४}\{९२.११०}\{९२.११०}\{८४.७२.७३.८३} \{८३.७९.७०.८४.८७.६५.८२.६९} \{७३.८३} \{८०.८२.७९.८६.७३.६८.६९.६८} \{६६.८९} \{८४.७२.६९} \{६७.७९.८०.८९.८२.७३.७१.७२.८४} \{७२.७९.७६.६८.६९.८२.८३} ``\{६५.८३} \{७३.८३}'' \{६५.७८.६८} \{६५.७८.८९} \{६९.८८.८०.८२.६९.८३.८३.६९.६८}\{९२.११०}\{७९.८२} \{७३.७७.८०.७६.७३.६९.६८} \{८७.६५.८२.८२.६५.७८.८४.७३.६९.८३}, \{७३.७८.६७.७६.८५.६८.७३.७८.७१}, \{६६.८५.८४} \{७८.७९.८४} \{७६.७३.७७.७३.८४.६९.६८} \{८४.७९}, \{८४.७२.६९} \{७३.७७.८०.७६.७३.६९.६८} \{८७.६५.८२.८२.६५.७८.८४.७३.६९.८३}\{९२.११०}\{७९.७०} \{७७.६९.८२.६७.७२.६५.७८.८४.६५.६६.७३.७६.७३.८४.८९} \{६५.७८.६८} \{७०.७३.८४.७८.६९.८३.८३} \{७०.७९.८२} \{६५} \{८०.६५.८२.८४.७३.६७.८५.७६.६५.८२} \{८०.८५.८२.८०.७९.८३.६९} \{६५.८२.६९} \{६८.७३.८३.६७.७६.६५.७३.७७.६९.६८}. \{७३.७८} \{७८.७९}\{९२.११०}\{६९.८६.६९.७८.८४} \{८३.७२.६५.७६.७६} \{८४.७२.६९} \{६७.७९.८०.८९.८२.७३.७१.७२.८४} \{७२.७९.७६.६८.६९.८२.८३} \{६६.६९} \{७६.७३.६५.६६.७६.६९} \{७०.७९.८२} \{६५.७८.८९} \{६८.७३.८२.६९.६७.८४}, \{७३.७८.६८.७३.८२.६९.६७.८४},\{९२.११०}\{७३.७८.६७.७३.६८.६९.७८.८४.६५.७६}, \{८३.८०.६९.६७.७३.६५.७६}, \{६९.८८.६९.७७.८०.७६.६५.८२.८९}, \{७९.८२} \{६७.७९.७८.८३.६९.८१.८५.६९.७८.८४.७३.६५.७६} \{६८.६५.७७.६५.७१.६९.८३} (\{७३.७८.६७.७६.८५.६८.७३.७८.७१}, \{६६.८५.८४} \{७८.७९.८४}\{९२.११०}\{७६.७३.७७.७३.८४.६९.६८} \{८४.७९}, \{८०.८२.७९.६७.८५.८२.६९.७७.६९.७८.८४} \{७९.७०} \{८३.८५.६६.८३.८४.७३.८४.८५.८४.६९} \{७१.७९.७९.६८.८३} \{७९.८२} \{८३.६९.८२.८६.७३.६७.६९.८३}; \{७६.७९.८३.८३} \{७९.७०} \{८५.८३.६९}, \{६८.६५.८४.६५},\{९२.११०}\{७९.८२} \{८०.८२.७९.७०.७३.८४.८३}; \{७९.८२} \{६६.८५.८३.७३.७८.६९.८३.८३} \{७३.७८.८४.६९.८२.८२.८५.८०.८४.७३.७९.७८}) \{७२.७९.८७.६९.८६.६९.८२} \{६७.६५.८५.८३.६९.६८} \{६५.७८.६८} \{७९.७८} \{६५.७८.८९} \{८४.७२.६९.७९.८२.८९} \{७९.७०}\{९२.११०}\{७६.७३.६५.६६.७३.७६.७३.८४.८९}, \{८७.७२.६९.८४.७२.६९.८२} \{७३.७८} \{६७.७९.७८.८४.८२.६५.६७.८४}, \{८३.८४.८२.७३.६७.८४} \{७६.७३.६५.६६.७३.७६.७३.८४.८९}, \{७९.८२} \{८४.७९.८२.८४} (\{७३.७८.६७.७६.८५.६८.७३.७८.७१}\{९२.११०}\{७८.६९.७१.७६.७३.७१.६९.७८.६७.६९} \{७९.८२} \{७९.८४.७२.६९.८२.८७.७३.८३.६९}) \{६५.८२.७३.८३.७३.७८.७१} \{७३.७८} \{६५.७८.८९} \{८७.६५.८९} \{७९.८५.८४} \{७९.७०} \{८४.७२.६९} \{८५.८३.६९} \{७९.७०} \{८४.७२.७३.८३} \{८३.७९.७०.८४.८७.६५.८२.६९},\{९२.११०}\{६९.८६.६९.७८} \{७३.७०} \{६५.६८.८६.७३.८३.६९.६८} \{७९.७०} \{८४.७२.६९} \{८०.७९.८३.८३.७३.६६.७३.७६.७३.८४.८९} \{७९.७०} \{८३.८५.६७.७२} \{६८.६५.७७.६५.७१.६९}.\{९२.११०}\{९२.११०}======================================== \{९२.११०}\{१०३.१०१.११६.१११.११२.११६}, \{१०३.१०१.११६.१११.११२.११६}_\{१०८.१११.११०.१०३}, \{९७.११०.१००} \{१०३.१०१.११६.१११.११२}_\{१०८.१११.११०.१०३}_\{१११.११०.१०८.१२१}\{९२.११०}======================================== \{९२.११०}\{९२.११०}\{६७.१११.११२.१२१.११४.१०५.१०३.१०४.११६} (\{९९}) २००२ \{८४.१११.१००.१००} \{६७}. \{७७.१०५.१०८.१०८.१०१.११४} <\{८४.१११.१००.१००}.\{७७.१०५.१०८.१०८.१०१.११४}@\{९९.१११.११७.११४.११६.१०१.११५.९७.११०}.\{९९.१११.१०९}> \{९२.११०} \{९२.११०}\{८०.१०१.११४.१०९.१०५.११५.११५.१०५.१११.११०} \{११६.१११} \{११७.११५.१०१}, \{९९.१११.११२.१२१}, \{१०९.१११.१००.१०५.१०२.१२१}, \{९७.११०.१००} \{१००.१०५.११५.११६.११४.१०५.९८.११७.११६.१०१} \{११६.१०४.१०५.११५} \{११५.१११.१०२.११६.११९.९७.११४.१०१} \{१०२.१११.११४} \{९७.११०.१२१} \{९२.११०}\{११२.११७.११४.११२.१११.११५.१०१} \{११९.१०५.११६.१०४} \{१११.११४} \{११९.१०५.११६.१०४.१११.११७.११६} \{१०२.१०१.१०१} \{१०५.११५} \{१०४.१०१.११४.१०१.९८.१२१} \{१०३.११४.९७.११०.११६.१०१.१००}, \{११२.११४.१११.११८.१०५.१००.१०१.१००} \{११६.१०४.९७.११६} \{११६.१०४.१०१} \{९७.९८.१११.११८.१०१} \{९२.११०}\{९९.१११.११२.१२१.११४.१०५.१०३.१०४.११६} \{११०.१११.११६.१०५.९९.१०१} \{९७.११०.१००} \{११६.१०४.१०५.११५} \{११२.१०१.११४.१०९.१०५.११५.११५.१०५.१११.११०} \{११०.१११.११६.१०५.९९.१०१} \{९७.११२.११२.१०१.९७.११४} \{१०५.११०} \{९७.१०८.१०८} \{९९.१११.११२.१०५.१०१.११५}. \{९२.११०} \{९२.११६} \{९२.११०}\{८४.७२.६९} \{८३.७९.७०.८४.८७.६५.८२.६९} \{७३.८३} \{८०.८२.७९.८६.७३.६८.६९.६८} \"\{६५.८३} \{७३.८३}\" \{६५.७८.६८} \{८४.७२.६९} \{६५.८५.८४.७२.७९.८२} \{६८.७३.८३.६७.७६.६५.७३.७७.८३} \{६५.७६.७६} \{८७.६५.८२.८२.६५.७८.८४.७३.६९.८३}\{९२.११०}\{८७.७३.८४.७२} \{८२.६९.७१.६५.८२.६८} \{८४.७९} \{८४.७२.७३.८३} \{८३.७९.७०.८४.८७.६५.८२.६९} \{७३.७८.६७.७६.८५.६८.७३.७८.७१} \{६५.७६.७६} \{७३.७७.८०.७६.७३.६९.६८} \{८७.६५.८२.८२.६५.७८.८४.७३.६९.८३} \{७९.७०}\{९२.११०}\{७७.६९.८२.६७.७२.६५.७८.८४.६५.६६.७३.७६.७३.८४.८९} \{६५.७८.६८} \{७०.७३.८४.७८.६९.८३.८३}. \{७३.७८} \{७८.७९} \{६९.८६.६९.७८.८४} \{८३.७२.६५.७६.७६} \{८४.७२.६९} \{६५.८५.८४.७२.७९.८२} \{६६.६९} \{७६.७३.६५.६६.७६.६९} \{७०.७९.८२}\{९२.११०}\{६५.७८.८९} \{८३.८०.६९.६७.७३.६५.७६}, \{६८.७३.८२.६९.६७.८४}, \{७३.७८.६८.७३.८२.६९.६७.८४}, \{७९.८२} \{६७.७९.७८.८३.६९.८१.८५.६९.७८.८४.७३.६५.७६} \{६८.६५.७७.६५.७१.६९.८३} \{७९.८२} \{६५.७८.८९} \{६८.६५.७७.६५.७१.६९.८३}\{९२.११०}\{८७.७२.६५.८४.८३.७९.६९.८६.६९.८२} \{८२.६९.८३.८५.७६.८४.७३.७८.७१} \{७०.८२.७९.७७} \{७६.७९.८३.८३} \{७९.७०} \{८५.८३.६९}, \{६८.६५.८४.६५} \{७९.८२} \{८०.८२.७९.७०.७३.८४.८३}, \{८७.७२.६९.८४.७२.६९.८२} \{७३.७८} \{६५.७८}\{९२.११०}\{६५.६७.८४.७३.७९.७८} \{७९.७०} \{६७.७९.७८.८४.८२.६५.६७.८४}, \{७८.६९.७१.७६.७३.७१.६९.७८.६७.६९} \{७९.८२} \{७९.८४.७२.६९.८२} \{८४.७९.८२.८४.७३.७९.८५.८३} \{६५.६७.८४.७३.७९.७८}, \{६५.८२.७३.८३.७३.७८.७१} \{७९.८५.८४} \{७९.७०}\{९२.११०}\{७९.८२} \{७३.७८} \{६७.७९.७८.७८.६९.६७.८४.७३.७९.७८} \{८७.७३.८४.७२} \{८४.७२.६९} \{८५.८३.६९} \{७९.८२} \{८०.६९.८२.७०.७९.८२.७७.६५.७८.६७.६९} \{७९.७०} \{८४.७२.७३.८३} \{८३.७९.७०.८४.८७.६५.८२.६९}.\{९२.११०}\{९२.११०}\{८३.११२.१११.११०.११५.१११.११४.१०१.१००} \{१०५.११०} \{११२.९७.११४.११६} \{९८.१२१} \{११६.१०४.१०१} \{६८.१०१.१०२.१०१.११०.११५.१०१} \{६५.१००.११८.९७.११०.९९.१०१.१००} \{८२.१०१.११५.१०१.९७.११४.९९.१०४} \{८०.११४.१११.१०६.१०१.९९.११६.११५}\{९२.११०}\{६५.१०३.१०१.११०.९९.१२१} (\{६८.६५.८२.८०.६५}) \{९७.११०.१००} \{६५.१०५.११४} \{७०.१११.११४.९९.१०१} \{८२.१०१.११५.१०१.९७.११४.९९.१०४} \{७६.९७.९८.१११.११४.९७.११६.१११.११४.१२१}, \{६५.१०५.११४} \{७०.१११.११४.९९.१०१}\{९२.११०}\{७७.९७.११६.१०१.११४.१०५.१०१.१०८} \{६७.१११.१०९.१०९.९७.११०.१००}, \{८५.८३.६५.७०}, \{११७.११०.१००.१०१.११४} \{९७.१०३.११४.१०१.१०१.१०९.१०१.११०.११६} \{११०.११७.१०९.९८.१०१.११४} \{७०}३९५०२-९९-१-०५१२.\{९२.११०}\{९२.११०}        *       *       *       *       *       *       * \{९२.११०}\{९२.११०}\{६७.१११.११२.१२१.११४.१०५.१०३.१०४.११६} (\{९९}) २००० \{८४.१०४.१०१} \{७८.१०१.११६.६६.८३.६८} \{७०.१११.११७.११०.१००.९७.११६.१०५.१११.११०}, \{७३.११०.९९}.\{९२.११०}\{६५.१०८.१०८} \{११४.१०५.१०३.१०४.११६.११५} \{११४.१०१.११५.१०१.११४.११८.१०१.१००}.\{९२.११०}\{९२.११०}\{८४.१०४.१०५.११५} \{९९.१११.१००.१०१} \{१०५.११५} \{१००.१०१.११४.१०५.११८.१०१.१००} \{१०२.११४.१११.१०९} \{११५.१११.१०२.११६.११९.९७.११४.१०१} \{९९.१११.११०.११६.११४.१०५.९८.११७.११६.१०१.१००} \{११६.१११} \{८४.१०४.१०१} \{७८.१०१.११६.६६.८३.६८} \{७०.१११.११७.११०.१००.९७.११६.१०५.१११.११०}\{९२.११०}\{९८.१२१} \{६८.१०५.१०१.११६.१०१.११४} \{६६.९७.११४.१११.११०} \{९७.११०.१००} \{८४.१०४.१११.१०९.९७.११५} \{७५.१०८.९७.११७.११५.११०.१०१.११४}.\{९२.११०}\{९२.११०}\{८२.१०१.१००.१०५.११५.११६.११४.१०५.९८.११७.११६.१०५.१११.११०} \{९७.११०.१००} \{११७.११५.१०१} \{१०५.११०} \{११५.१११.११७.११४.९९.१०१} \{९७.११०.१००} \{९८.१०५.११०.९७.११४.१२१} \{१०२.१११.११४.१०९.११५}, \{११९.१०५.११६.१०४} \{१११.११४} \{११९.१०५.११६.१०४.१११.११७.११६}\{९२.११०}\{१०९.१११.१००.१०५.१०२.१०५.९९.९७.११६.१०५.१११.११०}, \{९७.११४.१०१} \{११२.१०१.११४.१०९.१०५.११६.११६.१०१.१००} \{११२.११४.१११.११८.१०५.१००.१०१.१००} \{११६.१०४.९७.११६} \{११६.१०४.१०१} \{१०२.१११.१०८.१०८.१११.११९.१०५.११०.१०३} \{९९.१११.११०.१००.१०५.११६.१०५.१११.११०.११५}\{९२.११०}\{९७.११४.१०१} \{१०९.१०१.११६}:\{९२.११०} १. \{८२.१०१.१००.१०५.११५.११६.११४.१०५.९८.११७.११६.१०५.१११.११०.११५} \{१११.१०२} \{११५.१११.११७.११४.९९.१०१} \{९९.१११.१००.१०१} \{१०९.११७.११५.११६} \{११४.१०१.११६.९७.१०५.११०} \{११६.१०४.१०१} \{९७.९८.१११.११८.१०१} \{९९.१११.११२.१२१.११४.१०५.१०३.१०४.११६}\{९२.११०}    \{११०.१११.११६.१०५.९९.१०१}, \{११६.१०४.१०५.११५} \{१०८.१०५.११५.११६} \{१११.१०२} \{९९.१११.११०.१००.१०५.११६.१०५.१११.११०.११५} \{९७.११०.१००} \{११६.१०४.१०१} \{१०२.१११.१०८.१०८.१११.११९.१०५.११०.१०३} \{१००.१०५.११५.९९.१०८.९७.१०५.१०९.१०१.११४}.\{९२.११०} २. \{८२.१०१.१००.१०५.११५.११६.११४.१०५.९८.११७.११६.१०५.१११.११०.११५} \{१०५.११०} \{९८.१०५.११०.९७.११४.१२१} \{१०२.१११.११४.१०९} \{१०९.११७.११५.११६} \{११४.१०१.११२.११४.१११.१००.११७.९९.१०१} \{११६.१०४.१०१} \{९७.९८.१११.११८.१०१} \{९९.१११.११२.१२१.११४.१०५.१०३.१०४.११६}\{९२.११०}    \{११०.१११.११६.१०५.९९.१०१}, \{११६.१०४.१०५.११५} \{१०८.१०५.११५.११६} \{१११.१०२} \{९९.१११.११०.१००.१०५.११६.१०५.१११.११०.११५} \{९७.११०.१००} \{११६.१०४.१०१} \{१०२.१११.१०८.१०८.१११.११९.१०५.११०.१०३} \{१००.१०५.११५.९९.१०८.९७.१०५.१०९.१०१.११४} \{१०५.११०} \{११६.१०४.१०१}\{९२.११०}    \{१००.१११.९९.११७.१०९.१०१.११०.११६.९७.११६.१०५.१११.११०} \{९७.११०.१००}/\{१११.११४} \{१११.११६.१०४.१०१.११४} \{१०९.९७.११६.१०१.११४.१०५.९७.१०८.११५} \{११२.११४.१११.११८.१०५.१००.१०१.१००} \{११९.१०५.११६.१०४} \{११६.१०४.१०१} \{१००.१०५.११५.११६.११४.१०५.९८.११७.११६.१०५.१११.११०}.\{९२.११०}\{९२.११०}\{८४.७२.७३.८३} \{८३.७९.७०.८४.८७.६५.८२.६९} \{७३.८३} \{८०.८२.७९.८६.७३.६८.६९.६८} \{६६.८९} \{८४.७२.६९} \{७८.६९.८४.६६.८३.६८} \{७०.७९.८५.७८.६८.६५.८४.७३.७९.७८}, \{७३.७८.६७}. \{६५.७८.६८} \{६७.७९.७८.८४.८२.७३.६६.८५.८४.७९.८२.८३}\{९२.११०}``\{६५.८३} \{७३.८३}'' \{६५.७८.६८} \{६५.७८.८९} \{६९.८८.८०.८२.६९.८३.८३} \{७९.८२} \{७३.७७.८०.७६.७३.६९.६८} \{८७.६५.८२.८२.६५.७८.८४.७३.६९.८३}, \{७३.७८.६७.७६.८५.६८.७३.७८.७१}, \{६६.८५.८४} \{७८.७९.८४} \{७६.७३.७७.७३.८४.६९.६८}\{९२.११०}\{८४.७९}, \{८४.७२.६९} \{७३.७७.८०.७६.७३.६९.६८} \{८७.६५.८२.८२.६५.७८.८४.७३.६९.८३} \{७९.७०} \{७७.६९.८२.६७.७२.६५.७८.८४.६५.६६.७३.७६.७३.८४.८९} \{६५.७८.६८} \{७०.७३.८४.७८.६९.८३.८३} \{७०.७९.८२} \{६५} \{८०.६५.८२.८४.७३.६७.८५.७६.६५.८२}\{९२.११०}\{८०.८५.८२.८०.७९.८३.६९} \{६५.८२.६९} \{६८.७३.८३.६७.७६.६५.७३.७७.६९.६८}.  \{७३.७८} \{७८.७९} \{६९.८६.६९.७८.८४} \{८३.७२.६५.७६.७६} \{८४.७२.६९} \{७०.७९.८५.७८.६८.६५.८४.७३.७९.७८} \{७९.८२} \{६७.७९.७८.८४.८२.७३.६६.८५.८४.७९.८२.८३}\{९२.११०}\{६६.६९} \{७६.७३.६५.६६.७६.६९} \{७०.७९.८२} \{६५.७८.८९} \{६८.७३.८२.६९.६७.८४}, \{७३.७८.६८.७३.८२.६९.६७.८४}, \{७३.७८.६७.७३.६८.६९.७८.८४.६५.७६}, \{८३.८०.६९.६७.७३.६५.७६}, \{६९.८८.६९.७७.८०.७६.६५.८२.८९}, \{७९.८२}\{९२.११०}\{६७.७९.७८.८३.६९.८१.८५.६९.७८.८४.७३.६५.७६} \{६८.६५.७७.६५.७१.६९.८३} (\{७३.७८.६७.७६.८५.६८.७३.७८.७१}, \{६६.८५.८४} \{७८.७९.८४} \{७६.७३.७७.७३.८४.६९.६८} \{८४.७९}, \{८०.८२.७९.६७.८५.८२.६९.७७.६९.७८.८४} \{७९.७०}\{९२.११०}\{८३.८५.६६.८३.८४.७३.८४.८५.८४.६९} \{७१.७९.७९.६८.८३} \{७९.८२} \{८३.६९.८२.८६.७३.६७.६९.८३}; \{७६.७९.८३.८३} \{७९.७०} \{८५.८३.६९}, \{६८.६५.८४.६५}, \{७९.८२} \{८०.८२.७९.७०.७३.८४.८३}; \{७९.८२} \{६६.८५.८३.७३.७८.६९.८३.८३}\{९२.११०}\{७३.७८.८४.६९.८२.८२.८५.८०.८४.७३.७९.७८}) \{७२.७९.८७.६९.८६.६९.८२} \{६७.६५.८५.८३.६९.६८} \{६५.७८.६८} \{७९.७८} \{६५.७८.८९} \{८४.७२.६९.७९.८२.८९} \{७९.७०} \{७६.७३.६५.६६.७३.७६.७३.८४.८९}, \{८७.७२.६९.८४.७२.६९.८२} \{७३.७८}\{९२.११०}\{६७.७९.७८.८४.८२.६५.६७.८४}, \{८३.८४.८२.७३.६७.८४} \{७६.७३.६५.६६.७३.७६.७३.८४.८९}, \{७९.८२} \{८४.७९.८२.८४} (\{७३.७८.६७.७६.८५.६८.७३.७८.७१} \{७८.६९.७१.७६.७३.७१.६९.७८.६७.६९} \{७९.८२} \{७९.८४.७२.६९.८२.८७.७३.८३.६९})\{९२.११०}\{६५.८२.७३.८३.७३.७८.७१} \{७३.७८} \{६५.७८.८९} \{८७.६५.८९} \{७९.८५.८४} \{७९.७०} \{८४.७२.६९} \{८५.८३.६९} \{७९.७०} \{८४.७२.७३.८३} \{८३.७९.७०.८४.८७.६५.८२.६९}, \{६९.८६.६९.७८} \{७३.७०} \{६५.६८.८६.७३.८३.६९.६८} \{७९.७०} \{८४.७२.६९}\{९२.११०}\{८०.७९.८३.८३.७३.६६.७३.७६.७३.८४.८९} \{७९.७०} \{८३.८५.६७.७२} \{६८.६५.७७.६५.७१.६९}.\{९२.११०}\{९२.११०}\{९२.११०}===============================================================\{९२.११०}\{१०३.१००.११६.१११.९७}: \{६७.१११.११०.११८.१०१.११४.११६.१०५.११०.१०३} \{९८.१०१.११६.११९.१०१.१०१.११०} \{७३.६९.६९.६९} \{१०२.१०८.१११.९७.११६.१०५.११०.१०३} \{११२.१११.१०५.११०.११६} \{११०.११७.१०९.९८.१०१.११४.११५} \{९७.११०.१००} \{६५.८३.६७.७३.७३}\{९२.११०}===============================================================\{९२.११०}\{९२.११०}\{८४.१०४.१०१} \{९७.११७.११६.१०४.१११.११४} \{१११.१०२} \{११६.१०४.१०५.११५} \{११५.१११.१०२.११६.११९.९७.११४.१०१} \{१०५.११५} \{६८.९७.११८.१०५.१००} \{७७}. \{७१.९७.१२१}.\{९२.११०}\{९२.११०}\{६७.१११.११२.१२१.११४.१०५.१०३.१०४.११६} (\{६७}) १९९७, १९९८, १९९९, २०००, २००१ \{९८.१२१} \{७६.११७.९९.१०१.११०.११६} \{८४.१०१.९९.१०४.११०.१११.१०८.१११.१०३.१०५.१०१.११५}\{९२.११०}\{६५.१०८.१०८} \{८२.१०५.१०३.१०४.११६.११५} \{८२.१०१.११५.१०१.११४.११८.१०१.१००}\{९२.११०}\{९२.११०}\{८०.१०१.११४.१०९.१०५.११५.११५.१०५.१११.११०} \{११६.१११} \{११७.११५.१०१}, \{९९.१११.११२.१२१}, \{१०९.१११.१००.१०५.१०२.१२१}, \{९७.११०.१००} \{१००.१०५.११५.११६.११४.१०५.९८.११७.११६.१०१} \{११६.१०४.१०५.११५} \{११५.१११.१०२.११६.११९.९७.११४.१०१} \{९७.११०.१००}\{९२.११०}\{१०५.११६.११५} \{१००.१११.९९.११७.१०९.१०१.११०.११६.९७.११६.१०५.१११.११०} \{१०२.१११.११४} \{९७.११०.१२१} \{११२.११७.११४.११२.१११.११५.१०१} \{९७.११०.१००} \{११९.१०५.११६.१०४.१११.११७.११६} \{१०२.१०१.१०१} \{१०५.११५} \{१०४.१०१.११४.१०१.९८.१२१}\{९२.११०}\{१०३.११४.९७.११०.११६.१०१.१००}, \{११२.११४.१११.११८.१०५.१००.१०१.१००} \{११६.१०४.९७.११६} \{११६.१०४.१०१} \{९७.९८.१११.११८.१०१} \{९९.१११.११२.१२१.११४.१०५.१०३.१०४.११६} \{११०.१११.११६.१०५.९९.१०१} \{९७.११२.११२.१०१.९७.११४} \{१०५.११०} \{९७.१०८.१०८}\{९२.११०}\{९९.१११.११२.१०५.१०१.११५} \{९७.११०.१००} \{११६.१०४.९७.११६} \{९८.१११.११६.१०४} \{११६.१०४.९७.११६} \{११६.१०४.१०१} \{९९.१११.११२.१२१.११४.१०५.१०३.१०४.११६} \{११०.१११.११६.१०५.९९.१०१} \{९७.११०.१००} \{११६.१०४.१०५.११५}\{९२.११०}\{११२.१०१.११४.१०९.१०५.११५.११५.१०५.१११.११०} \{११०.१११.११६.१०५.९९.१०१} \{९७.११०.१००} \{११९.९७.११४.११४.९७.११०.११६.१२१} \{१००.१०५.११५.९९.१०८.९७.१०५.१०९.१०१.११४} \{९७.११२.११२.१०१.९७.११४} \{१०५.११०} \{११५.११७.११२.११२.१११.११४.११६.१०५.११०.१०३}\{९२.११०}\{१००.१११.९९.११७.१०९.१०१.११०.११६.९७.११६.१०५.१११.११०}, \{९७.११०.१००} \{११६.१०४.९७.११६} \{११६.१०४.१०१} \{११०.९७.१०९.१०१} \{१११.१०२} \{७६.११७.९९.१०१.११०.११६} \{१११.११४} \{९७.११०.१२१} \{१११.१०२} \{१०५.११६.११५} \{१०१.११०.११६.१०५.११६.१०५.१०१.११५}\{९२.११०}\{११०.१११.११६} \{९८.१०१} \{११७.११५.१०१.१००} \{१०५.११०} \{९७.१००.११८.१०१.११४.११६.१०५.११५.१०५.११०.१०३} \{१११.११४} \{११२.११७.९८.१०८.१०५.९९.१०५.११६.१२१} \{११२.१०१.११४.११६.९७.१०५.११०.१०५.११०.१०३} \{११६.१११}\{९२.११०}\{१००.१०५.११५.११६.११४.१०५.९८.११७.११६.१०५.१११.११०} \{१११.१०२} \{११६.१०४.१०१} \{११५.१११.१०२.११६.११९.९७.११४.१०१} \{११९.१०५.११६.१०४.१११.११७.११६} \{११५.११२.१०१.९९.१०५.१०२.१०५.९९}, \{११९.११४.१०५.११६.११६.१०१.११०} \{११२.११४.१०५.१११.११४}\{९२.११०}\{११२.१०१.११४.१०९.१०५.११५.११५.१०५.१११.११०}.\{९२.११०}\{९२.११०}\{७६.८५.६७.६९.७८.८४} \{६८.७३.८३.६७.७६.६५.७३.७७.८३} \{६५.७६.७६} \{८७.६५.८२.८२.६५.७८.८४.७३.६९.८३} \{८७.७३.८४.७२} \{८२.६९.७१.६५.८२.६८} \{८४.७९} \{८४.७२.७३.८३} \{८३.७९.७०.८४.८७.६५.८२.६९},\{९२.११०}\{७३.७८.६७.७६.८५.६८.७३.७८.७१} \{६५.७६.७६} \{७३.७७.८०.७६.७३.६९.६८} \{८७.६५.८२.८२.६५.७८.८४.७३.६९.८३} \{७९.७०} \{७७.६९.८२.६७.७२.६५.७८.८४.६५.६६.७३.७६.७३.८४.८९} \{६५.७८.६८} \{७०.७३.८४.७८.६९.८३.८३}.\{९२.११०}\{७३.७८} \{७८.७९} \{६९.८६.६९.७८.८४} \{८३.७२.६५.७६.७६} \{७६.८५.६७.६९.७८.८४} \{७९.८२} \{६५.७८.८९} \{७९.७०} \{७३.८४.८३} \{६९.७८.८४.७३.८४.७३.६९.८३} \{६६.६९} \{७६.७३.६५.६६.७६.६९} \{७०.७९.८२} \{६५.७८.८९}\{९२.११०}\{८३.८०.६९.६७.७३.६५.७६}, \{७३.७८.६८.७३.८२.६९.६७.८४} \{७९.८२} \{६७.७९.७८.८३.६९.८१.८५.६९.७८.८४.७३.६५.७६} \{६८.६५.७७.६५.७१.६९.८३} \{७९.८२} \{६५.७८.८९} \{६८.६५.७७.६५.७१.६९.८३}\{९२.११०}\{८७.७२.६५.८४.८३.७९.६९.८६.६९.८२} \{८२.६९.८३.८५.७६.८४.७३.७८.७१} \{७०.८२.७९.७७} \{७६.७९.८३.८३} \{७९.७०} \{८५.८३.६९}, \{६८.६५.८४.६५} \{७९.८२} \{८०.८२.७९.७०.७३.८४.८३}, \{८७.७२.६९.८४.७२.६९.८२}\{९२.११०}\{७३.७८} \{६५.७८} \{६५.६७.८४.७३.७९.७८} \{७९.७०} \{६७.७९.७८.८४.८२.६५.६७.८४}, \{७८.६९.७१.७६.७३.७१.६९.७८.६७.६९} \{७९.८२} \{७९.८४.७२.६९.८२} \{८४.७९.८२.८४.७३.७९.८५.८३} \{६५.६७.८४.७३.७९.७८},\{९२.११०}\{६५.८२.७३.८३.७३.७८.७१} \{७९.८५.८४} \{७९.७०} \{७९.८२} \{७३.७८} \{६७.७९.७८.७८.६९.६७.८४.७३.७९.७८} \{८७.७३.८४.७२} \{८४.७२.६९} \{८५.८३.६९} \{७९.८२} \{८०.६९.८२.७०.७९.८२.७७.६५.७८.६७.६९} \{७९.७०}\{९२.११०}\{८४.७२.७३.८३} \{८३.७९.७०.८४.८७.६५.८२.६९}.\{९२.११०}\{९२.११०}        *       *       *       *       *       *       *\{९२.११०}\{९२.११०}\{८४.१०४.१०१} \{९७.११७.११६.१०४.१११.११४} \{१११.१०२} \{११६.१०४.१०५.११५} \{११५.१११.१०२.११६.११९.९७.११४.१०१} \{१०५.११५} \{६८.९७.११८.१०५.१००} \{७७}. \{७१.९७.१२१}.\{९२.११०}\{९२.११०}\{६७.१११.११२.१२१.११४.१०५.१०३.१०४.११६} (\{६७}) २००५ \{९८.१२१} \{६८.९७.११८.१०५.१००} \{७७}. \{७१.९७.१२१}\{९२.११०}\{६५.१०८.१०८} \{८२.१०५.१०३.१०४.११६.११५} \{८२.१०१.११५.१०१.११४.११८.१०१.१००}\{९२.११०}\{९२.११०}\{८०.१०१.११४.१०९.१०५.११५.११५.१०५.१११.११०} \{११६.१११} \{११७.११५.१०१}, \{९९.१११.११२.१२१}, \{१०९.१११.१००.१०५.१०२.१२१}, \{९७.११०.१००} \{१००.१०५.११५.११६.११४.१०५.९८.११७.११६.१०१} \{११६.१०४.१०५.११५} \{११५.१११.१०२.११६.११९.९७.११४.१०१} \{९७.११०.१००} \{१०५.११६.११५}\{९२.११०}\{१००.१११.९९.११७.१०९.१०१.११०.११६.९७.११६.१०५.१११.११०} \{१०२.१११.११४} \{९७.११०.१२१} \{११२.११७.११४.११२.१११.११५.१०१} \{९७.११०.१००} \{११९.१०५.११६.१०४.१११.११७.११६} \{१०२.१०१.१०१} \{१०५.११५} \{१०४.१०१.११४.१०१.९८.१२१} \{१०३.११४.९७.११०.११६.१०१.१००},\{९२.११०}\{११२.११४.१११.११८.१०५.१००.१०१.१००} \{११६.१०४.९७.११६} \{११६.१०४.१०१} \{९७.९८.१११.११८.१०१} \{९९.१११.११२.१२१.११४.१०५.१०३.१०४.११६} \{११०.१११.११६.१०५.९९.१०१} \{९७.११२.११२.१०१.९७.११४} \{१०५.११०} \{९७.१०८.१०८} \{९९.१११.११२.१०५.१०१.११५} \{९७.११०.१००} \{११६.१०४.९७.११६}\{९२.११०}\{९८.१११.११६.१०४} \{११६.१०४.९७.११६} \{११६.१०४.१०१} \{९९.१११.११२.१२१.११४.१०५.१०३.१०४.११६} \{११०.१११.११६.१०५.९९.१०१} \{९७.११०.१००} \{११६.१०४.१०५.११५} \{११२.१०१.११४.१०९.१०५.११५.११५.१०५.१११.११०} \{११०.१११.११६.१०५.९९.१०१} \{९७.११०.१००} \{११९.९७.११४.११४.९७.११०.११६.१२१}\{९२.११०}\{१००.१०५.११५.९९.१०८.९७.१०५.१०९.१०१.११४} \{९७.११२.११२.१०१.९७.११४} \{१०५.११०} \{११५.११७.११२.११२.१११.११४.११६.१०५.११०.१०३} \{१००.१११.९९.११७.१०९.१०१.११०.११६.९७.११६.१०५.१११.११०}, \{९७.११०.१००} \{११६.१०४.९७.११६} \{११६.१०४.१०१} \{११०.९७.१०९.१०१} \{१११.१०२}\{९२.११०}\{११६.१०४.१०१} \{९७.११७.११६.१०४.१११.११४} \{१११.११४} \{९७.११०.१२१} \{१११.१०२} \{१०४.१०५.११५} \{९९.११७.११४.११४.१०१.११०.११६} \{१११.११४} \{१०२.१११.११४.१०९.१०१.११४} \{१०१.१०९.११२.१०८.१११.१२१.१०१.११४.११५} \{११०.१११.११६} \{९८.१०१} \{११७.११५.१०१.१००} \{१०५.११०}\{९२.११०}\{९७.१००.११८.१०१.११४.११६.१०५.११५.१०५.११०.१०३} \{१११.११४} \{११२.११७.९८.१०८.१०५.९९.१०५.११६.१२१} \{११२.१०१.११४.११६.९७.१०५.११०.१०५.११०.१०३} \{११६.१११} \{१००.१०५.११५.११६.११४.१०५.९८.११७.११६.१०५.१११.११०} \{१११.१०२} \{११६.१०४.१०१} \{११५.१११.१०२.११६.११९.९७.११४.१०१}\{९२.११०}\{११९.१०५.११६.१०४.१११.११७.११६} \{११५.११२.१०१.९९.१०५.१०२.१०५.९९}, \{११९.११४.१०५.११६.११६.१०१.११०} \{११२.११४.१०५.१११.११४} \{११२.१०१.११४.१०९.१०५.११५.११५.१०५.१११.११०}.\{९२.११०}\{९२.११०}\{८४.७२.६९} \{६५.८५.८४.७२.७९.८२} \{६८.७३.८३.६७.७६.६५.७३.७७.८३} \{६५.७६.७६} \{८७.६५.८२.८२.६५.७८.८४.७३.६९.८३} \{८७.७३.८४.७२} \{८२.६९.७१.६५.८२.६८} \{८४.७९} \{८४.७२.७३.८३} \{८३.७९.७०.८४.८७.६५.८२.६९},\{९२.११०}\{७३.७८.६७.७६.८५.६८.७३.७८.७१} \{६५.७६.७६} \{७३.७७.८०.७६.७३.६९.६८} \{८७.६५.८२.८२.६५.७८.८४.७३.६९.८३} \{७९.७०} \{७७.६९.८२.६७.७२.६५.७८.८४.६५.६६.७३.७६.७३.८४.८९} \{६५.७८.६८} \{७०.७३.८४.७८.६९.८३.८३}.  \{७३.७८}\{९२.११०}\{७८.७९} \{६९.८६.६९.७८.८४} \{८३.७२.६५.७६.७६} \{८४.७२.६९} \{६५.८५.८४.७२.७९.८२} \{७९.८२} \{६५.७८.८९} \{७९.७०} \{७२.७३.८३} \{६७.८५.८२.८२.६९.७८.८४} \{७९.८२} \{७०.७९.८२.७७.६९.८२} \{६९.७७.८०.७६.७९.८९.६९.८२.८३} \{६६.६९}\{९२.११०}\{७६.७३.६५.६६.७६.६९} \{७०.७९.८२} \{६५.७८.८९} \{८३.८०.६९.६७.७३.६५.७६}, \{७३.७८.६८.७३.८२.६९.६७.८४} \{७९.८२} \{६७.७९.७८.८३.६९.८१.८५.६९.७८.८४.७३.६५.७६} \{६८.६५.७७.६५.७१.६९.८३} \{७९.८२} \{६५.७८.८९}\{९२.११०}\{६८.६५.७७.६५.७१.६९.८३} \{८७.७२.६५.८४.८३.७९.६९.८६.६९.८२} \{८२.६९.८३.८५.७६.८४.७३.७८.७१} \{७०.८२.७९.७७} \{७६.७९.८३.८३} \{७९.७०} \{८५.८३.६९}, \{६८.६५.८४.६५} \{७९.८२} \{८०.८२.७९.७०.७३.८४.८३},\{९२.११०}\{८७.७२.६९.८४.७२.६९.८२} \{७३.७८} \{६५.७८} \{६५.६७.८४.७३.७९.७८} \{७९.७०} \{६७.७९.७८.८४.८२.६५.६७.८४}, \{७८.६९.७१.७६.७३.७१.६९.७८.६७.६९} \{७९.८२} \{७९.८४.७२.६९.८२} \{८४.७९.८२.८४.७३.७९.८५.८३} \{६५.६७.८४.७३.७९.७८},\{९२.११०}\{६५.८२.७३.८३.७३.७८.७१} \{७९.८५.८४} \{७९.७०} \{७९.८२} \{७३.७८} \{६७.७९.७८.७८.६९.६७.८४.७३.७९.७८} \{८७.७३.८४.७२} \{८४.७२.६९} \{८५.८३.६९} \{७९.८२} \{८०.६९.८२.७०.७९.८२.७७.६५.७८.६७.६९} \{७९.७०} \{८४.७२.७३.८३}\{९२.११०}\{८३.७९.७०.८४.८७.६५.८२.६९}.\{९२.११०}\{९२.११०}        *       *       *       *       *       *       *\{९२.११०}\{९२.११०}\{८४.१०४.१०१} \{९७.११७.११६.१०४.१११.११४} \{१११.१०२} \{११६.१०४.१०५.११५} \{११५.१११.१०२.११६.११९.९७.११४.१०१} \{१०५.११५} \{६८.९७.११८.१०५.१००} \{७७}. \{७१.९७.१२१}.\{९२.११०}\{९२.११०}\{६७.१११.११२.१२१.११४.१०५.१०३.१०४.११६} (\{६७}) २००४ \{९८.१२१} \{६८.९७.११८.१०५.१००} \{७७}. \{७१.९७.१२१}.\{९२.११०}\{६५.१०८.१०८} \{८२.१०५.१०३.१०४.११६.११५} \{८२.१०१.११५.१०१.११४.११८.१०१.१००}\{९२.११०}\{६६.९७.११५.१०१.१००} \{१११.११०} \{१०९.९७.११६.१०१.११४.१०५.९७.१०८} \{१०५.११०} \{११६.१०४.१०१} \{११४.१०१.११५.११६} \{१११.१०२} /\{११०.१०१.११६.१०८.१०५.९८}/\{१०२.११२}/\{१०३.१००.१११.११६.९७}.\{११६.९७.११४}.\{१०३.१२२},\{९२.११०}\{११९.१०४.१०५.९९.१०४} \{१०५.११५} \{९९.१११.११२.१२१.११४.१०५.१०३.१०४.११६} (\{६७}) १९९८, २००० \{९८.१२१} \{७६.११७.९९.१०१.११०.११६} \{८४.१०१.९९.१०४.११०.१११.१०८.१११.१०३.१०५.१०१.११५}.\{९२.११०}\{९२.११०}\{८०.१०१.११४.१०९.१०५.११५.११५.१०५.१११.११०} \{११६.१११} \{११७.११५.१०१}, \{९९.१११.११२.१२१}, \{१०९.१११.१००.१०५.१०२.१२१}, \{९७.११०.१००} \{१००.१०५.११५.११६.११४.१०५.९८.११७.११६.१०१} \{११६.१०४.१०५.११५} \{११५.१११.१०२.११६.११९.९७.११४.१०१} \{९७.११०.१००}\{९२.११०}\{१०५.११६.११५} \{१००.१११.९९.११७.१०९.१०१.११०.११६.९७.११६.१०५.१११.११०} \{१०२.१११.११४} \{९७.११०.१२१} \{११२.११७.११४.११२.१११.११५.१०१} \{९७.११०.१००} \{११९.१०५.११६.१०४.१११.११७.११६} \{१०२.१०१.१०१} \{१०५.११५} \{१०४.१०१.११४.१०१.९८.१२१}\{९२.११०}\{१०३.११४.९७.११०.११६.१०१.१००}, \{११२.११४.१११.११८.१०५.१००.१०१.१००} \{११६.१०४.९७.११६} \{११६.१०४.१०१} \{९७.९८.१११.११८.१०१} \{९९.१११.११२.१२१.११४.१०५.१०३.१०४.११६} \{११०.१११.११६.१०५.९९.१०१} \{९७.११२.११२.१०१.९७.११४} \{१०५.११०} \{९७.१०८.१०८}\{९२.११०}\{९९.१११.११२.१०५.१०१.११५} \{९७.११०.१००} \{११६.१०४.९७.११६} \{९८.१११.११६.१०४} \{११६.१०४.९७.११६} \{११६.१०४.१०१} \{९९.१११.११२.१२१.११४.१०५.१०३.१०४.११६} \{११०.१११.११६.१०५.९९.१०१} \{९७.११०.१००} \{११६.१०४.१०५.११५}\{९२.११०}\{११२.१०१.११४.१०९.१०५.११५.११५.१०५.१११.११०} \{११०.१११.११६.१०५.९९.१०१} \{९७.११०.१००} \{११९.९७.११४.११४.९७.११०.११६.१२१} \{१००.१०५.११५.९९.१०८.९७.१०५.१०९.१०१.११४} \{९७.११२.११२.१०१.९७.११४} \{१०५.११०} \{११५.११७.११२.११२.१११.११४.११६.१०५.११०.१०३}\{९२.११०}\{१००.१११.९९.११७.१०९.१०१.११०.११६.९७.११६.१०५.१११.११०}, \{९७.११०.१००} \{११६.१०४.९७.११६} \{११६.१०४.१०१} \{११०.९७.१०९.१०१} \{१११.१०२} \{७६.११७.९९.१०१.११०.११६} \{१११.११४} \{९७.११०.१२१} \{१११.१०२} \{१०५.११६.११५} \{१०१.११०.११६.१०५.११६.१०५.१०१.११५}\{९२.११०}\{११०.१११.११६} \{९८.१०१} \{११७.११५.१०१.१००} \{१०५.११०} \{९७.१००.११८.१०१.११४.११६.१०५.११५.१०५.११०.१०३} \{१११.११४} \{११२.११७.९८.१०८.१०५.९९.१०५.११६.१२१} \{११२.१०१.११४.११६.९७.१०५.११०.१०५.११०.१०३} \{११६.१११}\{९२.११०}\{१००.१०५.११५.११६.११४.१०५.९८.११७.११६.१०५.१११.११०} \{१११.१०२} \{११६.१०४.१०१} \{११५.१११.१०२.११६.११९.९७.११४.१०१} \{११९.१०५.११६.१०४.१११.११७.११६} \{११५.११२.१०१.९९.१०५.१०२.१०५.९९}, \{११९.११४.१०५.११६.११६.१०१.११०} \{११२.११४.१०५.१११.११४}\{९२.११०}\{११२.१०१.११४.१०९.१०५.११५.११५.१०५.१११.११०}.\{९२.११०}\{९२.११०}\{७६.८५.६७.६९.७८.८४} \{६८.७३.८३.६७.७६.६५.७३.७७.८३} \{६५.७६.७६} \{८७.६५.८२.८२.६५.७८.८४.७३.६९.८३} \{८७.७३.८४.७२} \{८२.६९.७१.६५.८२.६८} \{८४.७९} \{८४.७२.७३.८३} \{८३.७९.७०.८४.८७.६५.८२.६९},\{९२.११०}\{७३.७८.६७.७६.८५.६८.७३.७८.७१} \{६५.७६.७६} \{७३.७७.८०.७६.७३.६९.६८} \{८७.६५.८२.८२.६५.७८.८४.७३.६९.८३} \{७९.७०} \{७७.६९.८२.६७.७२.६५.७८.८४.६५.६६.७३.७६.७३.८४.८९} \{६५.७८.६८} \{७०.७३.८४.७८.६९.८३.८३}.\{९२.११०}\{७३.७८} \{७८.७९} \{६९.८६.६९.७८.८४} \{८३.७२.६५.७६.७६} \{७६.८५.६७.६९.७८.८४} \{७९.८२} \{६५.७८.८९} \{७९.७०} \{७३.८४.८३} \{६९.७८.८४.७३.८४.७३.६९.८३} \{६६.६९} \{७६.७३.६५.६६.७६.६९} \{७०.७९.८२} \{६५.७८.८९}\{९२.११०}\{८३.८०.६९.६७.७३.६५.७६}, \{७३.७८.६८.७३.८२.६९.६७.८४} \{७९.८२} \{६७.७९.७८.८३.६९.८१.८५.६९.७८.८४.७३.६५.७६} \{६८.६५.७७.६५.७१.६९.८३} \{७९.८२} \{६५.७८.८९} \{६८.६५.७७.६५.७१.६९.८३}\{९२.११०}\{८७.७२.६५.८४.८३.७९.६९.८६.६९.८२} \{८२.६९.८३.८५.७६.८४.७३.७८.७१} \{७०.८२.७९.७७} \{७६.७९.८३.८३} \{७९.७०} \{८५.८३.६९}, \{६८.६५.८४.६५} \{७९.८२} \{८०.८२.७९.७०.७३.८४.८३}, \{८७.७२.६९.८४.७२.६९.८२}\{९२.११०}\{७३.७८} \{६५.७८} \{६५.६७.८४.७३.७९.७८} \{७९.७०} \{६७.७९.७८.८४.८२.६५.६७.८४}, \{७८.६९.७१.७६.७३.७१.६९.७८.६७.६९} \{७९.८२} \{७९.८४.७२.६९.८२} \{८४.७९.८२.८४.७३.७९.८५.८३} \{६५.६७.८४.७३.७९.७८},\{९२.११०}\{६५.८२.७३.८३.७३.७८.७१} \{७९.८५.८४} \{७९.७०} \{७९.८२} \{७३.७८} \{६७.७९.७८.७८.६९.६७.८४.७३.७९.७८} \{८७.७३.८४.७२} \{८४.७२.६९} \{८५.८३.६९} \{७९.८२} \{८०.६९.८२.७०.७९.८२.७७.६५.७८.६७.६९} \{७९.७०}\{९२.११०}\{८४.७२.७३.८३} \{८३.७९.७०.८४.८७.६५.८२.६९}.\{९२.११०}\{९२.११०}\{९२.११०}=========================\{९२.११०}\{८०.९७.११४.११६.११५} \{१११.१०२} \{११६.१०४.१०१} \{१०९.९७.११६.१०४} \{१०८.१०५.९८.११४.९७.११४.१२१}\{९२.११०}=========================\{९२.११०}\{९२.११०}\{६७.१११.११२.१२१.११४.१०५.१०३.१०४.११६} (\{६७}) १९९३ \{९८.१२१} \{८३.११७.११०} \{७७.१०५.९९.११४.१११.११५.१२१.११५.११६.१०१.१०९.११५}, \{७३.११०.९९}. \{६५.१०८.१०८} \{११४.१०५.१०३.१०४.११६.११५} \{११४.१०१.११५.१०१.११४.११८.१०१.१००}.\{९२.११०}\{९२.११०}\{६८.१०१.११८.१०१.१०८.१११.११२.१०१.१००} \{९७.११६} \{८३.११७.११०.८३.१११.१०२.११६}, \{९७} \{८३.११७.११०} \{७७.१०५.९९.११४.१११.११५.१२१.११५.११६.१०१.१०९.११५}, \{७३.११०.९९}. \{९८.११७.११५.१०५.११०.१०१.११५.११५}.\{९२.११०}\{८०.१०१.११४.१०९.१०५.११५.११५.१०५.१११.११०} \{११६.१११} \{११७.११५.१०१}, \{९९.१११.११२.१२१}, \{१०९.१११.१००.१०५.१०२.१२१}, \{९७.११०.१००} \{१००.१०५.११५.११६.११४.१०५.९८.११७.११६.१०१} \{११६.१०४.१०५.११५}\{९२.११०}\{११५.१११.१०२.११६.११९.९७.११४.१०१} \{१०५.११५} \{१०२.११४.१०१.१०१.१०८.१२१} \{१०३.११४.९७.११०.११६.१०१.१००}, \{११२.११४.१११.११८.१०५.१००.१०१.१००} \{११६.१०४.९७.११६} \{११६.१०४.१०५.११५} \{११०.१११.११६.१०५.९९.१०१}\{९२.११०}\{१०५.११५} \{११२.११४.१०१.११५.१०१.११४.११८.१०१.१००}.\{९२.११०}\{९२.११०}        *       *       *       *       *       *       *\{९२.११०}\{९२.११०}\{६७.१११.११२.१२१.११४.१०५.१०३.१०४.११६} (\{६७}) १९९३ \{९८.१२१} \{८३.११७.११०} \{७७.१०५.९९.११४.१११.११५.१२१.११५.११६.१०१.१०९.११५}, \{७३.११०.९९}. \{६५.१०८.१०८} \{११४.१०५.१०३.१०४.११६.११५} \{११४.१०१.११५.१०१.११४.११८.१०१.१००}.\{९२.११०}\{९२.११०}\{६८.१०१.११८.१०१.१०८.१११.११२.१०१.१००} \{९७.११६} \{८३.११७.११०.८०.११४.१११}, \{९७} \{८३.११७.११०} \{७७.१०५.९९.११४.१११.११५.१२१.११५.११६.१०१.१०९.११५}, \{७३.११०.९९}. \{९८.११७.११५.१०५.११०.१०१.११५.११५}.\{९२.११०}\{८०.१०१.११४.१०९.१०५.११५.११५.१०५.१११.११०} \{११६.१११} \{११७.११५.१०१}, \{९९.१११.११२.१२१}, \{१०९.१११.१००.१०५.१०२.१२१}, \{९७.११०.१००} \{१००.१०५.११५.११६.११४.१०५.९८.११७.११६.१०१} \{११६.१०४.१०५.११५}\{९२.११०}\{११५.१११.१०२.११६.११९.९७.११४.१०१} \{१०५.११५} \{१०२.११४.१०१.१०१.१०८.१२१} \{१०३.११४.९७.११०.११६.१०१.१००}, \{११२.११४.१११.११८.१०५.१००.१०१.१००} \{११६.१०४.९७.११६} \{११६.१०४.१०५.११५} \{११०.१११.११६.१०५.९९.१०१}\{९२.११०}\{१०५.११५} \{११२.११४.१०१.११५.१०१.११४.११८.१०१.१००}.\{९२.११०}\{९२.११०}        *       *       *       *       *       *       *\{९२.११०}\{९२.११०}\{७०.७३.८८.७७.६९}: \{६७.१०१.११२.१०४.१०१.११५} \{१०९.९७.११६.१०४} \{१०८.१०५.९८}\{९२.११०}\{६७.१११.११२.१२१.११४.१०५.१०३.१०४.११६} (\{६७}) १९८४-१९९८ \{८३.११६.१०१.११२.१०४.१०१.११०} \{७६}. \{७७.१११.११५.१०४.१०५.१०१.११४}\{९२.११०}\{९२.११०}\{७३.११६} \{११५.१११.११७.११०.१००.११५} \{११८.९७.१०३.११७.१०१}, \{९८.११७.११६} \{९७.११५} \{११६.१११} \{९८.१०१} \{१०२.१११.११७.११०.१००} \{९७.११६}\{९२.११०}<\{१०४.११६.११६.११२}://\{१०८.१०५.११५.११६.११५}.\{१००.१०१.९८.१०५.९७.११०}.\{१११.११४.१०३}/\{१००.१०१.९८.१०५.९७.११०}-\{१०८.१०१.१०३.९७.१०८}/२००४/१२/\{१०९.११५.१०३}००२९५.\{१०४.११६.१०९.१०८}>, \{१०५.११६} \{१०३.१०५.११८.१०१.११५} \{९७.११०}\{९२.११०}\{१०५.१०९.११२.११४.१०१.११५.११५.१०५.१११.११०} \{११६.१०४.९७.११६} \{११६.१०४.१०१} \{९७.११७.११६.१०४.१११.११४} \{९९.१११.११७.१०८.१००} \{९८.१०१} \{११९.१०५.१०८.१०८.१०५.११०.१०३} \{११६.१११} \{१०३.१०५.११८.१०१} \{९७.११०} \{१०१.१२०.११२.१०८.१०५.९९.१०५.११६}\{९२.११०}\{११२.१०१.११४.१०९.१०५.११५.११५.१०५.१११.११०} \{११६.१११} \{१००.१०५.११५.११६.११४.१०५.९८.११७.११६.१०१} \{११६.१०४.१११.११५.१०१} \{१०२.१०५.१०८.१०१.११५} \{१०१}.\{१०३}. \{११७.११०.१००.१०१.११४} \{९७} \{६६.८३.६८} \{११५.११६.१२१.१०८.१०१} \{१०८.१०५.९९.१०१.११०.११५.१०१}. \{८३.१११}\{९२.११०}\{११२.११४.१११.९८.९७.९८.१०८.१२१} \{११६.१०४.१०१.११४.१०१} \{१०५.११५} \{११०.१११} \{११२.११४.१११.९८.१०८.१०१.१०९} \{१०४.१०१.११४.१०१}, \{९७.१०८.११६.१०४.१११.११७.१०३.१०४} \{१०५.११६} \{९९.१११.११७.१०८.१००} \{९८.१०१} \{१०३.१११.१११.१००} \{११६.१११} \{१०३.१०१.११६} \{९७}\{९२.११०}\{११२.१०१.११४.१०९.१०५.११५.११५.१०५.१११.११०} \{१०२.११४.१११.१०९} \{११६.१०४.१०१} \{९७.११७.११६.१०४.१११.११४} \{९७.११०.१००} \{११६.१०४.१०१.११०} \{९७.१००.१००} \{९७} \{१०८.१०५.९९.१०१.११०.११५.१०१} \{१०५.११०.११६.१११} \{११६.१०४.१०१} \{६७.१०१.११२.१०४.१०१.११५} \{१०२.१०५.१०८.१०१.११५}\{९२.११०}\{१०५.११०} \{७७.१०५.११०.७१.८७} \{११४.११७.११०.११६.१०५.१०९.१०१}. \{६५.११६} \{१०८.१०१.९७.११५.११६} \{१११.११०} \{१०२.१११.१०८.१०८.१११.११९}-\{११७.११२} \{१०५.११६} \{१०५.११५} \{१०९.९७.११४.१०७.१०१.१००} \{११६.१०४.९७.११६} \{१००.१०१.९८.१०५.९७.११०} \{११५.१०१.१०१.११५} \{११६.१०४.१०१}\{९२.११०}\{११८.१०१.११४.११५.१०५.१११.११०} \{९७}-\{१०८.१०५.१०७.१०१} \{६६.८३.६८} \{१११.११०.१०१}. \{६५.११५} \{७७.१०५.११०.७१.८७}.\{१११.११४.१०३} (\{११९.१०४.१०१.११४.१०१} \{११६.१०४.१११.११५.१०१} \{९९.१०१.११२.१०४.१०१.११५} \{११२.९७.११४.११६.११५} \{९७.११४.१०१} \{९९.१११.१०९.१०५.११०.१०३}\{९२.११०}\{१०२.११४.१११.१०९}) \{१००.१०५.११५.११६.११४.१०५.९८.११७.११६.१०१.११५} \{११६.१०४.१०१.१०९} \{११०.१११.११९} \{१११.११८.१०१.११४} ६ \{१२१.१०१.९७.११४.११५}, \{१०५.११६} \{११५.१०४.१११.११७.१०८.१००} \{९८.१०१} \{१०२.१०५.११०.१०१}.\{९२.११०}\{९२.११०}===================================\{९२.११०}\{७२.१०१.९७.१००.१०१.११४.११५} \{९७.११०.१००} \{७३.६८.७६.११५} \{१०५.१०९.११२.१११.११४.११६.१०१.१००} \{१०२.११४.१११.१०९} \{८७.१०५.११०.१०१}\{९२.११०}===================================\{९२.११०}\{९२.११०}\{८३.१११.१०९.१०१} \{१०४.१०१.९७.१००.१०१.११४} \{९७.११०.१००} \{७३.६८.७६} \{१०२.१०५.१०८.१०१.११५} \{११९.१०१.११४.१०१} \{१०५.१०९.११२.१११.११४.११६.१०१.१००} \{१०२.११४.१११.१०९} \{११६.१०४.१०१} \{८७.१०५.११०.१०१} \{११२.११४.१११.१०६.१०१.९९.११६}. \{८४.१०४.१०१.११५.१०१} \{१०२.१०५.१०८.१०१.११५}\{९२.११०}\{९७.११४.१०१} \{११२.११४.१११.१०९.१०५.११०.१०१.११०.११६} \{१०९.९७.१०७.१०१.१००} \{१०५.११०} \{११५.१११.११७.११४.९९.१०१}. \{८४.१०४.१०१.१०५.११४} \{९९.१११.११२.१२१.११४.१०५.१०३.१०४.११६} \{९८.१०१.१०८.१११.११०.१०३.११५} \{११६.१११} \{९९.१११.११०.११६.११४.१०५.९८.११७.११६.१११.११४.११५} \{९७.११०.१००}\{९२.११०}\{११६.१०४.१०१.१२१} \{९७.११४.१०१} \{१००.१०५.११५.११६.११४.१०५.९८.११७.११६.१०१.१००} \{११७.११०.१००.१०१.११४} \{७६.७१.८०.७६} \{१०८.१०५.९९.१०१.११०.११५.१०१}.\{९२.११०}\{९२.११०}\{६८.१०५.११५.९९.१०८.९७.१०५.१०९.१०१.११४}\{९२.११०}\{९२.११०}\{८४.१०४.१०५.११५} \{१०८.१०५.९८.११४.९७.११४.१२१} \{१०५.११५} \{१०२.११४.१०१.१०१} \{११५.१११.१०२.११६.११९.९७.११४.१०१}; \{१२१.१११.११७} \{९९.९७.११०} \{११४.१०१.१००.१०५.११५.११६.११४.१०५.९८.११७.११६.१०१} \{१०५.११६} \{९७.११०.१००}/\{१११.११४}\{९२.११०}\{१०९.१११.१००.१०५.१०२.१२१} \{१०५.११६} \{११७.११०.१००.१०१.११४} \{११६.१०४.१०१} \{११६.१०१.११४.१०९.११५} \{१११.१०२} \{११६.१०४.१०१} \{७१.७८.८५} \{७६.१०१.११५.११५.१०१.११४} \{७१.१०१.११०.१०१.११४.९७.१०८} \{८०.११७.९८.१०८.१०५.९९}\{९२.११०}\{७६.१०५.९९.१०१.११०.११५.१०१} \{९७.११५} \{११२.११७.९८.१०८.१०५.११५.१०४.१०१.१००} \{९८.१२१} \{११६.१०४.१०१} \{७०.११४.१०१.१०१} \{८३.१११.१०२.११६.११९.९७.११४.१०१} \{७०.१११.११७.११०.१००.९७.११६.१०५.१११.११०}; \{१०१.१०५.११६.१०४.१०१.११४}\{९२.११०}\{११८.१०१.११४.११५.१०५.१११.११०} २.१ \{१११.१०२} \{११६.१०४.१०१} \{७६.१०५.९९.१०१.११०.११५.१०१}, \{१११.११४} (\{९७.११६} \{१२१.१११.११७.११४} \{१११.११२.११६.१०५.१११.११०}) \{९७.११०.१२१} \{१०८.९७.११६.१०१.११४} \{११८.१०१.११४.११५.१०५.१११.११०}.\{९२.११०}\{९२.११०}\{८४.१०४.१०५.११५} \{१०८.१०५.९८.११४.९७.११४.१२१} \{१०५.११५} \{१००.१०५.११५.११६.११४.१०५.९८.११७.११६.१०१.१००} \{१०५.११०} \{११६.१०४.१०१} \{१०४.१११.११२.१०१} \{११६.१०४.९७.११६} \{१०५.११६} \{११९.१०५.१०८.१०८} \{९८.१०१} \{११७.११५.१०१.१०२.११७.१०८},\{९२.११०}\{९८.११७.११६} \{८७.७३.८४.७२.७९.८५.८४} \{६५.७८.८९} \{८७.६५.८२.८२.६५.७८.८४.८९}; \{११९.१०५.११६.१०४.१११.११७.११६} \{१०१.११८.१०१.११०} \{११६.१०४.१०१} \{१०५.१०९.११२.१०८.१०५.१०१.१००} \{११९.९७.११४.११४.९७.११०.११६.१२१} \{१११.१०२}\{९२.११०}\{७७.६९.८२.६७.७२.६५.७८.८४.६५.६६.७३.७६.७३.८४.८९} \{१११.११४} \{७०.७३.८४.७८.६९.८३.८३} \{७०.७९.८२} \{६५} \{८०.६५.८२.८४.७३.६७.८५.७६.६५.८२} \{८०.८५.८२.८०.७९.८३.६९}.  \{८३.१०१.१०१} \{११६.१०४.१०१} \{७१.७८.८५}\{९२.११०}\{७६.१०१.११५.११५.१०१.११४} \{७१.१०१.११०.१०१.११४.९७.१०८} \{८०.११७.९८.१०८.१०५.९९} \{७६.१०५.९९.१०१.११०.११५.१०१} \{१०२.१११.११४} \{१०९.१११.११४.१०१} \{१००.१०१.११६.९७.१०५.१०८.११५}.\{९२.११०}"
+;@ .खंड	.भाष,"\{१००.११४}"
+.भाष_निर्माण_सूचना:
+;@ .शून्यांत_अक्षर	"{\"\{१०२.१११.११४.१०९.९७.११६}\":१,\"\{११६.९७.११४.१०३.१०१.११६}\":\"\{१२०}८६_६४-\{११९}६४-\{११९.१०५.११०.१००.१११.११९.११५}-\{१०३.११०.११७}\",\"\{११४.११७.११०.११६.१०५.१०९.१०१}_\{९७.९८.१०५}\":१८,\"\{११४.११७.११०.११६.१०५.१०९.१०१}_\{११५.१०४.९७}२५६\":\"६\{९७.१०१.१०२}६८५\{१००}७४८२\{९७}४९\{९८}२५\{१०२}४०\{१००}५\{१०२}६७\{९७}६३७९\{१०१}३१४४९५१७\{९७.१०२}०\{१००}५\{१०१}४\{१००.९९}९८\{१००.९७.९९.१००.१०२}७५५६४३१७\",\"\{११४.११७.११०.११६.१०५.१०९.१०१}_\{१०४.१०१.९७.१००.१०१.११४}_\{११५.१०४.९७}२५६\":\"\{१०२}६६२३\{१०१.९७.९८.९७}६७८\{९७}१८०१\{१०१}९१\{१०२}०४\{१००}२५२\{१००}८३\{१०१}५२२\{९८}३३\{९७}३\{१००.१००}७\{९८}५\{१०२}८३३\{१०१}८\{१०२.१०२}५९३\{९९}१८\{१००}४\{९७}८७६\",\"\{९९.१११.१०९.११२.१०५.१०८.१०१.११४}_\{११८.१०१.११४.११५.१०५.१११.११०}\":\"०.१.०-\{८३.७८.६५.८०.८३.७२.७९.८४}\",\"\{९९.१११.१०९.११२.१०५.१०८.१०१.११४}_\{११५.१०४.९७}२५६\":\"६२४४१८९९१\{१००}४४८८\{१०२}५२८४९\{९९}९\{९९}१\{१००}४\{१०१}९६५५४७\{१००}९२\{१०२}५\{१०२}१३\{१०१.१००}१३४\{१०१}०१६\{९७.१००.१०२.१००}२९\{१००}२६०७\{१०२.९७.१००}\",\"\{१०८.१०५.११०.१०७.१०१.११४}_\{११८.१०१.११४.११५.१०५.१११.११०}\":\"\{७६.७६.६८} १८.१.८ (\{९९.१११.१०९.११२.९७.११६.१०५.९८.१०८.१०१} \{११९.१०५.११६.१०४} \{७१.७८.८५} \{१०८.१०५.११०.१०७.१०१.११४.११५})\",\"\{१०८.१०५.९८.९९}_\{९८.११७.१०५.१०८.१००}_\{११८.१०१.११४.११५.१०५.१११.११०}\":\"\{८७.१०५.११०.१००.१११.११९.११५} \{८५.६७.८२.८४} (\{८७.१०५.११०.१००.१११.११९.११५} १०+)\",\"\{१०९.१११.१००.१०१}\":\"\{१००.१०१.९८.११७.१०३}\",\"\{११५.९७.११०.१०५.११६.१०५.१२२.१०१.१००}\":\{१०२.९७.१०८.११५.१०१},\"\{१०८.१०८.११८.१०९}_\{११८.१०१.११४.११५.१०५.१११.११०}\":\"१८.१.८\",\"\{११०.१०१.११६.११९.१११.११४.१०७.१०५.११०.१०३}\":\{१०२.९७.१०८.११५.१०१},\"\{११५.११३.१०८.१०५.११६.१०१}\":\{१०२.९७.१०८.११५.१०१},\"\{११२.१११.११५.११६.१०३.११४.१०१.११५.११३.१०८}\":\{१०२.९७.१०८.११५.१०१},\"\{१०४.११६.११६.११२}_\{११५.१०१.११४.११८.१०१.११४}\":\{१०२.९७.१०८.११५.१०१},\"\{९७.११७.११६.१०४.१०१.११०.११६.१०५.९९.९७.११६.१०५.१११.११०}\":\{१०२.९७.१०८.११५.१०१},\"\{११६.१११.१११.१०८.९९.१०४.९७.१०५.११०}_\{१०५.१००}\":\"\{९८.१०४.९७.११५.१०४}-\{११९.१०५.११०.१००.१११.११९.११५}-\{१२०}८६_६४-\{१०८.१०८.११८.१०९}१८-\{११८}१\",\"\{११६.१११.१११.१०८.९९.१०४.९७.१०५.११०}_\{११५.१०४.९७}२५६\":\"\{१००.९९}३\{१०१}८\{१००.९८}७७\{९७}७३\{१००.९९.९९}९५७७\{९९}२६५१७\{९७}१२\{१०२.९९.१०१}१\{१०१.१०२.१००}६५८४३\{९९}८५\{९८}६६०\{९८.१००}६\{९८}३\{१०१}८१२१४२४११\{९७.९७}\"}"
+;@ .खंड	.दोषजाँच_संक्षेप,"\{१००.११४}"
+.खंड_संक्षेप:
+;@ .बाइट	१
+;@ .बाइट	१७
+;@ .बाइट	१
+;@ .बाइट	३७
+;@ .बाइट	१४
+;@ .बाइट	१९
+;@ .बाइट	५
+;@ .बाइट	३
+;@ .बाइट	१४
+;@ .बाइट	१६
+;@ .बाइट	२३
+;@ .बाइट	२७
+;@ .बाइट	१४
+;@ .अक्षर	"\२६४\{६६}"
+;@ .बाइट	२५
+;@ .बाइट	१७
+;@ .बाइट	१
+;@ .बाइट	१८
+;@ .बाइट	६
+;@ .बाइट	०
+;@ .बाइट	०
+;@ .बाइट	२
+;@ .बाइट	२२
+;@ .बाइट	०
+;@ .बाइट	७३
+;@ .बाइट	१९
+;@ .बाइट	३
+;@ .बाइट	१४
+;@ .बाइट	०
+;@ .बाइट	०
+;@ .बाइट	३
+;@ .बाइट	१५
+;@ .बाइट	०
+;@ .बाइट	०
+;@ .बाइट	०
+;@ .बाइट	४
+;@ .बाइट	४६
+;@ .बाइट	१
+;@ .बाइट	१७
+;@ .बाइट	१
+;@ .बाइट	१८
+;@ .बाइट	६
+;@ .बाइट	६४
+;@ .बाइट	२४
+;@ .बाइट	३
+;@ .बाइट	१४
+;@ .बाइट	५८
+;@ .बाइट	११
+;@ .बाइट	५९
+;@ .बाइट	११
+;@ .बाइट	३९
+;@ .बाइट	२५
+;@ .बाइट	७३
+;@ .बाइट	१९
+;@ .बाइट	०
+;@ .बाइट	०
+;@ .बाइट	५
+;@ .बाइट	५
+;@ .बाइट	०
+;@ .बाइट	२
+;@ .बाइट	२४
+;@ .बाइट	३
+;@ .बाइट	१४
+;@ .बाइट	५८
+;@ .बाइट	११
+;@ .बाइट	५९
+;@ .बाइट	११
+;@ .बाइट	७३
+;@ .बाइट	१९
+;@ .बाइट	०
+;@ .बाइट	०
+;@ .बाइट	६
+;@ .बाइट	५२
+;@ .बाइट	०
+;@ .बाइट	२
+;@ .बाइट	२४
+;@ .बाइट	३
+;@ .बाइट	१४
+;@ .बाइट	५८
+;@ .बाइट	११
+;@ .बाइट	५९
+;@ .बाइट	११
+;@ .बाइट	७३
+;@ .बाइट	१९
+;@ .बाइट	०
+;@ .बाइट	०
+;@ .बाइट	७
+;@ .बाइट	४६
+;@ .बाइट	०
+;@ .बाइट	१७
+;@ .बाइट	१
+;@ .बाइट	१८
+;@ .बाइट	६
+;@ .बाइट	६४
+;@ .बाइट	२४
+;@ .बाइट	३
+;@ .बाइट	१४
+;@ .बाइट	५८
+;@ .बाइट	११
+;@ .बाइट	५९
+;@ .बाइट	११
+;@ .बाइट	३९
+;@ .बाइट	२५
+;@ .बाइट	०
+;@ .बाइट	०
+;@ .बाइट	८
+;@ .बाइट	३६
+;@ .बाइट	०
+;@ .बाइट	३
+;@ .बाइट	१४
+;@ .बाइट	६२
+;@ .बाइट	११
+;@ .बाइट	११
+;@ .बाइट	११
+;@ .बाइट	०
+;@ .बाइट	०
+;@ .बाइट	०
+;@ .खंड	.दोषजाँच_सूचना,"\{१००.११४}"
+.खंड_सूचना:
+.संकलन_आरंभ०:
+;@ .दीर्घ	.दोषजाँच_अंत०-.दोषजाँच_आरंभ०
+.दोषजाँच_आरंभ०:
+;@ .लघु	४
+;@ .खंड_सापेक्ष३२	.खंड_संक्षेप
+;@ .बाइट	८
+;@ .बाइट	१
+;@ .खंड_सापेक्ष३२	.सूचना_पाठ०
+;@ .लघु	२
+;@ .खंड_सापेक्ष३२	.सूचना_पाठ१
+;@ .खंड_सापेक्ष३२	.पंक्ति_सारणी_आरंभ०
+;@ .खंड_सापेक्ष३२	.सूचना_पाठ२
+;@ .चतुर्शब्द	.फलन_आरंभ२
+;@ .दीर्घ	.फलन_अंत३-.फलन_आरंभ२
+;@ .बाइट	२
+;@ .दीर्घ	५१
+;@ .खंड_सापेक्ष३२	.सूचना_पाठ३
+;@ .बाइट	३
+;@ .बाइट	२
+;@ .दीर्घ	५१
+;@ .खंड_सापेक्ष३२	.सूचना_पाठ४
+;@ .बाइट	२
+;@ .दीर्घ	५१
+;@ .खंड_सापेक्ष३२	.सूचना_पाठ५
+;@ .बाइट	४
+;@ .चतुर्शब्द	.फलन_आरंभ२
+;@ .दीर्घ	.फलन_अंत२-.फलन_आरंभ२
+;@ .बाइट	१
+;@ .बाइट	८७
+;@ .खंड_सापेक्ष३२	.सूचना_पाठ६
+;@ .बाइट	१
+;@ .बाइट	१
+;@ .दीर्घ	१६२
+;@ .बाइट	५
+;@ .बाइट	३
+;@ .बाइट	१४५
+;@ .शून्यांत_अक्षर	"\३७०"
+;@ .खंड_सापेक्ष३२	.सूचना_पाठ९
+;@ .बाइट	१
+;@ .बाइट	१
+;@ .दीर्घ	१६२
+;@ .बाइट	६
+;@ .बाइट	३
+;@ .बाइट	१४५
+;@ .शून्यांत_अक्षर	"\३६०"
+;@ .खंड_सापेक्ष३२	.सूचना_पाठ१०
+;@ .बाइट	१
+;@ .बाइट	२
+;@ .दीर्घ	१६२
+;@ .बाइट	६
+;@ .बाइट	३
+;@ .बाइट	१४५
+;@ .शून्यांत_अक्षर	"\३५०"
+;@ .खंड_सापेक्ष३२	.सूचना_पाठ११
+;@ .बाइट	१
+;@ .बाइट	३
+;@ .दीर्घ	१६२
+;@ .बाइट	०
+;@ .बाइट	७
+;@ .चतुर्शब्द	.फलन_आरंभ३
+;@ .दीर्घ	.फलन_अंत३-.फलन_आरंभ३
+;@ .बाइट	१
+;@ .बाइट	८७
+;@ .खंड_सापेक्ष३२	.सूचना_पाठ८
+;@ .बाइट	१
+;@ .बाइट	११
+;@ .बाइट	८
+;@ .खंड_सापेक्ष३२	.सूचना_पाठ७
+;@ .बाइट	५
+;@ .बाइट	८
+;@ .बाइट	०
+.दोषजाँच_अंत०:
+;@ .खंड	.दोषजाँच_पाठ,"\{१००.११४}"
+.सूचना_पाठ:
+.सूचना_पाठ०:
+;@ .शून्यांत_अक्षर	"\{९९.१०८.९७.११०.१०३} (\{६६.१०४.९७.११५.१०४} \{११०.९७.११६.१०५.११८.१०१} \{७६.७६.८६.७७} \{७३.८२})"
+.सूचना_पाठ१:
+;@ .शून्यांत_अक्षर	"\{१०२.९७.९९.११६.१११.११४.१०५.९७.१०८}.\{९८.१०४.९७.११५.१०४}"
+.सूचना_पाठ२:
+;@ .शून्यांत_अक्षर	"\{६७}:\\\{९८.१०४.९७.११५.१०४}\\\{११५.१११.११७.११४.९९.१०१}\\\{१०१.१२०.९७.१०९.११२.१०८.१०१.११५}"
+.सूचना_पाठ३:
+;@ .शून्यांत_अक्षर	"पाठ"
+.सूचना_पाठ४:
+;@ .शून्यांत_अक्षर	"वस्तु"
+.सूचना_पाठ५:
+;@ .शून्यांत_अक्षर	"सर्ववस्तु"
+.सूचना_पाठ६:
+;@ .शून्यांत_अक्षर	"क्रमगुणित"
+.सूचना_पाठ७:
+;@ .शून्यांत_अक्षर	"पूर्णांक"
+.सूचना_पाठ८:
+;@ .शून्यांत_अक्षर	"मुख्य"
+.सूचना_पाठ९:
+;@ .शून्यांत_अक्षर	"न"
+.सूचना_पाठ१०:
+;@ .शून्यांत_अक्षर	"फल"
+.सूचना_पाठ११:
+;@ .शून्यांत_अक्षर	"क"
+;@ .खंड	.दोषजाँच_सार्वजनिक_नाम,"\{१००.११४}"
+;@ .दीर्घ	.सार्वजनिक_नाम_अंत०-.सार्वजनिक_नाम_आरंभ०
+.सार्वजनिक_नाम_आरंभ०:
+;@ .लघु	२
+;@ .खंड_सापेक्ष३२	.संकलन_आरंभ०
+;@ .दीर्घ	१७०
+;@ .दीर्घ	७०
+;@ .शून्यांत_अक्षर	"क्रमगुणित"
+;@ .दीर्घ	१४१
+;@ .शून्यांत_अक्षर	"मुख्य"
+;@ .दीर्घ	०
+.सार्वजनिक_नाम_अंत०:
+;@ .खंड	.दोषजाँच_सार्वजनिक_प्रकार,"\{१००.११४}"
+;@ .दीर्घ	.सार्वजनिक_प्रकार_अंत०-.सार्वजनिक_प्रकार_आरंभ०
+.सार्वजनिक_प्रकार_आरंभ०:
+;@ .लघु	२
+;@ .खंड_सापेक्ष३२	.संकलन_आरंभ०
+;@ .दीर्घ	१७०
+;@ .दीर्घ	४२
+;@ .शून्यांत_अक्षर	"पाठ"
+;@ .दीर्घ	५२
+;@ .शून्यांत_अक्षर	"वस्तु"
+;@ .दीर्घ	६१
+;@ .शून्यांत_अक्षर	"सर्ववस्तु"
+;@ .दीर्घ	१६२
+;@ .शून्यांत_अक्षर	"पूर्णांक"
+;@ .दीर्घ	०
+.सार्वजनिक_प्रकार_अंत०:
+;@ .खंड	.दोषजाँच_पंक्ति,"\{१००.११४}"
+.खंड_पंक्ति:
+.पंक्ति_सारणी_आरंभ०:

@@ -30,6 +30,19 @@ OPS = {
 }
 TO_ASCII = str.maketrans("०१२३४५६७८९", "0123456789")
 TO_HINDI = str.maketrans("0123456789", "०१२३४५६७८९")
+NUMBER = r"(?:[0०][xXr][0-9०-९a-fA-F]+|[0-9०-९]+)"
+
+
+def number(text):
+    """Read a signed decimal or hexadecimal literal without interpreting leading zeroes as octal."""
+    if not re.fullmatch("-?" + NUMBER, text):
+        raise ValueError("गलत संख्या")
+    digits = text.translate(TO_ASCII)
+    if digits.lstrip("-").startswith(("0x", "0X", "0r")):
+        return int(digits.replace("0r", "0x"), 16)
+    return int(digits, 10)
+
+
 LETTERS = dict(zip("abcdefghijklmnopqrstuvwxyz", (
     "ए", "बी", "सी", "डी", "ई", "एफ़", "जी", "एच", "आई", "जे", "के", "एल", "एम",
     "एन", "ओ", "पी", "क्यू", "आर", "एस", "टी", "यू", "वी", "डब्ल्यू", "एक्स", "वाई", "ज़ेड",
@@ -368,6 +381,14 @@ def mask_branch(op, register, label, short, number):
     return f".byte 0xc5, {0x80 | field}, {0x84 + MASK_JUMPS[op]}\n.long {label} - . - 4"
 
 
+LABEL_NAME = re.compile(r"[अ-ह][अ-हऀ-ः़-्०-९]*")
+
+
+def check_label(name, labels, number):
+    if not LABEL_NAME.fullmatch(name) or name in labels or name in REGS:
+        raise ValueError(f"पंक्ति {number} पर गलत या दोहराया गया लेबल")
+
+
 def assemble_llvm(source, directory, overrides=None):
     import xed_codec
     lines = []
@@ -384,8 +405,7 @@ def assemble_llvm(source, directory, overrides=None):
         error = f"पंक्ति {number} पर गलत निर्देश या संकार्य"
         if line.endswith(":"):
             name = line[:-1]
-            if not re.fullmatch(r"[अ-ह][अ-हऀ-ः़-्०-९]*", name) or name in labels or name in REGS:
-                raise ValueError(f"पंक्ति {number} पर गलत या दोहराया गया लेबल")
+            check_label(name, labels, number)
             labels[name] = f".L{len(labels)}"
             lines.append(labels[name] + ":")
             continue
@@ -782,10 +802,15 @@ def assemble(source, directory):
         if encoded is not None:
             return encoded
     lines = [unicodedata.normalize("NFC", raw.partition(";")[0].strip()) for raw in source.splitlines()]
-    if all(not line or line.startswith(("रूप ", "बाइट ")) for line in lines):
+    if all(not line or line.endswith(":") or line.startswith(("रूप ", "बाइट ")) for line in lines):
         import forms
         data = bytearray()
+        labels = set()
         for number, line in enumerate(lines, 1):
+            if line.endswith(":"):
+                check_label(line[:-1], labels, number)
+                labels.add(line[:-1])
+                continue
             if line:
                 try:
                     if line.startswith("बाइट "):
@@ -888,7 +913,7 @@ def main():
         with tempfile.TemporaryDirectory(dir=args.output.parent) as temp:
             if args.mode == "asm":
                 source = args.source.read_text(encoding="utf-8-sig")
-                if source.startswith("; Hi-Assembly x86-64 "):
+                if source.startswith(("; Hi-Assembly x86-64 ", "; हिंदी-असेंबली ")):
                     raise ValueError("Use build for a compiler listing, or build -c for an object file")
                 data = assemble(source, Path(temp))
             else:

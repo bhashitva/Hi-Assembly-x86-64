@@ -9,16 +9,22 @@ import tempfile
 from zipfile import BadZipFile, ZipFile
 
 import hindi as h
+import scaffold
 
 
-HEADER = "; Hi-Assembly x86-64"
+HEADER = "; हिंदी-असेंबली एक्स८६-६४"
+LEGACY_HEADER = "; Hi-Assembly x86-64"
+LANGUAGES = {"c": "सी", "cpp": "सी-प्लस-प्लस", "bhash": "भाष", "rust": "रस्ट",
+             "ir": "मध्यवर्ती", "intel": "इंटेल", "external": "बाहरी"}
+TARGETS = {"x86_64-pc-windows-msvc": "एक्स८६_६४-पीसी-विंडोज़-एमएसवीसी",
+           "x86_64-w64-windows-gnu": "एक्स८६_६४-डब्ल्यू६४-विंडोज़-ग्नू",
+           "x86_64-unknown-linux-gnu": "एक्स८६_६४-अज्ञात-लिनक्स-ग्नू"}
 TARGET = "x86_64-pc-windows-msvc" if sys.platform == "win32" else "x86_64-unknown-linux-gnu"
 ROOT = Path(__file__).resolve().parent
 SIZES = {"byte": 8, "word": 16, "dword": 32, "qword": 64, "tbyte": 80,
          "xmmword": 128, "ymmword": 256, "zmmword": 512}
-PTR = {str(bits).translate(h.TO_HINDI): size for size, bits in SIZES.items()}
-TOKEN = re.compile(r'"(?:\\.|[^"\\])*"|[a-zA-Z_.$@][\w.$@]*|0[xX][0-9a-fA-F]+|[0-9]+')
-REGISTER = re.compile(r"[ऀ-ॿ]+(?:-[ऀ-ॿ०-९]+)+")
+PTR = {str(bits): size for size, bits in SIZES.items()}
+REGISTER = re.compile(r"[ऀ-ॿ]+(?:-[ऀ-ॿ0-9]+)+")
 DIRECTIVE = re.compile(r"\.(?:[a-zA-Z_][\w.]*)\b")
 LABEL = re.compile(r'(?:[a-zA-Z_.$@][\w.$@]*|"[^"]+"):')
 
@@ -46,24 +52,16 @@ def bhash_jar(path):
 
 
 def operand_to_hindi(text):
-    def token(match):
-        word = match[0]
-        if word.lower() in h.HINDI_REGS:
-            return h.HINDI_REGS[word.lower()]
-        if word[0].isdigit():
-            return str(int(word, 16 if word.lower().startswith("0x") else 10)).translate(h.TO_HINDI)
-        return word
-
     text = re.sub(r"\b(" + "|".join(SIZES) + r")\s+ptr\b",
                   lambda m: str(SIZES[m[1].lower()]), text, flags=re.I)
-    return TOKEN.sub(token, text)
+    return scaffold.to_hindi(text)
 
 
-def operand_to_intel(text):
-    text = re.sub(r"([०-९]+)\s+(?=(?:[ऀ-ॿ-]+:)?\[)",
+def operand_to_intel(text, directive=False):
+    text = scaffold.to_english(text, directive)
+    text = re.sub(r"([0-9]+)\s+(?=(?:[ऀ-ॿ-]+:)?\[)",
                   lambda m: PTR[m[1]] + " ptr " if m[1] in PTR else m[0], text)
-    text = REGISTER.sub(lambda m: h.REGS.get(m[0], m[0]), text)
-    return text.translate(h.TO_ASCII)
+    return REGISTER.sub(lambda m: h.REGS.get(m[0].translate(h.TO_HINDI), m[0]), text)
 
 
 def translate_instruction(line, previous):
@@ -89,7 +87,7 @@ def translate_assembly(source, language, target):
     """Keep symbols and non-instruction records needed by the native linker."""
     if not re.search(r"(?m)^\s*\.intel_syntax\s+noprefix\b", source):
         raise ValueError("Expected x86-64 Intel assembly with .intel_syntax noprefix")
-    lines = [f"{HEADER} {language} {target}"]
+    lines = [f"{HEADER} {LANGUAGES[language]} {TARGETS[target]}"]
     previous = None
     for number, raw in enumerate(source.splitlines(), 1):
         # Compiler comments can follow quoted string data containing a hash.
@@ -97,10 +95,10 @@ def translate_assembly(source, language, target):
         if not line:
             continue
         if LABEL.fullmatch(line):
-            lines.append(line)
+            lines.append(scaffold.to_hindi(line))
             previous = None
         elif DIRECTIVE.match(line) or re.fullmatch(r"[\w.@$]+\s*=\s*[-\w.@$]+", line):
-            lines.append(";@ " + line)
+            lines.append(";@ " + scaffold.to_hindi(line, directive=True))
         else:
             try:
                 item, previous = translate_instruction(re.sub(r"\s+", " ", line), previous)
@@ -110,13 +108,30 @@ def translate_assembly(source, language, target):
     return "\n".join(lines) + "\n"
 
 
+def localize_listing(source):
+    """Convert the listing emitted by Bhash's standalone compiler."""
+    header, _, body = source.partition("\n")
+    if header.startswith(HEADER + " "):
+        return source
+    match = re.fullmatch(re.escape(LEGACY_HEADER) + r" (\w+) ([\w-]+)", header.strip())
+    if not match or match[1] not in LANGUAGES or match[2] not in TARGETS:
+        raise ValueError("Unrecognized compiler listing header")
+    lines = [f"{HEADER} {LANGUAGES[match[1]]} {TARGETS[match[2]]}"]
+    for line in body.splitlines():
+        if line.startswith(";@ "):
+            lines.append(";@ " + scaffold.to_hindi(line[3:], directive=True))
+        else:
+            lines.append(scaffold.to_hindi(line))
+    return "\n".join(lines) + "\n"
+
+
 def intel_assembly(source):
     """Rebuild compiler assembly from the Hindi instructions and linker records."""
     lines = []
     for number, raw in enumerate(source.splitlines(), 1):
         line = raw.strip()
         if line.startswith(";@ "):
-            directive = line[3:].strip()
+            directive = operand_to_intel(line[3:].strip(), directive=True)
             if not (DIRECTIVE.match(directive) or re.fullmatch(r"[\w.@$]+\s*=\s*[-\w.@$]+", directive)):
                 raise ValueError(f"Invalid linker record on line {number}")
             if re.search(r"(?i)\.(?:include|incbin|macro|irp|irpc|rept)\b", directive):
@@ -126,8 +141,8 @@ def intel_assembly(source):
         line = line.partition(";")[0].strip()
         if not line:
             continue
-        if LABEL.fullmatch(line):
-            lines.append(line)
+        if line.endswith(":") and LABEL.fullmatch(scaffold.to_english(line)):
+            lines.append(scaffold.to_english(line))
             continue
         name, _, args = line.partition(" ")
         prefixes = []
@@ -175,10 +190,18 @@ def compile_source(source, output, jar=None, compiler=None, optimization="0"):
 
 def build(source, output, jar=None, link=True, extra=()):
     text = source.read_text(encoding="utf-8-sig")
-    match = re.fullmatch(re.escape(HEADER) + r" (\w+) ([\w-]+)", text.partition("\n")[0].strip())
-    if not match or match[2] != TARGET:
-        raise ValueError("Build requires compiler-generated HASM for this host target")
-    language = match[1]
+    header = text.partition("\n")[0].strip()
+    match = re.fullmatch(re.escape(LEGACY_HEADER) + r" (\w+) ([\w-]+)", header)
+    if match:
+        language, target = match.groups()
+    elif header.startswith(HEADER + " "):
+        name, _, platform = header.removeprefix(HEADER + " ").partition(" ")
+        language = next((key for key, value in LANGUAGES.items() if value == name), None)
+        target = next((key for key, value in TARGETS.items() if value == platform), None)
+    else:
+        raise ValueError("Unrecognized compiler listing header")
+    if not language or target not in TARGETS or (link and target != TARGET):
+        raise ValueError("Build requires a recognized compiler listing and a host target for linking")
     if language == "rust" and link:
         raise ValueError("Use build -c for Rust library code, then link it with the appropriate host runtime")
     output.parent.mkdir(parents=True, exist_ok=True)
@@ -188,7 +211,7 @@ def build(source, output, jar=None, link=True, extra=()):
         program = directory / "program.s"
         program.write_text(intel_assembly(text), encoding="utf-8")
         obj = directory / "program.o"
-        run(driver, "-target", TARGET, "-c", program, "-o", obj)
+        run(driver, "-target", target, "-c", program, "-o", obj)
         if not link:
             shutil.copyfile(obj, output)
             return

@@ -6,6 +6,7 @@ import struct
 
 import forms
 import hindi as h
+import scaffold
 import xed_codec
 
 
@@ -109,10 +110,17 @@ def select_function(path, sections, ranges, symbol, map_path):
     raise ValueError(f"Symbol {symbol} is outside executable sections")
 
 
-def listing(section):
+def listing(section, *, function=False):
     """Linear sweep. Preserve undecodable bytes explicitly, including padding."""
     data = section.data
-    lines = [f"; {section.name} 0x{section.address:x}  {len(data)} bytes"]
+    name = scaffold.DIRECTIVES.get(section.name) or scaffold.symbol(section.name)
+    lines = [f"; {name}  पता {forms.digits(section.address)}  {forms.digits(len(data))} बाइट"]
+    if function:
+        # Raw labels cannot contain the punctuation in encoded linker names.
+        entry = name if h.LABEL_NAME.fullmatch(name) else "स्थान०"
+        lines.append(entry + ":")
+    instructions = {}
+    branches = {}
     pos = 0
     previous = None
     while pos < len(data):
@@ -135,12 +143,25 @@ def listing(section):
                 previous = op
             if forms.annotated(line, pos) != window[:length]:
                 raise ValueError("Instruction does not round-trip")
+            if not decoded and function and any(ins.op_kind(i) in forms.BRANCHES for i in range(ins.op_count)):
+                branches[pos] = ins.near_branch_target
         except (ValueError, KeyError, OverflowError, IndexError):
             length = 1
             line = "बाइट " + forms.digits(window[0])
             previous = None
-        lines.append(line)
+        instructions[pos] = line
         pos += length
+    # Keep exact relative operands and mark only targets on instruction boundaries.
+    labels = {target: "स्थान" + forms.digits(target) for target in branches.values()
+              if target in instructions}
+    if function:
+        labels[0] = entry
+    for offset, line in instructions.items():
+        if offset and offset in labels:
+            lines.append(labels[offset] + ":")
+        if branches.get(offset) in labels:
+            line += " ; " + labels[branches[offset]]
+        lines.append(line)
     return "\n".join(lines) + "\n"
 
 
@@ -168,7 +189,7 @@ def extract(path, output, symbol=None, map_path=None):
                  for i, s in enumerate(sections)]
     for section, destination in zip(sections, paths):
         destination.parent.mkdir(parents=True, exist_ok=True)
-        text = listing(section)
+        text = listing(section, function=bool(symbol))
         if h.assemble(text, destination.parent) != section.data:
             raise ValueError(f"Round-trip verification failed for {section.name}")
         destination.write_text(text, encoding="utf-8")

@@ -7,6 +7,8 @@ import sys
 
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+import native
 
 
 def main():
@@ -34,6 +36,8 @@ def main():
                     "--source-root", ROOT, "--debug", "--emit-hasm", "-o", exe], check=True)
     if not before.is_file():
         raise SystemExit("The compiler did not write factorial.hasm")
+    listing = before.read_text(encoding="utf-8-sig")
+    before.write_text(native.localize_listing(listing), encoding="utf-8")
     print("2. Run the executable", flush=True)
     result = subprocess.run([exe], check=True, stdout=subprocess.PIPE, encoding="utf-8")
     answer = result.stdout.strip().translate(str.maketrans("०१२३४५६७८९", "0123456789"))
