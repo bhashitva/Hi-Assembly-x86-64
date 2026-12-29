@@ -8,7 +8,15 @@ Run the commands from the repository root after installing the prerequisites. Th
 
 ## Write a source file
 
-Save the text as UTF-8 with a `.hasm` extension. Put one instruction or label on each line. Use ordinary commas between operands, a colon after a label and a semicolon before a comment. Use Devanagari decimal digits and spell register letters with hyphens.
+Save the text as UTF-8 with a `.hasm` extension. Put one instruction or label on each line. Use ordinary commas between operands, a colon after a label and a semicolon before a comment. Spell register letters with hyphens.
+
+Use Devanagari or ASCII digits for decimal numbers. Prefix hexadecimal numbers with `0x`, `0r` or `0X`. The initial zero can also be `०`. The values `२५५`, `255`, `0xFF`, `0rff` and `0XFF` are equal. Place a minus sign before the prefix, as in `-०r१०`. A leading zero alone keeps the number decimal.
+
+~~~asm
+रखो आर-8, 0xFF
+रखो आर-ए-एक्स, 64 [आर-एस-पी + आर-8*४ - 0r10]
+लौटो
+~~~
 
 | Hindi | Meaning |
 | --- | --- |

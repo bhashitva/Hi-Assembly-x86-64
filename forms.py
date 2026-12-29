@@ -59,9 +59,7 @@ def digits(value):
 
 
 def number(text):
-    if not re.fullmatch(r"-?[०-९]+", text):
-        raise ValueError("देवनागरी संख्या चाहिए")
-    return int(text.translate(h.TO_ASCII))
+    return h.number(text)
 
 
 def signed(value, bits):

@@ -12,7 +12,7 @@ import native
 
 class ProgramTests(unittest.TestCase):
     def setUp(self):
-        temp = tempfile.TemporaryDirectory()
+        temp = tempfile.TemporaryDirectory(dir=Path(__file__).parent)
         self.addCleanup(temp.cleanup)
         self.folder = Path(temp.name)
 
@@ -55,6 +55,19 @@ bfn0:
         self.assertIn("कूदो .खंड२_१", listing)
         edited = listing.replace("आर-८, १६", "आर-8, 0r१०").replace(".बाइट १६", ".बाइट 0X10")
         self.assertEqual(native.intel_assembly(edited), native.intel_assembly(original))
+
+    def test_decimal_and_hexadecimal(self):
+        original = """रखो आर-८, -२५५
+रखो आर-ए-एक्स, ६४ [आर-एस-पी + आर-८*४ - १६]
+लौटो"""
+        edited = """रखो आर-8, -0xFF
+रखो आर-ए-एक्स, 0r40 [आर-एस-पी + आर-8*०X४ - 0X10]
+लौटो"""
+        self.assertEqual(hindi.assemble(edited, self.folder), hindi.assemble(original, self.folder))
+        self.assertEqual(hindi.assemble("बाइट ०rFf\nबाइट 0x०A\nबाइट 010", self.folder), b"\xff\n\n")
+        for value in ("0x", "0rG", "0X", "0b11", "0x100"):
+            with self.subTest(value=value), self.assertRaises(ValueError):
+                hindi.assemble("बाइट " + value, self.folder)
 
     def test_recovered_function_labels(self):
         section = executable.Section("bfn0", 0x401000, b"\x90\x90\xeb\xfd")

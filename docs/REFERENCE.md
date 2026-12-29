@@ -4,6 +4,8 @@
 
 ## Instruction coverage
 
+Open the x86-64 instruction dictionary in [English](INSTRUCTIONS.html) or [हिंदी](INSTRUCTIONS-hi.html) in a browser to search by Hindi or English mnemonic. Each entry includes operand patterns, flag effects, an assembly example and the resulting bytes. Both HTML files work offline.
+
 The [Hindi instruction workbook](Hindi-x86-64.xlsx) lists 2,118 entries, including 49 aliases. The assembler recognizes every listed Hindi name. The disassembler selects a spelling from the encoded instruction and its context. Each primary mnemonic has a tested example. Keep the four TSV tables and Python modules beside `hindi.py`.
 
 ## Operand forms and exact encodings
@@ -183,7 +185,7 @@ The [arithmetic table](../arithmetic.tsv) lists the additional mnemonics, Hindi 
 
 SUB takes a source and updates the carry flag to indicate an unsigned borrow. DEC subtracts one and preserves the carry flag. The disassembler keeps the distinction even when the SUB source is one. [Intel instruction reference](https://www.intel.com/content/www/us/en/developer/articles/technical/intel-sdm.html)
 
-Use 8-, 16-, 32- or 64-bit integer registers. The low byte of R8 is `आर-८-एल` in the workbook. Memory operands can include a bit width, base register, scaled index and signed decimal offset. The assembler also accepts x87 stack registers, MMX, XMM, YMM, ZMM, mask and tile registers. For a masked vector destination, write `ज़ेड-एम-एम-० {के-१} {शून्य}` for zeroing or omit `{शून्य}` for merging.
+Use 8-, 16-, 32- or 64-bit integer registers. The low byte of R8 is `आर-८-एल` in the workbook. Memory operands can include a bit width, base register, scaled index and signed decimal or hexadecimal offset. The assembler also accepts x87 stack registers, MMX, XMM, YMM, ZMM, mask and tile registers. For a masked vector destination, write `ज़ेड-एम-एम-० {के-१} {शून्य}` for zeroing or omit `{शून्य}` for merging.
 
 The table covers core integer arithmetic, sign extension, x87, packed and scalar SIMD, fused multiply-add, mask and tile arithmetic. LLVM validates standard instruction forms. The structured encoder handles Knights Corner forms and the AVX10 module handles register and memory operands for butterfly operations. The dedicated ACE encoders support register forms with an immediate where required. Legacy decimal-adjust instructions such as AAA and DAA are unavailable in 64-bit mode.
 
@@ -206,7 +208,7 @@ The [logical instruction table](../logical.tsv) lists the Hindi names and operan
 | SHLX, SHRX, SARX | ध्वज-बिना-बाएँ-सरकाओ, ध्वज-बिना-दाएँ-सरकाओ, ध्वज-बिना-अंकगणित-दाएँ-सरकाओ | `ध्वज-बिना-दाएँ-सरकाओ आर-ए-एक्स, आर-बी-एक्स, आर-सी-एक्स` |
 | RORX | ध्वज-बिना-दाएँ-घुमाओ | `ध्वज-बिना-दाएँ-घुमाओ आर-ए-एक्स, आर-बी-एक्स, ८` |
 
-For ordinary scalar shifts and rotates, omit the count to use one, provide a decimal byte from ० to २५५, or use `सी-एल` for CL. The processor masks the count according to operand width. SHLD and SHRD require both a source and a count. The disassembler writes a count of one explicitly. SAL and SHL share an encoding, so it prints `बाएँ-सरकाओ` for both. SHR fills from the left with zeroes and SAR copies the sign bit. [Intel shift and rotate reference](https://cdrdv2-public.intel.com/782151/253667-sdm-vol-2b.pdf#page=596)
+For ordinary scalar shifts and rotates, omit the count to use one, provide a byte from ० to २५५, or use `सी-एल` for CL. The processor masks the count according to operand width. SHLD and SHRD require both a source and a count. The disassembler writes a count of one explicitly. SAL and SHL share an encoding, so it prints `बाएँ-सरकाओ` for both. SHR fills from the left with zeroes and SAR copies the sign bit. [Intel shift and rotate reference](https://cdrdv2-public.intel.com/782151/253667-sdm-vol-2b.pdf#page=596)
 
 The APX conditional tests accept an optional default flag set for the false condition. For example, `शून्य-पर-सशर्त-जाँचो {ध्वज=कैरी+शून्य} आर-ए-एक्स, आर-बी-एक्स`. The available flags are `कैरी`, `शून्य`, `चिह्न` and `अतिप्रवाह`. Omitting the set clears all four on the false path.
 

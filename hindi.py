@@ -31,6 +31,7 @@ OPS = {
 TO_ASCII = str.maketrans("०१२३४५६७८९", "0123456789")
 TO_HINDI = str.maketrans("0123456789", "०१२३४५६७८९")
 NUMBER = r"(?:[0०][xXr][0-9०-९a-fA-F]+|[0-9०-९]+)"
+NUMBERS = re.compile(r"(?<![\wऀ-ॿ])" + NUMBER + r"(?![\wऀ-ॿ])")
 
 
 def number(text):
@@ -41,6 +42,12 @@ def number(text):
     if digits.lstrip("-").startswith(("0x", "0X", "0r")):
         return int(digits.replace("0r", "0x"), 16)
     return int(digits, 10)
+
+
+def normalize_numbers(text):
+    """Keep the existing encoders' canonical Devanagari spelling, including form witnesses."""
+    text = re.sub(r"(?<=[ऀ-ॿ])[0-9]+", lambda m: m[0].translate(TO_HINDI), text)
+    return NUMBERS.sub(lambda m: str(number(m[0])).translate(TO_HINDI), text)
 
 
 LETTERS = dict(zip("abcdefghijklmnopqrstuvwxyz", (
@@ -792,6 +799,8 @@ def disassemble_llvm(data, directory, *, udbg=False):
 
 
 def assemble(source, directory):
+    if re.search(r"[0-9xXr]", source):
+        source = "\n".join(normalize_numbers(line.partition(";")[0]) for line in source.splitlines())
     # A completely specified listing has no relocations. It can be encoded
     # directly, including relative offsets outside the input byte stream.
     if len(source) >= 512 and source.startswith("रूप एक्स-ई-डी-"):

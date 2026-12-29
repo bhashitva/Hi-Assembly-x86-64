@@ -2,7 +2,16 @@
 
 **See a program in Hindi assembly before it becomes machine code, or recover Hindi assembly from an existing x86-64 executable.**
 
-[Run the factorial showcase](docs/PROGRAMS.md#run-the-bhash-showcase) · [Installation](docs/SETUP.md) · [हिंदी में शुरू करें](docs/HI.md) · [Instruction dictionary](docs/INSTRUCTIONS.html) · [Instruction workbook](docs/Hindi-x86-64.xlsx)
+[Run the factorial showcase](docs/PROGRAMS.md#run-the-bhash-showcase) · [Installation](docs/SETUP.md) · [हिंदी में शुरू करें](docs/HI.md) · [HASM file format](docs/HASM.md) · [Instruction dictionary](docs/INSTRUCTIONS.html) · [Instruction workbook](docs/Hindi-x86-64.xlsx)
+
+हिंदी में पढ़ें · [HASM फ़ाइल का प्रारूप](docs/HASM-hi.md) · [x86-64 निर्देशों की संदर्शिका](docs/INSTRUCTIONS-hi.html)
+
+| PDF | English | हिंदी |
+| --- | --- | --- |
+| HASM format | [File format](output/pdf/HASM.pdf) | [फ़ाइल का प्रारूप](output/pdf/HASM-hi.pdf) |
+| x86-64 | [Instruction reference](output/pdf/INSTRUCTIONS.pdf) | [निर्देशों की संदर्शिका](output/pdf/INSTRUCTIONS-hi.pdf) |
+
+Keep both PDFs for a language in the same folder with their original names so the format guide's instruction indexes can open the reference.
 
 ## Follow one program from source to executable and back
 
