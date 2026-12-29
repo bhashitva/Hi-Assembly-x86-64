@@ -1,4 +1,4 @@
-"""Build Bhash factorial with --emit-hasm and recover its native code."""
+"""Compile factorial, rebuild its executable from HASM and recover the native function."""
 import argparse
 import os
 from pathlib import Path
@@ -7,6 +7,14 @@ import sys
 
 
 ROOT = Path(__file__).resolve().parents[1]
+
+
+def verify(executable):
+    result = subprocess.run([executable], check=True, stdout=subprocess.PIPE, encoding="utf-8")
+    answer = result.stdout.rstrip("\r\n")
+    if answer != "१२०":
+        raise SystemExit(f"{executable.name} expected १२०, got {answer!r}")
+    print(f"{executable.name}  5! = {answer}", flush=True)
 
 
 def main():
@@ -21,7 +29,9 @@ def main():
     folder.mkdir(parents=True, exist_ok=True)
     source = ROOT / "examples" / "factorial.bhash"
     before = folder / "factorial.hasm"
-    exe = folder / ("factorial.exe" if sys.platform == "win32" else "factorial")
+    suffix = ".exe" if sys.platform == "win32" else ""
+    exe = folder / ("factorial" + suffix)
+    rebuilt = folder / ("factorial-rebuilt" + suffix)
     after = folder / "factorial.recovered.hasm"
     raw = folder / "factorial.bin"
     compiler = Path(args.bhash_jar).resolve()
@@ -38,16 +48,15 @@ def main():
         if not listing.readline().startswith("; हिंदी-असेंबली "):
             raise SystemExit("Use Bhash 0.36.0 or newer for Devanagari --emit-hasm output. "
                              "See docs/PROGRAMS.md for download instructions.")
-    print("2. Run the executable", flush=True)
-    result = subprocess.run([exe], check=True, stdout=subprocess.PIPE, encoding="utf-8")
-    answer = result.stdout.strip().translate(str.maketrans("०१२३४५६७८९", "0123456789"))
-    if answer != "120":
-        raise SystemExit("Expected 5! = 120, got " + result.stdout)
-    print(f"{exe}  5! = {result.stdout.strip()}", flush=True)
-    print("3. Executable -> recovered Hindi assembly for bfn0", flush=True)
+    print("2. Verify the compiler's executable", flush=True)
+    verify(exe)
+    print("3. Assemble factorial.hasm and link the Bhash runtime", flush=True)
+    cli("build", before, rebuilt, "--bhash-jar", compiler)
+    verify(rebuilt)
+    print("4. Recover Hindi assembly for bfn0 from the compiler's executable", flush=True)
     cli("dis", exe, after, "--function", "bfn0")
     cli("asm", after, raw)
-    print(f"4. Reassembled the function in {raw.stat().st_size} bytes", flush=True)
+    print(f"5. Reassembled the function in {raw.stat().st_size} bytes", flush=True)
     print("Multiplication before and after linking", flush=True)
     for path in (before, after):
         for line in path.read_text(encoding="utf-8").splitlines():

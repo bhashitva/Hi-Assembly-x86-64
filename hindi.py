@@ -877,7 +877,7 @@ def main():
         command.add_argument("source", type=Path)
         command.add_argument("output", type=Path)
         if name in ("compile", "build"):
-            command.add_argument("--bhash-jar", type=Path, help="Bhash compiler 0.34.0 JAR")
+            command.add_argument("--bhash-jar", type=Path, help="Bhash compiler JAR with native runtime")
         if name == "compile":
             command.add_argument("--compiler", help="alternative frontend accepting -S -masm=intel")
             command.add_argument("-O", choices=["0", "1", "2", "3", "s"], default="0")

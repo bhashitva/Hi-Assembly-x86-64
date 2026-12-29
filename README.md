@@ -12,8 +12,9 @@ The [Bhash source](examples/factorial.bhash) computes 5! and prints **१२०*
 | --- | --- | --- |
 | 1. Source | [factorial.bhash](examples/factorial.bhash) | `फल = फल * क` multiplies the running result by the counter. |
 | 2. Before assembly | [factorial.hasm](examples/factorial.hasm) | Find `फलन०:` and the loop under `.खंड२_१:`. Bhash writes the labels, directives and comments in Devanagari. |
-| 3. Machine code | `factorial.exe` | The linker resolves function calls and includes the Bhash runtime. Running the program prints `१२०`. |
-| 4. After disassembly | [factorial.recovered.hasm](examples/factorial.recovered.hasm) | Find `फलन०:` and the loop at `स्थान१४६:`. Reassembly reproduced all 231 bytes of the function. |
+| 3. Machine code | `factorial.exe` | Bhash links the program with its runtime. Running it prints `१२०`. |
+| 4. Rebuild from Hindi assembly | `factorial-rebuilt.exe` | Hi-Assembly assembles `factorial.hasm` and links the Bhash runtime. The second executable also prints `१२०`. |
+| 5. After disassembly | [factorial.recovered.hasm](examples/factorial.recovered.hasm) | Find `फलन०:` and the loop at `स्थान१४६:`. Reassembly reproduced all 231 bytes of the function. |
 
 The multiplication appears in both files.
 
@@ -35,7 +36,7 @@ python -m pip install -r requirements.txt
 python -X utf8 examples/showcase.py --bhash-jar bhash-compiler-0.36.0.jar
 ```
 
-The script invokes Bhash with `--target native --debug --emit-hasm` and reads the compiler’s listing as written. The output directory is `build/factorial-demo/`.
+The script invokes Bhash with `--target native --debug --emit-hasm`, then [builds a second executable from the emitted file](docs/PROGRAMS.md#step-3-build-an-executable-from-factorialhasm). It checks that both print `१२०`. The output directory is `build/factorial-demo/`.
 
 ## Use your own program
 

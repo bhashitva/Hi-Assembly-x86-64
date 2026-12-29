@@ -20,6 +20,7 @@ TARGETS = {"x86_64-pc-windows-msvc": "एक्स८६_६४-पीसी-व
            "x86_64-w64-windows-gnu": "एक्स८६_६४-डब्ल्यू६४-विंडोज़-ग्नू",
            "x86_64-unknown-linux-gnu": "एक्स८६_६४-अज्ञात-लिनक्स-ग्नू"}
 TARGET = "x86_64-pc-windows-msvc" if sys.platform == "win32" else "x86_64-unknown-linux-gnu"
+BHASH_TARGET = "x86_64-w64-windows-gnu" if sys.platform == "win32" else "x86_64-unknown-linux-gnu"
 ROOT = Path(__file__).resolve().parent
 SIZES = {"byte": 8, "word": 16, "dword": 32, "qword": 64, "tbyte": 80,
          "xmmword": 128, "ymmword": 256, "zmmword": 512}
@@ -47,7 +48,7 @@ def run(*command):
 def bhash_jar(path):
     value = path or os.environ.get("BHASH_JAR")
     if not value or not Path(value).is_file():
-        raise ValueError("Bhash requires --bhash-jar PATH or BHASH_JAR (compiler 0.34.0)")
+        raise ValueError("Bhash requires --bhash-jar PATH or BHASH_JAR")
     return Path(value).resolve()
 
 
@@ -200,16 +201,31 @@ def build(source, output, jar=None, link=True, extra=()):
         target = next((key for key, value in TARGETS.items() if value == platform), None)
     else:
         raise ValueError("Unrecognized compiler listing header")
-    if not language or target not in TARGETS or (link and target != TARGET):
+    use_bhash_sdk = language == "bhash" and target == BHASH_TARGET
+    if not language or target not in TARGETS or (link and target != TARGET and not use_bhash_sdk):
         raise ValueError("Build requires a recognized compiler listing and a host target for linking")
     if language == "rust" and link:
         raise ValueError("Use build -c for Rust library code, then link it with the appropriate host runtime")
     output.parent.mkdir(parents=True, exist_ok=True)
-    driver = tool("clang++" if language == "cpp" else "clang")
     with tempfile.TemporaryDirectory(dir=output.parent) as temp:
         directory = Path(temp)
         program = directory / "program.s"
         program.write_text(intel_assembly(text), encoding="utf-8")
+        if link and language == "bhash":
+            compiler = bhash_jar(jar)
+            try:
+                with ZipFile(compiler) as archive:
+                    for filename in ("bhash_runtime.c", "bhash_runtime.h"):
+                        (directory / filename).write_bytes(archive.read("dev/bhash/backend/native/" + filename))
+            except (BadZipFile, KeyError) as exc:
+                raise ValueError("The compiler JAR must contain the Bhash native runtime") from exc
+            if use_bhash_sdk:
+                run("java", "-cp", compiler, ROOT / "BhashBridge.java", "--link", directory, target,
+                    *(Path(path).resolve() for path in extra))
+                executable = directory / ("program.exe" if sys.platform == "win32" else "program")
+                executable.replace(output)
+                return
+        driver = tool("clang++" if language == "cpp" else "clang")
         obj = directory / "program.o"
         run(driver, "-target", target, "-c", program, "-o", obj)
         if not link:
@@ -218,12 +234,6 @@ def build(source, output, jar=None, link=True, extra=()):
         objects = [obj]
         libraries = []
         if language == "bhash":
-            try:
-                with ZipFile(bhash_jar(jar)) as archive:
-                    for filename in ("bhash_runtime.c", "bhash_runtime.h"):
-                        (directory / filename).write_bytes(archive.read("dev/bhash/backend/native/" + filename))
-            except (BadZipFile, KeyError) as exc:
-                raise ValueError("The compiler JAR must contain the Bhash native runtime") from exc
             runtime = directory / "runtime.o"
             run(driver, "-target", TARGET, "-std=c17", "-O2", "-c", directory / "bhash_runtime.c", "-o", runtime)
             objects.append(runtime)

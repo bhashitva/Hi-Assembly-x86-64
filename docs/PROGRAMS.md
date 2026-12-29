@@ -18,12 +18,13 @@ From the repository root, run the following with the Python interpreter from you
 python -X utf8 examples/showcase.py --bhash-jar bhash-compiler-0.36.0.jar
 ~~~
 
-The script builds and runs the included program, checks that it prints `१२०`, extracts `bfn0` from the executable and prints the multiplication instruction from each listing. The Windows example used Bhash 0.36.0, JDK 26, the Bhash LLVM 18.1.8 SDK, LLVM 23.1.4 for inspection and Python 3.11.9. The exact offsets depend on the compiler and linker.
+The script runs the compiler’s executable, builds a second executable from `factorial.hasm` and checks that both print `१२०`. It then extracts `bfn0` from the compiler’s executable and prints the multiplication instruction from each listing. The Windows example used Bhash 0.36.0, JDK 26, the Bhash LLVM 18.1.8 SDK, LLVM 23.1.4 for inspection and Python 3.11.9. The exact offsets depend on the compiler and linker.
 
 | File in `build/factorial-demo/` | Contents |
 | --- | --- |
 | `factorial.hasm` | The whole program before assembly, with symbols and linker records |
 | `factorial.exe` on Windows or `factorial` on Linux | The linked executable including the Bhash runtime |
+| `factorial-rebuilt.exe` on Windows or `factorial-rebuilt` on Linux | The executable assembled from `factorial.hasm` and linked with the runtime from the JAR |
 | `factorial.recovered.hasm` | The actual factorial function recovered from the executable |
 | `factorial.bin` | The original function bytes reconstructed from the recovered listing |
 
@@ -63,7 +64,34 @@ The `--debug` option keeps the loop visible and includes source locations on `;@
 
 On Windows, run `.\build\factorial.exe`. On Linux, run `./build/factorial`. The program prints `१२०`.
 
-### Step 3. Disassemble the executable
+### Step 3. Build an executable from factorial.hasm
+
+Use `build` with the full listing from Step 1. Hi-Assembly translates its instructions and linker records, assembles the program with Bhash’s LLVM toolchain and links the native runtime from the same JAR. This step needs only the listing, the JAR and the installed tools. It works for standalone Bhash programs such as factorial.
+
+**Windows PowerShell**
+
+~~~powershell
+python -X utf8 hindi.py build build/factorial.hasm build/factorial-rebuilt.exe --bhash-jar bhash-compiler-0.36.0.jar
+.\build\factorial-rebuilt.exe
+~~~
+
+**Linux**
+
+~~~sh
+python -X utf8 hindi.py build build/factorial.hasm build/factorial-rebuilt --bhash-jar bhash-compiler-0.36.0.jar
+./build/factorial-rebuilt
+~~~
+
+Expect `१२०` from the rebuilt program. To check both outputs automatically, run the showcase command above. It exits with an error if either program fails or prints a different result. On Windows the two checks print these lines.
+
+~~~text
+factorial.exe  5! = १२०
+factorial-rebuilt.exe  5! = १२०
+~~~
+
+The checked-in `examples/factorial.hasm` targets Windows x86-64. On that platform you can use it in place of `build/factorial.hasm` to try the rebuild directly. On Linux, use the listing generated on Linux in Step 1.
+
+### Step 4. Disassemble the compiler's executable
 
 ~~~sh
 python -X utf8 hindi.py dis build/factorial.exe build/factorial.recovered.hasm --function bfn0

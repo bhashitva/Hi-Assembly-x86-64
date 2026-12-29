@@ -2,7 +2,7 @@
 
 [Overview](../README.md) · [Usage](USAGE.md) · [Instruction reference](REFERENCE.md)
 
-For compiling high-level programs, see the [program guide](PROGRAMS.md). The Bhash showcase additionally needs a JDK, the Bhash 0.34.0 compiler JAR and a native C toolchain.
+For compiling high-level programs, see the [program guide](PROGRAMS.md). The Bhash showcase additionally needs a full JDK 17 or newer, the Bhash 0.36.0 compiler JAR and the Bhash LLVM 18 native toolchain.
 
 ## Prerequisites
 
