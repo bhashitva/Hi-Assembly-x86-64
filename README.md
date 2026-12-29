@@ -6,10 +6,14 @@
 
 हिंदी में पढ़ें · [HASM फ़ाइल का प्रारूप](docs/HASM-hi.md) · [x86-64 निर्देशों की संदर्शिका](docs/INSTRUCTIONS-hi.html)
 
+## Download the v1.0.0 release files
+
 | PDF | English | हिंदी |
 | --- | --- | --- |
-| HASM format | [File format](output/pdf/HASM.pdf) | [फ़ाइल का प्रारूप](output/pdf/HASM-hi.pdf) |
-| x86-64 | [Instruction reference](output/pdf/INSTRUCTIONS.pdf) | [निर्देशों की संदर्शिका](output/pdf/INSTRUCTIONS-hi.pdf) |
+| HASM format | [HASM.pdf](https://github.com/bhashitva/Hi-Assembly-x86-64/releases/download/v1.0.0/HASM.pdf) | [HASM-hi.pdf](https://github.com/bhashitva/Hi-Assembly-x86-64/releases/download/v1.0.0/HASM-hi.pdf) |
+| x86-64 instruction reference | [INSTRUCTIONS.pdf](https://github.com/bhashitva/Hi-Assembly-x86-64/releases/download/v1.0.0/INSTRUCTIONS.pdf) | [INSTRUCTIONS-hi.pdf](https://github.com/bhashitva/Hi-Assembly-x86-64/releases/download/v1.0.0/INSTRUCTIONS-hi.pdf) |
+
+[Download the instruction and register workbook (Excel)](https://github.com/bhashitva/Hi-Assembly-x86-64/releases/download/v1.0.0/Hindi-x86-64.xlsx)
 
 Keep both PDFs for a language in the same folder with their original names so the format guide's instruction indexes can open the reference.
 
