@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--bhash-jar", default=os.environ.get("BHASH_JAR"),
-                        help="path to a Bhash compiler JAR with Devanagari --emit-hasm output")
+                        help="path to bhash-compiler-0.36.0.jar or a compatible newer compiler")
     parser.add_argument("--output", type=Path, default=ROOT / "build" / "factorial-demo")
     args = parser.parse_args()
     if not args.bhash_jar:
@@ -36,8 +36,8 @@ def main():
         raise SystemExit("The compiler did not write factorial.hasm")
     with before.open(encoding="utf-8-sig") as listing:
         if not listing.readline().startswith("; हिंदी-असेंबली "):
-            raise SystemExit("Use a Bhash compiler with Devanagari --emit-hasm output. "
-                             "See docs/PROGRAMS.md for build instructions.")
+            raise SystemExit("Use Bhash 0.36.0 or newer for Devanagari --emit-hasm output. "
+                             "See docs/PROGRAMS.md for download instructions.")
     print("2. Run the executable", flush=True)
     result = subprocess.run([exe], check=True, stdout=subprocess.PIPE, encoding="utf-8")
     answer = result.stdout.strip().translate(str.maketrans("०१२३४५६७८९", "0123456789"))

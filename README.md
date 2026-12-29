@@ -26,13 +26,13 @@ The first line comes directly from Bhash’s `--emit-hasm` listing. The second i
 
 ## Run the showcase
 
-Install [Python, LLVM and iced-x86](docs/SETUP.md), a JDK 17 or newer and the Bhash LLVM 18 native toolchain. Use a Bhash compiler that emits Devanagari labels, directives and comments. The [step-by-step guide](docs/PROGRAMS.md#run-the-bhash-showcase) includes the source build commands.
+Install [Python, LLVM and iced-x86](docs/SETUP.md), a JDK 17 or newer and the Bhash LLVM 18 native toolchain. Download [Bhash 0.36.0](https://github.com/bhashitva/bhash/releases/tag/bhash-0.36.0) and place its compiler JAR in the Hi-Assembly repository root. The [step-by-step guide](docs/PROGRAMS.md#run-the-bhash-showcase) includes the download and checksum links.
 
 ```sh
 git clone https://github.com/bhashitva/Hi-Assembly-x86-64.git
 cd Hi-Assembly-x86-64
 python -m pip install -r requirements.txt
-python -X utf8 examples/showcase.py --bhash-jar ../bhash/target/bhash-compiler-0.1.0-SNAPSHOT.jar
+python -X utf8 examples/showcase.py --bhash-jar bhash-compiler-0.36.0.jar
 ```
 
 The script invokes Bhash with `--target native --debug --emit-hasm` and reads the compiler’s listing as written. The output directory is `build/factorial-demo/`.

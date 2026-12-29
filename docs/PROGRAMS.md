@@ -10,21 +10,15 @@ Start with the [Bhash source](../examples/factorial.bhash). Its function `क्
 
 The checked-in [compiler listing](../examples/factorial.hasm) and [recovered listing](../examples/factorial.recovered.hasm) let you follow the example without running any tools. To reproduce it, install the [base tools](SETUP.md), a full JDK 17 or newer and the [Bhash LLVM 18 native toolchain](https://github.com/bhashitva/bhash/blob/main/docs/managed-native-toolchain.en.md) for Windows or Linux x86-64. The showcase also needs `llvm-nm` on PATH or in the default Windows LLVM directory. XED is optional for this example.
 
-Use a compiler with [Bhash’s Devanagari output change](https://github.com/bhashitva/bhash/pull/229). The 0.35.0 release still uses Latin labels and directives. To build the version used here, install Maven 3.9 or newer and run these commands from the Hi-Assembly repository root.
-
-~~~sh
-git clone https://github.com/bhashitva/bhash.git ../bhash
-git -C ../bhash checkout --detach 44e31d6436a62f3851c8bbc045e15f4ffc400165
-mvn -f ../bhash/pom.xml -DskipTests package
-~~~
+Download the [Bhash 0.36.0 compiler JAR](https://github.com/bhashitva/bhash/releases/download/bhash-0.36.0/bhash-compiler-0.36.0.jar) and compare its SHA-256 with the [published checksum](https://github.com/bhashitva/bhash/releases/download/bhash-0.36.0/bhash-compiler-0.36.0.jar.sha256). Place the JAR in the Hi-Assembly repository root or supply its path. Version 0.36.0 writes labels, directives and comments in Devanagari directly.
 
 From the repository root, run the following with the Python interpreter from your environment.
 
 ~~~sh
-python -X utf8 examples/showcase.py --bhash-jar ../bhash/target/bhash-compiler-0.1.0-SNAPSHOT.jar
+python -X utf8 examples/showcase.py --bhash-jar bhash-compiler-0.36.0.jar
 ~~~
 
-The script builds and runs the included program, checks that it prints `१२०`, extracts `bfn0` from the executable and prints the multiplication instruction from each listing. The Windows example used JDK 26, the Bhash LLVM 18.1.8 SDK, LLVM 23.1.4 for inspection and Python 3.11.9. The exact offsets depend on the compiler and linker.
+The script builds and runs the included program, checks that it prints `१२०`, extracts `bfn0` from the executable and prints the multiplication instruction from each listing. The Windows example used Bhash 0.36.0, JDK 26, the Bhash LLVM 18.1.8 SDK, LLVM 23.1.4 for inspection and Python 3.11.9. The exact offsets depend on the compiler and linker.
 
 | File in `build/factorial-demo/` | Contents |
 | --- | --- |
@@ -36,7 +30,7 @@ The script builds and runs the included program, checks that it prints `१२�
 ### Step 1. Compile with Hindi assembly output
 
 ~~~sh
-java -jar ../bhash/target/bhash-compiler-0.1.0-SNAPSHOT.jar compile examples/factorial.bhash --target native --debug --emit-hasm --source-root . -o build/factorial.exe
+java -jar bhash-compiler-0.36.0.jar compile examples/factorial.bhash --target native --debug --emit-hasm --source-root . -o build/factorial.exe
 ~~~
 
 On Linux use `-o build/factorial`. Bhash writes `build/factorial.hasm` before assembling and linking the executable. The listing covers the program and its compiler-generated helpers. The runtime is compiled separately. The `--source-root .` option keeps machine-specific project paths out of the listing.
@@ -114,4 +108,4 @@ python -X utf8 hindi.py build -c build/program.hasm build/program.o
 
 Alternatively, use `--compiler PATH` for a frontend that accepts `-S -O0 -masm=intel INPUT -o OUTPUT`. The compiler must target the host ABI. Managed bytecode, WebAssembly and other architectures first need a native x86-64 backend. Some compiler-specific syntax and extensions require adaptation. The bridge reports a source line for an unrecognized mnemonic instead of guessing. Use trusted compiler output, since the build processes native assembler directives and links executable code.
 
-[CLI and handwritten examples](USAGE.md) · [Bhash compiler source](https://github.com/bhashitva/bhash/tree/44e31d6436a62f3851c8bbc045e15f4ffc400165)
+[CLI and handwritten examples](USAGE.md) · [Bhash compiler release](https://github.com/bhashitva/bhash/releases/tag/bhash-0.36.0)
