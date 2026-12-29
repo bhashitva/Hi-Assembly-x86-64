@@ -2,7 +2,7 @@
 
 **See a program in Hindi assembly before it becomes machine code, or recover Hindi assembly from an existing x86-64 executable.**
 
-[Run the factorial showcase](docs/PROGRAMS.md#run-the-bhash-showcase) · [Installation](docs/SETUP.md) · [हिंदी में शुरू करें](docs/HI.md) · [Instruction workbook](docs/Hindi-x86-64.xlsx)
+[Run the factorial showcase](docs/PROGRAMS.md#run-the-bhash-showcase) · [Installation](docs/SETUP.md) · [हिंदी में शुरू करें](docs/HI.md) · [Instruction dictionary](docs/INSTRUCTIONS.html) · [Instruction workbook](docs/Hindi-x86-64.xlsx)
 
 ## Follow one program from source to executable and back
 
@@ -11,7 +11,7 @@ The [Bhash source](examples/factorial.bhash) computes 5! and prints **१२०*
 | Stage | File | What to look for |
 | --- | --- | --- |
 | 1. Source | [factorial.bhash](examples/factorial.bhash) | `फल = फल * क` multiplies the running result by the counter. |
-| 2. Before assembly | [factorial.hasm](examples/factorial.hasm) | Find `फलन०:` and the loop under `.खंड२_१:`. The showcase converts Bhash’s listing to Hindi. |
+| 2. Before assembly | [factorial.hasm](examples/factorial.hasm) | Find `फलन०:` and the loop under `.खंड२_१:`. Bhash writes the labels, directives and comments in Devanagari. |
 | 3. Machine code | `factorial.exe` | The linker resolves function calls and includes the Bhash runtime. Running the program prints `१२०`. |
 | 4. After disassembly | [factorial.recovered.hasm](examples/factorial.recovered.hasm) | Find `फलन०:` and the loop at `स्थान१४६:`. Reassembly reproduced all 231 bytes of the function. |
 
@@ -22,20 +22,20 @@ The multiplication appears in both files.
 रूप २०७२ सच्चिह्न-गुणा आर-ए-एक्स, ६४ [आर-एस-पी + १०४]
 ```
 
-The first line comes from the Hindi version of Bhash’s `--emit-hasm` listing. The second includes the exact encoding form from the executable. The compiler listing carries labels, linker symbols and data. The recovered listing describes the bytes that actually exist in the executable, including numeric branch displacements.
+The first line comes directly from Bhash’s `--emit-hasm` listing. The second includes the exact encoding form from the executable. The compiler listing carries labels, linker symbols and data. The recovered listing describes the bytes that actually exist in the executable, including numeric branch displacements.
 
 ## Run the showcase
 
-Install [Python, LLVM and iced-x86](docs/SETUP.md), a JDK 17 or newer and the [Bhash 0.35.0 compiler JAR](https://github.com/bhashitva/bhash/releases/tag/bhash-0.35.0). Install the Bhash LLVM 18 native toolchain and LLVM's inspection tools. Run these commands from a shell with the tools available.
+Install [Python, LLVM and iced-x86](docs/SETUP.md), a JDK 17 or newer and the Bhash LLVM 18 native toolchain. Use a Bhash compiler that emits Devanagari labels, directives and comments. The [step-by-step guide](docs/PROGRAMS.md#run-the-bhash-showcase) includes the source build commands.
 
 ```sh
 git clone https://github.com/bhashitva/Hi-Assembly-x86-64.git
 cd Hi-Assembly-x86-64
 python -m pip install -r requirements.txt
-python -X utf8 examples/showcase.py --bhash-jar path/to/bhash-compiler-0.35.0.jar
+python -X utf8 examples/showcase.py --bhash-jar ../bhash/target/bhash-compiler-0.1.0-SNAPSHOT.jar
 ```
 
-The script runs `java -jar bhash-compiler-0.35.0.jar compile` with `--target native --debug --emit-hasm` and writes its files under `build/factorial-demo/`. The [step-by-step guide](docs/PROGRAMS.md) explains the individual commands, the compiler prerequisites and how to inspect every executable section.
+The script invokes Bhash with `--target native --debug --emit-hasm` and reads the compiler’s listing as written. The output directory is `build/factorial-demo/`.
 
 ## Use your own program
 
